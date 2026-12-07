@@ -14,18 +14,21 @@
 :root{
   --paper:#f7f3e8; --ink:#2b3a67; --muted:#8a8577; --line:#ddd5bf; --card:#fffdf6;
   --hi:#F5C542; --hi-soft:#FBE9A6; --ok:#2e7d4f; --ok-soft:#dff0e4; --bad:#c0392b; --bad-soft:#f6dcd8;
+  --vermilion:#c0392b;   /* rising sun: same red as the lesson stamp */
   --shadow:rgba(43,58,103,.16);
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
     --paper:#141C17; --ink:#E9EFE6; --muted:#9BAEA2; --line:#2E3D34; --card:#1B2620;
     --hi:#E0B23C; --hi-soft:#4A3F17; --ok:#6CC59A; --ok-soft:#1F3A2C; --bad:#E27A67; --bad-soft:#3E1F19;
+    --vermilion:#E27A67;
     --shadow:rgba(0,0,0,.35);
   }
 }
 :root[data-theme="dark"]{
   --paper:#141C17; --ink:#E9EFE6; --muted:#9BAEA2; --line:#2E3D34; --card:#1B2620;
   --hi:#E0B23C; --hi-soft:#4A3F17; --ok:#6CC59A; --ok-soft:#1F3A2C; --bad:#E27A67; --bad-soft:#3E1F19;
+    --vermilion:#E27A67;
   --shadow:rgba(0,0,0,.35);
 }
 
@@ -112,7 +115,8 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
 .flash.ask-first:not(.revealed) .fl-kana,.flash.ask-first:not(.revealed) .fl-kanji,
 .flash.ask-first:not(.revealed) .fl-part{visibility:hidden}
 .flash.ask-first:not(.revealed) .fl-notes{display:none !important}
-.flash.ask-first .fl-en,.flash.ask-first .thinkbar{order:-1}
+.flash.ask-first .fl-en,.flash.ask-first .sunbox{order:-1}
+#sl-card:not(.ask-first) .sunbox{display:none}   /* 日本語 → EN has no think time, so no room saved for the sun */
 .fl-notes .lesson-title{display:block;font-size:calc(12px * var(--read-scale-local));font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
 .fl-notes .why{color:var(--ink)}
 /* Japanese inside explanations: accent colour, ~1.3× the English, serif */
@@ -215,9 +219,21 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
 .answer.hidden .think{display:block}
 .answer.hidden .fl-kana,.answer.hidden .fl-kanji{position:absolute;pointer-events:none}
 /* a thin bar that empties while you think */
-.thinkbar{height:5px;border-radius:999px;background:var(--line);overflow:hidden;margin:14px auto 0;max-width:260px;visibility:hidden}
-.thinkbar.on{visibility:visible}
-.thinkbar i{display:block;height:100%;width:100%;background:var(--hi);transform-origin:left center}
+/* Think time: a vermilion sun rises over an ink horizon (same as Bunpō Dōjō).
+   The box clips at its bottom border, so the sun seems to come up from behind the line. */
+.sunbox{position:relative;width:150px;height:80px;margin:16px auto 0;overflow:hidden;border-bottom:2px solid var(--ink);visibility:hidden;flex:none}
+.sunbox.on{visibility:visible}
+.sunbox .sun{position:absolute;left:50%;bottom:0;width:52px;height:52px;margin-left:-26px;border-radius:50%;background:var(--vermilion);transform:translateY(115%);
+  transition:transform var(--rise-ms,0ms) cubic-bezier(.3,.1,.4,1)}   /* rests right on the line, so it clears it exactly when the think time ends */
+.sunbox .rays{position:absolute;left:50%;bottom:-20px;width:92px;height:92px;margin-left:-46px;border-radius:50%;opacity:0;
+  background:repeating-conic-gradient(from 0deg,var(--vermilion) 0 5deg,transparent 5deg 30deg);
+  -webkit-mask:radial-gradient(circle,transparent 0 32px,#000 33px 44px,transparent 45px);mask:radial-gradient(circle,transparent 0 32px,#000 33px 44px,transparent 45px);
+  transition:opacity .35s ease}
+.sunbox.risen .rays{opacity:.7;animation:sunSpin 14s linear infinite}
+@keyframes sunSpin{to{transform:rotate(360deg)}}
+/* Reduced motion: the rays don't turn. The sun still rises, because the rise IS the timer.
+   (Needs !important to win over the page-wide reduced-motion rule.) */
+@media (prefers-reduced-motion:reduce){.sunbox.risen .rays{animation:none}.sunbox .sun{transition:transform var(--rise-ms,0ms) cubic-bezier(.3,.1,.4,1) !important}}
 
 /* =========================================================================
    Quiz
@@ -330,7 +346,7 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
     <div class="fl-kana" id="sl-kana"></div>
     <div class="fl-kanji kj" id="sl-kanji"></div>
     <div class="fl-en" id="sl-en"></div>
-    <div class="thinkbar" id="sl-bar"><i></i></div>
+    <div class="sunbox" id="sl-sun" aria-hidden="true"><div class="rays"></div><div class="sun"></div></div>
     <div class="askwhy" id="sl-askwhy" hidden>
       <button class="btn small tog" id="sl-ask-short">💡 Short explanation</button>
       <button class="btn small tog" id="sl-ask-long">📖 Long explanation</button>
@@ -356,7 +372,7 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
     <span class="stamp" id="ls-stamp"></span>
     <div class="ask">How do you say</div>
     <div class="ask-en" id="ls-en"></div>
-    <div class="thinkbar" id="ls-bar"><i></i></div>
+    <div class="sunbox" id="ls-sun" aria-hidden="true"><div class="rays"></div><div class="sun"></div></div>
     <div class="answer hidden" id="ls-answer">
       <div class="think">？</div>
       <div class="fl-kana" id="ls-kana"></div>
@@ -435,7 +451,7 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
   <div class="results" id="d-list"></div>
 </section>
 
-<div class="sig"><span class="logo"><span class="brand">ハインゼの<b>楽</b>しさ</span><small>Fun by Heinze</small></span><span class="yr">2026</span><span class="ver" title="Build label — if a phone shows an older one, it has a saved copy">v12.07a</span></div>
+<div class="sig"><span class="logo"><span class="brand">ハインゼの<b>楽</b>しさ</span><small>Fun by Heinze</small></span><span class="yr">2026</span><span class="ver" title="Build label — if a phone shows an older one, it has a saved copy">v12.07b</span></div>
 </div>
 <div class="toast" id="toast"></div>
 
@@ -1558,7 +1574,7 @@ function showSlide() {
   englishEl.textContent = word.english;
   const exampleOnly = drawNotes(word, null, slideshow.lessonIndex, !!saved.showExample);
   updateAskButtons();
-  hideThinkBar("#sl-bar");
+  resetSun("#sl-sun");   // new card: the sun goes back below the line, hidden
   card.classList.toggle("ask-first", askFirst);   // EN → 日本語: the word stays hidden for now
   card.classList.remove("revealed");
   englishEl.classList.toggle("show", askFirst);    // EN → 日本語 shows the English straight away
@@ -1568,7 +1584,7 @@ function showSlide() {
   scrollToNewWord();
 
   const reveal = () => {
-    card.classList.add("revealed"); englishEl.classList.add("show"); hideThinkBar("#sl-bar");
+    card.classList.add("revealed"); englishEl.classList.add("show");   // the sun stays up while the answer plays
     followElement(englishEl);
   };
   if (slideshow.paused) { showEverythingQuietly(); return; }
@@ -1626,13 +1642,13 @@ function showSlide() {
     return;
   }
 
-  // EN → 日本語: ask, give THINK seconds (the bar empties), then reveal and say it.
+  // EN → 日本語: ask, give THINK seconds (the sun rises), then reveal and say it.
   const question = [{ text: "How do you say, " + speakableEnglish(word.english) + "?", lang: "en-US", rate: englishRate() }];
   slideSpeak(question, isCurrent, spoke => {
     later(() => {
       if (!isCurrent()) return;
       const thinkMs = slideThinkSeconds() * 1000;
-      runThinkBar(thinkMs, "#sl-bar");
+      startSunrise(thinkMs, "#sl-sun", later);
       later(() => {
         if (!isCurrent()) return;
         reveal();
@@ -1647,7 +1663,7 @@ function showSlide() {
 function showEverythingQuietly() {
   $("#sl-card").classList.add("revealed");
   $("#sl-en").classList.add("show");
-  hideThinkBar("#sl-bar");
+  hideSunIfStillRising("#sl-sun");
   const word = slideshow.order[slideshow.index];
   drawNotes(word, explanationModeForThisSlide(), slideshow.lessonIndex, !!saved.showExample);
   updateAskButtons();
@@ -1807,21 +1823,31 @@ function speakLinesThen(lines, isStillCurrent, whenDone) {
   }, 160));
 }
 
-// Run the thin "thinking" bar from full to empty over `ms`.
-function runThinkBar(ms, barSelector = "#ls-bar") {
-  const bar = $(barSelector), fill = bar.querySelector("i");
-  bar.classList.add("on");
-  fill.style.transition = "none";
-  fill.style.transform = "scaleX(1)";
-  void fill.offsetWidth;
-  fill.style.transition = `transform ${ms}ms linear`;
-  fill.style.transform = "scaleX(0)";
+/* ---------- Think time: the rising sun (slideshow EN → 日本語 and Listen & answer) ---------- */
+// Raise the sun over exactly `ms` milliseconds, easing to a stop just as it clears the line.
+// `schedule(fn, ms)` is the mode's own timer helper, so pausing or skipping cancels the rays too.
+function startSunrise(ms, boxSelector, schedule) {
+  const box = $(boxSelector), sun = box.querySelector(".sun");
+  box.classList.remove("risen");
+  box.classList.add("on");
+  sun.style.setProperty("--rise-ms", "0ms");
+  sun.style.transform = "translateY(115%)";   // just below the horizon
+  void sun.offsetWidth;                         // make the browser start from there
+  sun.style.setProperty("--rise-ms", ms + "ms");   // the CSS transition reads this
+  sun.style.transform = "translateY(0)";
+  schedule(() => box.classList.add("risen"), ms);   // fully up: the rays come out and turn
 }
-function hideThinkBar(barSelector = "#ls-bar") {
-  const bar = $(barSelector), fill = bar.querySelector("i");
-  bar.classList.remove("on");
-  fill.style.transition = "none";
-  fill.style.transform = "scaleX(1)";
+// New card: hide the sun and put it back below the line until the next think time.
+function resetSun(boxSelector) {
+  const box = $(boxSelector), sun = box.querySelector(".sun");
+  box.classList.remove("on", "risen");
+  sun.style.setProperty("--rise-ms", "0ms");
+  sun.style.transform = "translateY(115%)";
+}
+// Paused in the middle of thinking: hide the half-risen sun. (Once it's fully up it stays.)
+function hideSunIfStillRising(boxSelector) {
+  const box = $(boxSelector);
+  if (!box.classList.contains("risen")) box.classList.remove("on");
 }
 
 function renderListenOptions() {
@@ -1869,7 +1895,7 @@ function startListen() {
   showListenCard();
 }
 
-function revealAnswer() { $("#ls-answer").classList.remove("hidden"); hideThinkBar(); }
+function revealAnswer() { $("#ls-answer").classList.remove("hidden"); }   // the sun stays up while the answer plays
 
 function showListenCard() {
   if (!listen) return;
@@ -1890,7 +1916,7 @@ function showListenCard() {
   $("#ls-en").textContent = word.english;
   fillCard(word, $("#ls-kana"), $("#ls-kanji"), $("#ls-stamp"));
   $("#ls-answer").classList.add("hidden");
-  hideThinkBar();
+  resetSun("#ls-sun");
   card.classList.remove("in"); void card.offsetWidth; card.classList.add("in");
   $("#ls-count").textContent = orderCountText(listen.index, listen.order.length);
   savePlace("listen", word);
@@ -1917,7 +1943,7 @@ function showListenCard() {
       const thinkMs = thinkSeconds() * 1000;
       listen.timers.push(setTimeout(() => {
         if (!isStillCurrent()) return;
-        runThinkBar(thinkMs);
+        startSunrise(thinkMs, "#ls-sun", (fn, ms) => listen.timers.push(setTimeout(fn, ms)));
         listen.timers.push(setTimeout(sayTheAnswer, thinkMs));
       }, spoke ? 0 : SOUND_OFF_READ_MS));
     }
@@ -1928,7 +1954,7 @@ function pauseListen(paused) {
   if (!listen) return;
   listen.paused = paused;
   $("#ls-play").textContent = paused ? "▶ Play" : "⏸ Pause";
-  if (paused) { clearListenTimers(); stopSpeaking(); revealAnswer(); }
+  if (paused) { clearListenTimers(); stopSpeaking(); hideSunIfStillRising("#ls-sun"); revealAnswer(); }
   else showListenCard();
   updateWakeLock();
 }
