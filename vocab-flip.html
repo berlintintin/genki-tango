@@ -126,6 +126,11 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
 .fl-notes .np{border-radius:4px;transition:background-color .2s}
 .fl-notes .np.speaking{background:var(--hi-soft);box-shadow:0 0 0 2px var(--hi-soft)}
 .fl-notes .ex .np.speaking{background:var(--card)}
+.orderrow{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:12px 0 0}
+.orderrow .ordlab{font-size:13px;font-weight:700;color:var(--muted)}
+.orderrow .lp{padding:5px 11px;font-size:13px;font-weight:700;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--muted)}
+.orderrow .lp.on{border-color:var(--ink);background:var(--hi-soft);color:var(--ink)}
+.orderrow .ordnote{font-size:12px;color:var(--muted)}
 .extras{grid-column:2 / -1;display:flex;gap:7px;flex-wrap:wrap}
 .extras .lp{padding:5px 11px;font-size:13px;font-weight:700;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--muted)}
 .extras .lp.on{border-color:var(--ink);background:var(--hi-soft);color:var(--ink)}
@@ -148,7 +153,7 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
 .askwhy[hidden]{display:none}
 #sl-sound{margin-left:8px;border-color:var(--bad);color:var(--bad)}
 .slopts{display:grid;gap:7px;margin-top:10px}
-.slrow{display:grid;grid-template-columns:44px 26px minmax(80px,1fr) 26px auto;align-items:center;gap:7px;max-width:460px}
+.slrow{display:grid;grid-template-columns:58px 26px minmax(80px,1fr) 26px auto;align-items:center;gap:7px;max-width:460px}
 .sllab{font-size:12.5px;color:var(--muted);text-align:right}
 .slend{font-size:13px;font-weight:700;color:var(--muted);text-align:center;line-height:1;user-select:none}
 .pacenum{white-space:nowrap;min-width:92px;font-size:12.5px;font-weight:700;font-variant-numeric:tabular-nums}
@@ -294,9 +299,10 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
     </div>
     <div class="ticks" id="ticks"></div>
   </div>
+  <div class="orderrow" id="orderrow"><span class="ordlab">Order</span><span class="extras-inline" id="home-order"></span><span class="ordnote">applies to every mode</span></div>
   <div class="count" id="wordcount"></div>
   <div class="modes">
-    <button class="mode" id="btn-slides"><span class="ic">🎧</span><span><b>Slideshow</b><span>Words flip by in random order and get read aloud with their meaning. Just watch and listen.</span></span></button>
+    <button class="mode" id="btn-slides"><span class="ic">🎧</span><span><b>Slideshow</b><span>Words flip by (random or lesson order) and get read aloud with their meaning. Just watch and listen.</span></span></button>
     <button class="mode" id="btn-listen"><span class="ic">🚌</span><span><b>Listen &amp; answer</b><span>Hands-free quiz. Hears "How do you say …?", gives you time to answer in your head, then says the Japanese.</span></span></button>
     <button class="mode" id="btn-stories"><span class="ic">📚</span><span><b>Story time</b><span>Long, silly stories made from the lesson vocab. Read along while it's read aloud — tap any sentence to jump there.</span></span></button>
     <button class="mode" id="btn-quiz"><span class="ic">⌨️</span><span><b>Quiz</b><span>See the English, type the word in hiragana or katakana. Ten words a round, graded at the end.</span></span></button>
@@ -429,7 +435,7 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
   <div class="results" id="d-list"></div>
 </section>
 
-<div class="sig"><span class="logo"><span class="brand">ハインゼの<b>楽</b>しさ</span><small>Fun by Heinze</small></span><span class="yr">2026</span><span class="ver" title="Build label — if a phone shows an older one, it has a saved copy">v11.26b</span></div>
+<div class="sig"><span class="logo"><span class="brand">ハインゼの<b>楽</b>しさ</span><small>Fun by Heinze</small></span><span class="yr">2026</span><span class="ver" title="Build label — if a phone shows an older one, it has a saved copy">v12.07a</span></div>
 </div>
 <div class="toast" id="toast"></div>
 
@@ -1071,6 +1077,69 @@ let ALL_WORDS = []; // every word from every lesson file (used to accept synonym
 
 function chosenWords() { return wordsForLessons(saved.lessons); }
 
+/* ---------- Order: Random (default) or Lesson order — one setting for every mode ---------- */
+// Lesson order = book order through the chosen range: lowest lesson first, then the
+// order the words sit in that lesson's file. Each mode remembers the last word it showed.
+function lessonOrderOn() { return saved.wordOrder === "lesson"; }
+function savePlace(mode, word) {
+  if (!lessonOrderOn() || !word) return;
+  if (!saved.orderPlace || typeof saved.orderPlace !== "object") saved.orderPlace = {};
+  saved.orderPlace[mode] = wordKey(word);
+  persist();
+}
+// Where to pick up: the word after the one this mode showed last, or the start
+// of the range if that word isn't in the range any more.
+function startIndexAfterPlace(mode, words) {
+  const key = saved.orderPlace && saved.orderPlace[mode];
+  const at = key ? words.findIndex(w => wordKey(w) === key) : -1;
+  return at < 0 ? 0 : (at + 1) % words.length;
+}
+function orderCountText(index, total) {
+  return lessonOrderOn() ? `${index + 1} of ${total} · lesson order` : `${index + 1} / ${total}`;
+}
+function orderButtonsHTML() {
+  return `<button class="lp${lessonOrderOn() ? "" : " on"}" data-order="random">🔀 Random</button>` +
+         `<button class="lp${lessonOrderOn() ? " on" : ""}" data-order="lesson">📖 Lesson order</button>`;
+}
+function wireOrderButtons(root) {
+  root.querySelectorAll("[data-order]").forEach(button => button.onclick = () => setWordOrder(button.dataset.order));
+}
+function renderHomeOrder() { const el = $("#home-order"); el.innerHTML = orderButtonsHTML(); wireOrderButtons(el); }
+// Switching mid-session keeps the card on screen and only changes what comes next.
+function reorderSession(session) {
+  if (!session || !session.order.length) return null;
+  const current = session.order[Math.min(Math.max(session.index, 0), session.order.length - 1)];
+  if (lessonOrderOn()) {
+    session.order = session.words.slice();
+    session.index = Math.max(0, session.order.indexOf(current));
+  } else {
+    session.order = [current, ...shuffle(session.words.filter(w => w !== current))];
+    session.index = 0;
+  }
+  return current;
+}
+function setWordOrder(value) {
+  const next = value === "lesson" ? "lesson" : "random";
+  if ((saved.wordOrder || "random") === next) return;
+  saved.wordOrder = next; persist();
+  renderHomeOrder();
+  if (slideshow) {
+    const before = slideshow.index;
+    const current = reorderSession(slideshow);
+    if (slideshow.request && slideshow.request.wordIndex === before) slideshow.request.wordIndex = slideshow.index;
+    $("#sl-count").textContent = orderCountText(slideshow.index, slideshow.order.length);
+    savePlace("slideshow", current);
+    renderSlideOptions();
+  }
+  if (listen) {
+    const current = reorderSession(listen);
+    $("#ls-count").textContent = orderCountText(listen.index, listen.order.length);
+    savePlace("listen", current);
+  }
+  renderListenOptions();
+  if (quiz && quiz.word) savePlace("quiz", quiz.word);
+}
+
 /* "1–4, 7, 10–13" style label for the header. */
 function describeLessons(lessons) {
   const sorted = lessons.slice().sort((a, b) => a - b);
@@ -1150,6 +1219,7 @@ function setUpRangeSlider() {
 }
 
 function renderHome() {
+  renderHomeOrder();
   const count = chosenWords().length;
   const withKanji = chosenWords().filter(w => w.kanji).length;
   $("#wordcount").innerHTML = count
@@ -1237,6 +1307,10 @@ function renderSlideOptions() {
   $("#slopts").innerHTML = `
     <div class="slrow">
       <span class="sllab">Order</span>
+      <div class="extras" id="sl-order">${orderButtonsHTML()}</div>
+    </div>
+    <div class="slrow">
+      <span class="sllab">Direction</span>
       <div class="extras">
         <button class="lp${slideDirection() === "ja-en" ? " on" : ""}" data-dir="ja-en">日本語 → EN</button>
         <button class="lp${slideDirection() === "en-ja" ? " on" : ""}" data-dir="en-ja">EN → 日本語</button>
@@ -1275,6 +1349,7 @@ function renderSlideOptions() {
     </div>
     <div class="testresult" id="sltestresult"></div>`;
 
+  wireOrderButtons($("#sl-order"));
   $("#slopts").querySelectorAll("[data-dir]").forEach(button => button.onclick = () => {
     saved.slideDirection = button.dataset.dir; persist(); renderSlideOptions();   // from the next word
   });
@@ -1308,7 +1383,8 @@ function startSlideshow() {
   const words = chosenWords();
   if (!words.length) return;
   $("#sl-sound").style.display = "none";
-  slideshow = { words, order: shuffle(words), index: 0, paused: false, timers: [], token: 0, request: null, readModes: new Set(), phase: "main", lessonIndex: 0 };
+  const inLessonOrder = lessonOrderOn();
+  slideshow = { words, order: inLessonOrder ? words.slice() : shuffle(words), index: inLessonOrder ? startIndexAfterPlace("slideshow", words) : 0, paused: false, timers: [], token: 0, request: null, readModes: new Set(), phase: "main", lessonIndex: 0 };
   $("#sl-play").textContent = "⏸ Pause";
   $("#slopts").hidden = true;
   renderSlideOptions();
@@ -1461,7 +1537,10 @@ function showSlide() {
   clearSlideTimers();
   if (skipNextCancel) skipNextCancel = false;   // right after the unlock: don't clear 「はじめます」
   else stopSpeaking();
-  if (slideshow.index >= slideshow.order.length) { slideshow.order = shuffle(slideshow.words); slideshow.index = 0; }
+  if (slideshow.index >= slideshow.order.length) {   // past the end: lesson order loops, random reshuffles
+    if (!lessonOrderOn()) slideshow.order = shuffle(slideshow.words);
+    slideshow.index = 0;
+  }
   if (slideshow.index < 0) slideshow.index = slideshow.order.length - 1;
 
   const word = slideshow.order[slideshow.index];
@@ -1484,7 +1563,8 @@ function showSlide() {
   card.classList.remove("revealed");
   englishEl.classList.toggle("show", askFirst);    // EN → 日本語 shows the English straight away
   card.classList.remove("in"); void card.offsetWidth; card.classList.add("in");
-  $("#sl-count").textContent = `${slideshow.index + 1} / ${slideshow.order.length}`;
+  $("#sl-count").textContent = orderCountText(slideshow.index, slideshow.order.length);
+  savePlace("slideshow", word);
   scrollToNewWord();
 
   const reveal = () => {
@@ -1747,6 +1827,10 @@ function hideThinkBar(barSelector = "#ls-bar") {
 function renderListenOptions() {
   $("#lsopts").innerHTML = `
     <div class="slrow">
+      <span class="sllab">Order</span>
+      <div class="extras" id="ls-order">${orderButtonsHTML()}</div>
+    </div>
+    <div class="slrow">
       <span class="sllab">Voice</span><span class="slend">🐢</span>
       <input type="range" id="lsvoice" min="${VOICE_MIN}" max="${VOICE_MAX}" step="0.05" value="${voiceSpeed()}" aria-label="Voice speed">
       <span class="slend">🐇</span>
@@ -1764,6 +1848,7 @@ function renderListenOptions() {
       <span class="slend">10s</span>
       <span class="pacenum" id="lsnextnum">${answerSeconds()}s <i>after answer</i></span>
     </div>`;
+  wireOrderButtons($("#ls-order"));
   const voiceSlider = $("#lsvoice"), thinkSlider = $("#lsthink"), nextSlider = $("#lsnext");
   voiceSlider.oninput = () => { saved.voiceRate = Number(voiceSlider.value); $("#lsvoicenum").innerHTML = `${voiceSpeed().toFixed(2)}× <i>${voiceLabel()}</i>`; };
   thinkSlider.oninput = () => { saved.thinkWait = Number(thinkSlider.value); $("#lsthinknum").innerHTML = `${thinkSeconds()}s <i>after question</i>`; };
@@ -1775,7 +1860,8 @@ function startListen() {
   const words = chosenWords();
   if (!words.length) return;
   $("#ls-sound").style.display = "none";
-  listen = { words, order: shuffle(words), index: 0, paused: false, timers: [], token: 0 };
+  const inLessonOrder = lessonOrderOn();
+  listen = { words, order: inLessonOrder ? words.slice() : shuffle(words), index: inLessonOrder ? startIndexAfterPlace("listen", words) : 0, paused: false, timers: [], token: 0 };
   $("#ls-play").textContent = "⏸ Pause";
   renderListenOptions();
   showScreen("s-listen");
@@ -1789,7 +1875,10 @@ function showListenCard() {
   if (!listen) return;
   clearListenTimers();
   stopSpeaking();
-  if (listen.index >= listen.order.length) { listen.order = shuffle(listen.words); listen.index = 0; }
+  if (listen.index >= listen.order.length) {
+    if (!lessonOrderOn()) listen.order = shuffle(listen.words);
+    listen.index = 0;
+  }
   if (listen.index < 0) listen.index = listen.order.length - 1;
 
   const word = listen.order[listen.index];
@@ -1803,7 +1892,8 @@ function showListenCard() {
   $("#ls-answer").classList.add("hidden");
   hideThinkBar();
   card.classList.remove("in"); void card.offsetWidth; card.classList.add("in");
-  $("#ls-count").textContent = `${listen.index + 1} / ${listen.order.length}`;
+  $("#ls-count").textContent = orderCountText(listen.index, listen.order.length);
+  savePlace("listen", word);
   if (listen.paused) { revealAnswer(); return; }
 
   const goToNextCard = () => { if (!isStillCurrent()) return; listen.index++; showListenCard(); };
@@ -1891,10 +1981,21 @@ function pickRoundWords(pool) {
   return picked;
 }
 
+// Lesson order: the next ten words in book order from where the last round stopped.
+function nextLessonOrderRound(pool) {
+  if (!pool.length) return [];
+  const start = startIndexAfterPlace("quiz", pool);
+  const round = [];
+  for (let i = 0; i < Math.min(ROUND_SIZE, pool.length); i++) round.push(pool[(start + i) % pool.length]);
+  return round;
+}
+
 function startQuiz(specificWords) {
-  const words = specificWords || pickRoundWords(chosenWords());
+  const inLessonOrder = !specificWords && lessonOrderOn();   // "Retry misses" keeps its own list
+  const pool = chosenWords();
+  const words = specificWords || (inLessonOrder ? nextLessonOrderRound(pool) : pickRoundWords(pool));
   if (!words.length) return;
-  quiz = { words: shuffle(words), index: 0, results: [], answered: false };
+  quiz = { words: inLessonOrder ? words : shuffle(words), index: 0, results: [], answered: false, lessonRun: inLessonOrder, pool };
   showScreen("s-quiz");
   showQuestion();
 }
@@ -1905,7 +2006,14 @@ function showQuestion() {
   quiz.answered = false;
 
   $("#q-prog").style.width = `${100 * quiz.index / quiz.words.length}%`;
-  $("#q-info").textContent = `${quiz.index + 1} / ${quiz.words.length} · ✓ ${correctSoFar}`;
+  quiz.word = word;
+  if (quiz.lessonRun && lessonOrderOn()) {
+    const place = quiz.pool.indexOf(word);
+    $("#q-info").textContent = `${orderCountText(place, quiz.pool.length)} · ✓ ${correctSoFar}`;
+    savePlace("quiz", word);
+  } else {
+    $("#q-info").textContent = `${quiz.index + 1} / ${quiz.words.length} · ✓ ${correctSoFar}`;
+  }
   $("#q-en").textContent = word.english;
   $("#q-stamp").textContent = `第${word.lesson}課`;
 
