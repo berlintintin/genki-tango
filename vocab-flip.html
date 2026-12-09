@@ -277,6 +277,49 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
 .res .typed{font-size:13px;color:var(--bad)}
 .res button{font-size:20px;padding:4px 8px}
 
+/* =========================================================================
+   Particle partners — words grouped by the particle they go with
+   ========================================================================= */
+.pp-tabs{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}
+.pp-tabs .lp{padding:7px 13px;font-size:15px;font-weight:800;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--muted)}
+.pp-tabs .lp.on{border-color:var(--ink);background:var(--hi-soft);color:var(--ink)}
+.pp-tabs .lp small{font-size:11.5px;font-weight:600;margin-left:4px;opacity:.75}
+.pp-tabs .lp .jp{color:var(--vermilion)}
+.pp-list{margin-top:14px;border-top:1.5px solid var(--line)}
+.pp-row{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;width:100%;text-align:left;padding:11px 4px;border-bottom:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.pp-row:hover{background:var(--card)}
+.pp-row.speaking{background:var(--hi-soft)}
+.pp-row .w{font-size:22px;font-weight:800;line-height:1.5}
+.pp-row .w rt{font-size:.5em;font-weight:600;color:var(--muted)}
+.pp-row .m{grid-column:1;font-size:14px;color:var(--muted)}
+.pp-row .pat{grid-column:1 / -1;font-size:15.5px;color:var(--muted)}
+.pp-row .ls{grid-row:1;grid-column:2;color:var(--vermilion);border:1.5px solid var(--vermilion);border-radius:7px;padding:1px 6px 0;font-weight:900;font-size:12.5px;transform:rotate(4deg)}
+.pp-row .pt,.pp-card .pt,.pp-fb .pt{color:var(--vermilion);font-weight:900;font-size:1.15em;margin:0 2px}
+.pp-empty{padding:18px 4px;color:var(--muted)}
+/* "Which particle?" quiz */
+.pp-card{margin-top:18px;padding:40px 20px 24px;background:var(--card);border:2px solid var(--ink);border-radius:20px;box-shadow:4px 5px 0 var(--shadow);text-align:center;position:relative}
+.pp-card .w{font-size:clamp(34px,10vw,52px);font-weight:900;line-height:1.5}
+.pp-card .w rt{font-size:.42em;font-weight:600;color:var(--muted)}
+.pp-card .m{font-size:17px;color:var(--muted);margin-top:2px}
+.pp-card .pat{margin-top:14px;font-size:21px;font-weight:600}
+.pp-blank{display:inline-block;min-width:1.8em;padding:0 6px;margin:0 3px;border:2px dashed var(--vermilion);border-radius:8px;color:var(--vermilion);font-weight:900}
+.pp-choices{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px auto 0;max-width:420px}
+.pp-choices button{font-size:30px;font-weight:900;padding:12px 0;border:2px solid var(--ink);border-radius:14px;background:var(--card);color:var(--ink);box-shadow:2px 3px 0 var(--shadow)}
+.pp-choices button:disabled{cursor:default}
+.pp-choices button.right{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.pp-choices button.wrong{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.pp-fb{display:none;margin-top:16px;padding:14px 16px;border-radius:14px;text-align:center}
+.pp-fb.show{display:block}
+.pp-fb.ok{background:var(--ok-soft);border:1.5px solid var(--ok)}
+.pp-fb.bad{background:var(--bad-soft);border:1.5px solid var(--bad)}
+.pp-fb .head{font-weight:900;font-size:19px}
+.pp-fb .full{margin-top:6px;font-size:19px}
+.pp-fb .ex{margin-top:12px;text-align:left;padding:8px 12px;border-left:3px solid var(--hi);background:var(--card);border-radius:0 8px 8px 0}
+.pp-fb .ex-ja{font-size:19px;line-height:2}
+.pp-fb .ex-ja .target{color:var(--vermilion);font-weight:700}
+.pp-fb .ex-ja rt{font-size:.5em;color:var(--muted)}
+.pp-fb .ex-en{font-size:14px;color:var(--muted)}
+
 /* signature badge */
 .sig{margin:34px auto 0;display:flex;align-items:center;justify-content:center;gap:11px;line-height:1;user-select:none}
 .logo{display:inline-flex;flex-direction:column;align-items:center;line-height:1;color:var(--bad);font-weight:800;font-size:19px;letter-spacing:.04em;border:2px solid var(--bad);border-radius:11px;padding:6px 15px 5px;background:rgba(255,255,255,.5)}
@@ -321,6 +364,7 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
     <button class="mode" id="btn-slides"><span class="ic">🎧</span><span><b>Slideshow</b><span>Words flip by (random or lesson order) and get read aloud with their meaning. Just watch and listen.</span></span></button>
     <button class="mode" id="btn-listen"><span class="ic">🚌</span><span><b>Listen &amp; answer</b><span>Hands-free quiz. Hears "How do you say …?", gives you time to answer in your head, then says the Japanese.</span></span></button>
     <button class="mode" id="btn-stories"><span class="ic">📚</span><span><b>Story time</b><span>Long, silly stories made from the lesson vocab. Read along while it's read aloud — tap any sentence to jump there.</span></span></button>
+    <button class="mode" id="btn-particles"><span class="ic">🔗</span><span><b>Particle partners</b><span>Which words go with に, が, を, で and と — tap to hear them, or try the "Which particle?" quiz.</span></span></button>
     <button class="mode" id="btn-quiz"><span class="ic">⌨️</span><span><b>Quiz</b><span>See the English, type the word in hiragana or katakana. Ten words a round, graded at the end.</span></span></button>
   </div>
   <div class="stats" id="stats"></div>
@@ -438,6 +482,44 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
   <div class="next" id="q-nextrow" style="display:none"><button class="btn primary" id="q-next">Next word</button></div>
 </section>
 
+<!-- ============================ PARTICLE PARTNERS ============================ -->
+<section class="screen" id="s-particles">
+  <div class="st-top"><button class="btn quiet small" id="pp-home">✕ Close</button></div>
+  <h2 style="margin-top:14px">Particle partners</h2>
+  <p class="lede">Which particle goes with which word, in your lesson range. Tap a word to hear it with its particles.</p>
+  <div class="row" style="margin-top:12px"><button class="btn primary" id="pp-quizbtn">🎯 Which particle? quiz</button></div>
+  <div class="pp-tabs" id="pp-tabs" role="tablist"></div>
+  <div class="pp-list" id="pp-list"></div>
+</section>
+
+<section class="screen" id="s-pquiz">
+  <div class="topbar">
+    <button class="btn quiet small" id="pq-stop">Stop</button>
+    <div class="prog"><i id="pq-prog"></i></div>
+    <span class="qinfo" id="pq-info"></span>
+  </div>
+  <div class="slopts" id="pqopts"></div>
+  <div class="pp-card" id="pq-card">
+    <span class="stamp" id="pq-stamp"></span>
+    <div class="w kj" id="pq-word"></div>
+    <div class="m" id="pq-meaning"></div>
+    <div class="pat" id="pq-pattern"></div>
+    <div class="sunbox" id="pq-sun" aria-hidden="true"><div class="rays"></div><div class="sun"></div></div>
+  </div>
+  <div class="pp-choices" id="pq-choices"></div>
+  <div class="pp-fb" id="pq-fb"></div>
+  <div class="next" id="pq-nextrow" style="display:none"><button class="btn primary" id="pq-next">Next ›</button></div>
+  <div id="pq-done" style="display:none">
+    <h2>Round done</h2>
+    <div class="score" id="pq-score"></div>
+    <div class="row">
+      <button class="btn primary" id="pq-again">Play another round</button>
+      <button class="btn" id="pq-list">Back to the list</button>
+    </div>
+    <div class="results" id="pq-results"></div>
+  </div>
+</section>
+
 <!-- ============================ RESULTS ============================ -->
 <section class="screen" id="s-done">
   <h2>Round done</h2>
@@ -451,7 +533,7 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
   <div class="results" id="d-list"></div>
 </section>
 
-<div class="sig"><span class="logo"><span class="brand">ハインゼの<b>楽</b>しさ</span><small>Fun by Heinze</small></span><span class="yr">2026</span><span class="ver" title="Build label — if a phone shows an older one, it has a saved copy">v12.07b</span></div>
+<div class="sig"><span class="logo"><span class="brand">ハインゼの<b>楽</b>しさ</span><small>Fun by Heinze</small></span><span class="yr">2026</span><span class="ver" title="Build label — if a phone shows an older one, it has a saved copy">v12.08a</span></div>
 </div>
 <div class="toast" id="toast"></div>
 
@@ -1154,6 +1236,8 @@ function setWordOrder(value) {
   }
   renderListenOptions();
   if (quiz && quiz.word) savePlace("quiz", quiz.word);
+  if (typeof renderParticleQuizOptions === "function") renderParticleQuizOptions();
+  if (particleQuiz && particleQuiz.question) savePlace("particleQuiz", particleQuiz.question.word);
 }
 
 /* "1–4, 7, 10–13" style label for the header. */
@@ -1241,7 +1325,7 @@ function renderHome() {
   $("#wordcount").innerHTML = count
     ? `<b>${count}</b> words, ${withKanji} with kanji`
     : "Pick at least one lesson to start.";
-  $("#btn-slides").disabled = $("#btn-quiz").disabled = $("#btn-listen").disabled = count === 0;
+  $("#btn-slides").disabled = $("#btn-quiz").disabled = $("#btn-listen").disabled = $("#btn-particles").disabled = count === 0;
   $("#lessonlabel").textContent = saved.lessons.length ? describeLessons(saved.lessons) : "";
 
   const rounds = saved.rounds || [];
@@ -1990,9 +2074,10 @@ document.addEventListener("visibilitychange", () => {
 const ROUND_SIZE = 10;
 let quiz = null; // { words, index, results, answered }
 
-function pickRoundWords(pool) {
+function pickRoundWords(pool, missTable = saved.missCounts) {
   // Weighted pick without repeats: each past miss makes a word 2× more likely.
-  const candidates = pool.map(word => ({ word, weight: 1 + 2 * (saved.missCounts[wordKey(word)] || 0) }));
+  // (The particle quiz passes its own table of misses.)
+  const candidates = pool.map(word => ({ word, weight: 1 + 2 * (missTable[wordKey(word)] || 0) }));
   const picked = [];
   while (picked.length < ROUND_SIZE && candidates.length) {
     const total = candidates.reduce((sum, c) => sum + c.weight, 0);
@@ -2008,9 +2093,9 @@ function pickRoundWords(pool) {
 }
 
 // Lesson order: the next ten words in book order from where the last round stopped.
-function nextLessonOrderRound(pool) {
+function nextLessonOrderRound(pool, mode = "quiz") {
   if (!pool.length) return [];
-  const start = startIndexAfterPlace("quiz", pool);
+  const start = startIndexAfterPlace(mode, pool);
   const round = [];
   for (let i = 0; i < Math.min(ROUND_SIZE, pool.length); i++) round.push(pool[(start + i) % pool.length]);
   return round;
@@ -2836,6 +2921,335 @@ function showParticlesOnCard(word, kanaEl) {
   line.innerHTML = pattern ? particlesHtml(pattern) : "";
   line.style.display = pattern ? "" : "none";
 }
+
+/* =========================================================================
+   14. Particle partners — the particle data turned around: instead of
+       "this word takes を", it's "these words take を".
+       Built from window.VOCAB_PARTICLES (vocab-particles.js), which isn't changed.
+   ========================================================================= */
+const PARTICLE_TABS = ["に", "が", "を", "で", "と"];   // one tab each, plus "Two particles"
+const TWO_PARTICLES_TAB = "two";
+
+// The particle slots in a pattern, each a list of the particles allowed there:
+//   "person 「に」 thing 「を」" → [["に"], ["を"]]      "place 「に/へ」" → [["に", "へ"]]
+function particleSlots(pattern) {
+  return (pattern.match(/「[^」]*」/g) || []).map(slot => slot.slice(1, -1).split("/").map(p => p.trim()).filter(Boolean));
+}
+
+// Group the words in the lesson range by particle tab. Words keep book order
+// (lesson by lesson), because chosenWords() already gives them in that order.
+//   に/へ counts as に (へ has no tab), を/で goes under both を and で,
+//   and words with two particle slots also go under "Two particles".
+function groupWordsByParticle() {
+  const groups = { [TWO_PARTICLES_TAB]: [] };
+  PARTICLE_TABS.forEach(particle => groups[particle] = []);
+  chosenWords().forEach(word => {
+    const pattern = particlesFor(word);
+    if (!pattern) return;
+    const slots = particleSlots(pattern);
+    const tabsForThisWord = new Set();
+    slots.forEach(choices => choices.forEach(particle => { if (groups[particle]) tabsForThisWord.add(particle); }));
+    tabsForThisWord.forEach(particle => groups[particle].push(word));
+    if (slots.length >= 2) groups[TWO_PARTICLES_TAB].push(word);
+  });
+  return groups;
+}
+
+// The word with furigana over its kanji (or just the kana if it has no kanji).
+const wordWithFurigana = word => word.kanji ? noteRuby(word.kanji, word.kana) : escapeHtml(word.kana);
+
+// What to say for a word and its pattern: the word and particles in the Japanese
+// voice; role words like "person" or "place" in English, so they're understandable.
+function wordAndPatternLines(word) {
+  const lines = [{ text: speakableKana(word.kana), lang: "ja-JP", rate: japaneseRate() }];
+  particlesFor(word).replace(/〜/g, "").split(/(「[^」]*」)/).forEach(part => {
+    const slot = part.match(/^「([^」]*)」$/);
+    if (slot) slot[1].split("/").forEach((particle, i) => {
+      if (i > 0) lines.push({ text: "or", lang: "en-US", rate: englishRate() });
+      lines.push({ text: particle, lang: "ja-JP", rate: japaneseRate() });
+    });
+    else if (/[A-Za-z]/.test(part)) lines.push({ text: part.trim(), lang: "en-US", rate: englishRate() });
+  });
+  return lines;
+}
+
+// Queue some lines straight away (called from a tap, so iPhones allow it).
+// `whenDone` runs after the last line, if given.
+function speakNow(lines, whenDone) {
+  if (!GameVoice.enabled || !("speechSynthesis" in window) || !lines.length) { if (whenDone) whenDone(); return; }
+  stopSpeaking();
+  try {
+    safeResume();
+    lines.forEach((line, i) => {
+      const utterance = makeUtterance(line.text, line.lang, line.rate);
+      if (i === lines.length - 1 && whenDone) utterance.onend = utterance.onerror = whenDone;
+      speechSynthesis.speak(utterance);
+    });
+  } catch (err) { if (whenDone) whenDone(); }
+}
+
+/* ---------- the list screen ---------- */
+function particleTab() {
+  return saved.particleTab === TWO_PARTICLES_TAB || PARTICLE_TABS.includes(saved.particleTab) ? saved.particleTab : PARTICLE_TABS[0];
+}
+
+function renderParticleScreen() {
+  const groups = groupWordsByParticle();
+  const tab = particleTab();
+  $("#pp-tabs").innerHTML = PARTICLE_TABS.concat(TWO_PARTICLES_TAB).map(key => {
+    const label = key === TWO_PARTICLES_TAB ? "Two particles" : `<span class="jp">${key}</span>`;
+    return `<button class="lp${key === tab ? " on" : ""}" role="tab" aria-selected="${key === tab}" data-tab="${key}">${label}<small>${groups[key].length}</small></button>`;
+  }).join("");
+  $("#pp-tabs").querySelectorAll("[data-tab]").forEach(button => button.onclick = () => {
+    saved.particleTab = button.dataset.tab; persist(); renderParticleScreen();
+  });
+
+  const words = groups[tab];
+  const list = $("#pp-list");
+  list.innerHTML = words.length
+    ? words.map((word, i) => `<button class="pp-row" data-i="${i}">
+        <span class="w kj">${wordWithFurigana(word)}</span>
+        <span class="ls">第${word.lesson}課</span>
+        <span class="m">${escapeHtml(word.english)}</span>
+        <span class="pat">${particlesHtml(particlesFor(word))}</span>
+      </button>`).join("")
+    : `<div class="pp-empty">${window.VOCAB_PARTICLES && Object.keys(window.VOCAB_PARTICLES).length
+        ? "No words with this particle in your lesson range. Try a wider range on the home screen."
+        : "The particle list (vocab-particles.js) didn't load. Put it in the same folder as this page."}</div>`;
+  list.querySelectorAll(".pp-row").forEach(row => row.onclick = () => {
+    list.querySelectorAll(".pp-row.speaking").forEach(r => r.classList.remove("speaking"));
+    row.classList.add("speaking");
+    speakNow(wordAndPatternLines(words[Number(row.dataset.i)]), () => row.classList.remove("speaking"));
+    if (!GameVoice.enabled) setTimeout(() => row.classList.remove("speaking"), 600);
+  });
+  // The quiz needs at least one word with a particle that has a button.
+  $("#pp-quizbtn").disabled = !particleQuizPool().length;
+}
+
+function showParticleScreen() {
+  stopSpeaking();
+  renderParticleScreen();
+  showScreen("s-particles");
+}
+$("#btn-particles").onclick = () => { GameVoice.unlock(); showParticleScreen(); };
+$("#pp-home").onclick = () => { stopSpeaking(); renderHome(); showScreen("s-home"); };
+
+/* ---------- "Which particle?" quiz: a word, four particle buttons ---------- */
+let particleQuiz = null; // { words, index, results, answered, lessonRun, pool, timers, question }
+
+// Words that can be asked: in range, with at least one slot whose particle has a button.
+function particleQuizPool() {
+  return chosenWords().filter(word => particleSlots(particlesFor(word)).some(choices => choices.some(p => PARTICLE_TABS.includes(p))));
+}
+const sunTimerOn = () => !!saved.particleSunTimer;
+
+function renderParticleQuizOptions() {
+  $("#pqopts").innerHTML = `
+    <div class="slrow">
+      <span class="sllab">Order</span>
+      <div class="extras" id="pq-order">${orderButtonsHTML()}</div>
+    </div>
+    <div class="slrow">
+      <span class="sllab">Timer</span>
+      <div class="extras"><button class="lp${sunTimerOn() ? " on" : ""}" id="pqtimer" aria-pressed="${sunTimerOn()}">☀️ Rising sun timer</button></div>
+    </div>
+    ${sunTimerOn() ? `<div class="slrow">
+      <span class="sllab">Think</span><span class="slend">1s</span>
+      <input type="range" id="pqthink" min="1" max="10" step="1" value="${thinkSeconds()}" aria-label="Seconds to answer before the sun is up">
+      <span class="slend">10s</span>
+      <span class="pacenum" id="pqthinknum">${thinkSeconds()}s <i>to answer</i></span>
+    </div>` : ""}
+    <div class="slrow">
+      <span class="sllab">Voice</span><span class="slend">🐢</span>
+      <input type="range" id="pqvoice" min="${VOICE_MIN}" max="${VOICE_MAX}" step="0.05" value="${voiceSpeed()}" aria-label="Voice speed">
+      <span class="slend">🐇</span>
+      <span class="pacenum" id="pqvoicenum">${voiceSpeed().toFixed(2)}× <i>${voiceLabel()}</i></span>
+    </div>`;
+  wireOrderButtons($("#pq-order"));   // the same Order setting as every other mode (next round)
+  $("#pqtimer").onclick = () => {
+    saved.particleSunTimer = !sunTimerOn(); persist(); renderParticleQuizOptions();
+    // Turned on or off mid-question: start or stop the sun for this question too.
+    if (particleQuiz && !particleQuiz.answered && particleQuiz.question) startParticleTimer();
+  };
+  const thinkSlider = $("#pqthink");
+  if (thinkSlider) {   // shared with Listen & answer's Think slider
+    thinkSlider.oninput = () => { saved.thinkWait = Number(thinkSlider.value); $("#pqthinknum").innerHTML = `${thinkSeconds()}s <i>to answer</i>`; };
+    thinkSlider.onchange = persist;
+  }
+  const voiceSlider = $("#pqvoice");
+  voiceSlider.oninput = () => { saved.voiceRate = Number(voiceSlider.value); $("#pqvoicenum").innerHTML = `${voiceSpeed().toFixed(2)}× <i>${voiceLabel()}</i>`; };
+  voiceSlider.onchange = persist;
+}
+
+function clearParticleTimers() {
+  if (!particleQuiz) return;
+  particleQuiz.timers.forEach(clearTimeout);
+  particleQuiz.timers = [];
+}
+
+function startParticleQuiz() {
+  const pool = particleQuizPool();
+  if (!pool.length) return;
+  const inLessonOrder = lessonOrderOn();
+  const words = inLessonOrder ? nextLessonOrderRound(pool, "particleQuiz") : pickRoundWords(pool, saved.particleMisses || {});
+  particleQuiz = { words: inLessonOrder ? words : shuffle(words), index: 0, results: [], answered: false, lessonRun: inLessonOrder, pool, timers: [], question: null };
+  renderParticleQuizOptions();
+  $("#pq-done").style.display = "none";
+  ["#pq-card", "#pq-choices", "#pqopts"].forEach(sel => $(sel).style.display = "");
+  showScreen("s-pquiz");
+  showParticleQuestion();
+}
+
+// Pick which particle slot to ask about, and the four buttons.
+function makeParticleQuestion(word) {
+  const pattern = particlesFor(word);
+  const slots = particleSlots(pattern);
+  const askable = slots.map((choices, i) => i).filter(i => slots[i].some(p => PARTICLE_TABS.includes(p)));
+  const slotIndex = askable[Math.floor(Math.random() * askable.length)];
+  const allowed = slots[slotIndex];                                     // every particle that's right here
+  const rightOnes = allowed.filter(p => PARTICLE_TABS.includes(p));
+  const rightButton = rightOnes[Math.floor(Math.random() * rightOnes.length)];
+  const wrongButtons = shuffle(PARTICLE_TABS.filter(p => !allowed.includes(p))).slice(0, 3);
+  return { word, pattern, slotIndex, allowed, choices: shuffle([rightButton, ...wrongButtons]) };
+}
+
+// The pattern with the asked-about slot shown as a dashed box.
+function patternWithBlank(pattern, slotIndex) {
+  let slotCount = -1;
+  return pattern.split(/(「[^」]*」)/).map(part => {
+    const slot = part.match(/^「([^」]*)」$/);
+    if (!slot) return escapeHtml(part);
+    slotCount++;
+    return slotCount === slotIndex ? `<span class="pp-blank">？</span>` : `<b class="pt">${escapeHtml(slot[1])}</b>`;
+  }).join("");
+}
+
+function showParticleQuestion() {
+  const quizState = particleQuiz;
+  clearParticleTimers();
+  stopSpeaking();
+  const word = quizState.words[quizState.index];
+  const question = makeParticleQuestion(word);
+  quizState.question = question;
+  quizState.answered = false;
+
+  const correctSoFar = quizState.results.filter(r => r.correct).length;
+  $("#pq-prog").style.width = `${100 * quizState.index / quizState.words.length}%`;
+  if (quizState.lessonRun && lessonOrderOn()) {
+    $("#pq-info").textContent = `${orderCountText(quizState.pool.indexOf(word), quizState.pool.length)} · ✓ ${correctSoFar}`;
+    savePlace("particleQuiz", word);
+  } else {
+    $("#pq-info").textContent = `${quizState.index + 1} / ${quizState.words.length} · ✓ ${correctSoFar}`;
+  }
+  $("#pq-stamp").textContent = `第${word.lesson}課`;
+  $("#pq-word").innerHTML = wordWithFurigana(word);
+  $("#pq-meaning").textContent = word.english;
+  $("#pq-pattern").innerHTML = patternWithBlank(question.pattern, question.slotIndex);
+  $("#pq-choices").innerHTML = question.choices.map(p => `<button data-p="${p}" lang="ja">${p}</button>`).join("");
+  $("#pq-choices").querySelectorAll("[data-p]").forEach(button => button.onclick = () => answerParticle(button.dataset.p));
+  $("#pq-fb").className = "pp-fb";
+  $("#pq-fb").innerHTML = "";
+  $("#pq-nextrow").style.display = "none";
+  resetSun("#pq-sun");
+  const card = $("#pq-card");
+  card.classList.remove("in"); void card.offsetWidth; card.classList.add("in");
+
+  speakNow([{ text: speakableKana(word.kana), lang: "ja-JP", rate: japaneseRate() }]);
+  startParticleTimer();
+}
+
+// ☀️ timer: the sun rises over the Think time; if it's fully up before you answer, time's up.
+function startParticleTimer() {
+  const quizState = particleQuiz;
+  clearParticleTimers();
+  $("#pq-sun").style.display = sunTimerOn() ? "" : "none";   // no empty gap when the timer is off
+  resetSun("#pq-sun");
+  if (!sunTimerOn()) return;
+  const thinkMs = thinkSeconds() * 1000;
+  const schedule = (fn, ms) => quizState.timers.push(setTimeout(fn, ms));
+  startSunrise(thinkMs, "#pq-sun", schedule);
+  schedule(() => { if (particleQuiz === quizState && !quizState.answered) answerParticle(null); }, thinkMs);
+}
+
+// `picked` is the particle tapped, or null when the sun timer ran out.
+function answerParticle(picked) {
+  const quizState = particleQuiz;
+  if (!quizState || quizState.answered) return;
+  quizState.answered = true;
+  // Answered before the sun was up: stop the timer and hide the half-risen sun.
+  // (When time runs out, the sun is fully up and stays, with its rays.)
+  if (picked !== null) { clearParticleTimers(); hideSunIfStillRising("#pq-sun"); }
+  const { word, allowed, pattern } = quizState.question;
+  const correct = picked !== null && allowed.includes(picked);
+  quizState.results.push({ word, correct, picked, pattern });
+
+  // Colour the buttons: every right one green, a wrong pick red.
+  $("#pq-choices").querySelectorAll("[data-p]").forEach(button => {
+    button.disabled = true;
+    if (allowed.includes(button.dataset.p)) button.classList.add("right");
+    else if (button.dataset.p === picked) button.classList.add("wrong");
+  });
+  $("#pq-pattern").innerHTML = particlesHtml(pattern);   // fill in the blank
+
+  // Misses make a word come up more often in Random order (like the typing quiz).
+  if (!saved.particleMisses || typeof saved.particleMisses !== "object") saved.particleMisses = {};
+  const key = wordKey(word);
+  if (correct) { if (saved.particleMisses[key]) saved.particleMisses[key]--; if (!saved.particleMisses[key]) delete saved.particleMisses[key]; }
+  else saved.particleMisses[key] = (saved.particleMisses[key] || 0) + 1;
+  persist();
+
+  const head = correct ? "✓ Right!" : picked === null ? "☀️ Time's up" : "✗ Not quite";
+  const others = allowed.length > 1 ? ` <small>(${allowed.join(" or ")} both work here)</small>` : "";
+  let html = `<div class="head">${head}${others}</div>
+    <div class="full"><span class="kj">${wordWithFurigana(word)}</span> — ${particlesHtml(pattern)}</div>`;
+  const notes = notesFor(word);
+  if (notes && notes.ja && window.StoryEngine) {   // example sentence from vocab-notes.js, if it's there
+    const { units } = StoryEngine.parseSentence(notes.ja);
+    html += `<div class="ex"><div class="ex-ja kj">${units.map(u =>
+      `<span class="${u.kind === "vocab" ? "target" : ""}">${noteRuby(u.surface, u.reading)}</span>`).join("")}</div>
+      <div class="ex-en">${escapeHtml(notes.en || "")}</div></div>`;
+  }
+  const feedback = $("#pq-fb");
+  feedback.className = `pp-fb show ${correct ? "ok" : "bad"}`;
+  feedback.innerHTML = html;
+  $("#pq-nextrow").style.display = "";
+  $("#pq-next").textContent = quizState.index + 1 < quizState.words.length ? "Next ›" : "See results";
+  if (correct) GameVoice.sfx.snap(); else GameVoice.sfx.wrong();
+  setTimeout(() => { if (particleQuiz === quizState && quizState.answered) speakNow(wordAndPatternLines(word)); }, 350);
+}
+
+function nextParticleQuestion() {
+  const quizState = particleQuiz;
+  if (!quizState) return;
+  quizState.index++;
+  if (quizState.index < quizState.words.length) { showParticleQuestion(); return; }
+  // Round over: score and the list of words, misses first.
+  clearParticleTimers(); stopSpeaking();
+  quizState.question = null;
+  const right = quizState.results.filter(r => r.correct).length;
+  ["#pq-card", "#pq-choices", "#pq-fb", "#pq-nextrow", "#pqopts"].forEach(sel => $(sel).style.display = "none");
+  $("#pq-prog").style.width = "100%";
+  $("#pq-score").innerHTML = `${right}<small>/ ${quizState.results.length}</small>`;
+  const ordered = quizState.results.filter(r => !r.correct).concat(quizState.results.filter(r => r.correct));
+  $("#pq-results").innerHTML = ordered.map(r => `<div class="res">
+      <span class="mark ${r.correct ? "ok" : "bad"}">${r.correct ? "✓" : "✗"}</span>
+      <span><span class="w kj">${wordWithFurigana(r.word)}</span><br><span class="m">${particlesHtml(r.pattern)} · ${escapeHtml(r.word.english)}</span>
+        ${r.correct ? "" : `<br><span class="typed">${r.picked ? "You picked " + escapeHtml(r.picked) : "Time ran out"}</span>`}</span>
+      <span></span></div>`).join("");
+  $("#pq-done").style.display = "";
+  window.scrollTo(0, 0);
+}
+
+function stopParticleQuiz() {
+  clearParticleTimers(); stopSpeaking();
+  particleQuiz = null;
+  showParticleScreen();
+}
+$("#pq-next").onclick = nextParticleQuestion;
+$("#pq-stop").onclick = stopParticleQuiz;
+$("#pq-list").onclick = stopParticleQuiz;
+$("#pq-again").onclick = () => { ["#pq-fb", "#pq-nextrow"].forEach(sel => $(sel).style.display = ""); startParticleQuiz(); };
+$("#pp-quizbtn").onclick = () => { GameVoice.unlock(); startParticleQuiz(); };
 </script>
 </body>
 </html>
