@@ -166,6 +166,10 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
 .slrow input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:var(--hi);border:2px solid var(--ink);cursor:pointer}
 .slrow input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--hi);border:2px solid var(--ink);cursor:pointer}
 .slidefoot{display:flex;gap:10px;justify-content:center;margin-top:20px}
+/* Keyboard hint under the slideshow buttons — only where there's a mouse (so, a real keyboard is likely) */
+.keyhint{display:none;text-align:center;color:var(--muted);font-size:12.5px;margin-top:10px}
+.keyhint kbd{font:inherit;font-size:11.5px;font-weight:700;color:var(--ink);padding:1px 6px;border:1.5px solid var(--line);border-bottom-width:2.5px;border-radius:5px;background:var(--card)}
+@media (hover:hover) and (pointer:fine){.keyhint{display:block}}
 
 /* Story time — list */
 .storylist{display:grid;gap:12px;margin-top:14px}
@@ -399,10 +403,11 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
   </div>
   <div class="counter" id="sl-count"></div>
   <div class="slidefoot">
-    <button class="btn" id="sl-prev">‹ Back</button>
-    <button class="btn primary" id="sl-play">⏸ Pause</button>
-    <button class="btn" id="sl-next">Next ›</button>
+    <button class="btn" id="sl-prev" title="Back (← key)" aria-keyshortcuts="ArrowLeft">‹ Back</button>
+    <button class="btn primary" id="sl-play" title="Pause / play (space bar)" aria-keyshortcuts="Space">⏸ Pause</button>
+    <button class="btn" id="sl-next" title="Next (→ key)" aria-keyshortcuts="ArrowRight">Next ›</button>
   </div>
+  <div class="keyhint" aria-hidden="true"><kbd>←</kbd> back · <kbd>space</kbd> pause / play · <kbd>→</kbd> next</div>
 </section>
 
 <!-- ============================ LISTEN & ANSWER ============================ -->
@@ -533,7 +538,7 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
   <div class="results" id="d-list"></div>
 </section>
 
-<div class="sig"><span class="logo"><span class="brand">ハインゼの<b>楽</b>しさ</span><small>Fun by Heinze</small></span><span class="yr">2026</span><span class="ver" title="Build label — if a phone shows an older one, it has a saved copy">v12.08a</span></div>
+<div class="sig"><span class="logo"><span class="brand">ハインゼの<b>楽</b>しさ</span><small>Fun by Heinze</small></span><span class="yr">2026</span><span class="ver" title="Build label — if a phone shows an older one, it has a saved copy">v12.17a</span></div>
 </div>
 <div class="toast" id="toast"></div>
 
@@ -1825,6 +1830,33 @@ $("#sl-close").onclick = closeSlideshow;
 $("#sl-play").onclick = () => pauseSlideshow(!slideshow.paused);
 $("#sl-next").onclick = () => { if (!slideshow) return; slideshow.index++; showSlide(); updateWakeLock(); };
 $("#sl-prev").onclick = () => { if (!slideshow) return; slideshow.index--; showSlide(); updateWakeLock(); };
+
+/* ---------- Keyboard: ← back, space pause / play, → next (Slideshow only) ----------
+   Each key presses the real on-screen button, so it does exactly what a tap does
+   (including unlocking speech on iPhone). The Quiz isn't affected — it needs the
+   keyboard for typing, and this only acts while the Slideshow screen is showing. */
+const SLIDESHOW_KEYS = { ArrowLeft: "#sl-prev", " ": "#sl-play", ArrowRight: "#sl-next" };
+
+function isTypingSomewhere(element) {
+  // Sliders, menus and text boxes use the arrows and space themselves.
+  if (!element) return false;
+  return ["INPUT", "SELECT", "TEXTAREA"].includes(element.tagName) || element.isContentEditable;
+}
+
+document.addEventListener("keydown", event => {
+  const buttonSelector = SLIDESHOW_KEYS[event.key];
+  if (!buttonSelector) return;                                        // not one of our three keys
+  if (!$("#s-slide").classList.contains("active") || !slideshow) return;   // Slideshow isn't showing
+  if (event.ctrlKey || event.metaKey || event.altKey) return;         // leave browser shortcuts alone
+  if (event.isComposing) return;                                      // mid-word on a Japanese keyboard
+  if (isTypingSomewhere(document.activeElement)) return;              // a slider or box has the keys
+
+  event.preventDefault();          // space would scroll the page; arrows might too
+  if (event.repeat) return;        // holding a key down moves just one slide
+  // If a button has focus, let go of it first — otherwise space would also press THAT button.
+  if (document.activeElement && document.activeElement.tagName === "BUTTON") document.activeElement.blur();
+  $(buttonSelector).click();
+});
 $("#sl-sound").onclick = () => {
   // Called straight from a tap, which iOS always lets speak.
   speechHeard = false;
