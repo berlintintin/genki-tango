@@ -381,8 +381,7 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
     <div class="sltop">
       <button class="btn quiet small" id="sl-close">✕ Close</button>
       <button class="btn small tog" id="sl-ex" aria-pressed="false">📝 Example</button>
-      <button class="btn small tog" id="sl-short" aria-pressed="false">💡 Short why</button>
-      <button class="btn small tog" id="sl-long" aria-pressed="false">📖 Long why</button>
+      <button class="btn small tog" id="sl-why" aria-pressed="false">📖 Explanation</button>
       <button class="btn small tog" id="sl-settings" aria-label="Settings">⚙</button>
     </div>
     <div class="slwarn" id="sl-warn" hidden>⚠ Explanations file not found (vocab-notes.js)</div>
@@ -396,8 +395,7 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
     <div class="fl-en" id="sl-en"></div>
     <div class="sunbox" id="sl-sun" aria-hidden="true"><div class="rays"></div><div class="sun"></div></div>
     <div class="askwhy" id="sl-askwhy" hidden>
-      <button class="btn small tog" id="sl-ask-short">💡 Short explanation</button>
-      <button class="btn small tog" id="sl-ask-long">📖 Long explanation</button>
+      <button class="btn small tog" id="sl-ask-why">📖 Explanation</button>
     </div>
     <div class="fl-notes" id="sl-notes" style="display:none"></div>
   </div>
@@ -538,7 +536,7 @@ h2{font-size:18px;font-weight:700;margin:0 0 4px}
   <div class="results" id="d-list"></div>
 </section>
 
-<div class="sig"><span class="logo"><span class="brand">ハインゼの<b>楽</b>しさ</span><small>Fun by Heinze</small></span><span class="yr">2026</span><span class="ver" title="Build label — if a phone shows an older one, it has a saved copy">v12.17a</span></div>
+<div class="sig"><span class="logo"><span class="brand">ハインゼの<b>楽</b>しさ</span><small>Fun by Heinze</small></span><span class="yr">2026</span><span class="ver" title="Build label — if a phone shows an older one, it has a saved copy">v12.21a</span></div>
 </div>
 <div class="toast" id="toast"></div>
 
@@ -1032,6 +1030,40 @@ function speakableEnglish(english) {
     .trim();
 }
 
+/* A meaning like "honorific for いく, くる, and いる" mixes English and Japanese.
+   The English voice silently skips Japanese, so it came out as "honorific for, and".
+   This splits the meaning into pieces: English parts go to the English voice and
+   each Japanese word goes to the Japanese voice, in order.
+   `before` / `after` are English words to say around it ("means", "How do you say," … "?"). */
+const JAPANESE_RUN = /([\u3040-\u30ff\u4e00-\u9fff々〜～]+)/;
+function meaningLines(english, before = "", after = "") {
+  const lines = [];
+  const addEnglish = text => {
+    // Trim stray commas/dashes at the edges of a piece, or the voice says "comma".
+    const cleaned = text.replace(/^[\s,;:\-–—]+|[\s,;:\-–—]+$/g, "");
+    if (!/[A-Za-z0-9]/.test(cleaned)) return;          // nothing left worth saying
+    // Join onto the previous English piece if there's no Japanese in between.
+    const last = lines[lines.length - 1];
+    if (last && last.lang === "en-US") last.text += " " + cleaned;
+    else lines.push({ text: cleaned, lang: "en-US", rate: englishRate() });
+  };
+  const pieces = speakableEnglish(english).split(JAPANESE_RUN);
+  if (before) lines.push({ text: before, lang: "en-US", rate: englishRate() });   // said as written, comma and all
+  pieces.forEach(piece => {
+    if (JAPANESE_RUN.test(piece)) {
+      const kana = piece.replace(/[〜～]/g, "");   // 「〜ている」 is said as 「ている」
+      if (kana) lines.push({ text: kana, lang: "ja-JP", rate: japaneseRate() });
+    } else addEnglish(piece);
+  });
+  // A closing "?" goes on the last English piece (or is said on its own if the meaning ends in Japanese).
+  if (after) {
+    const last = lines[lines.length - 1];
+    if (last && last.lang === "en-US" && !/[A-Za-z0-9]/.test(after)) last.text += after;
+    else if (/[A-Za-z0-9]/.test(after)) addEnglish(after);
+  }
+  return lines;
+}
+
 let japaneseVoice = null;
 function pickJapaneseVoice() {
   try {
@@ -1365,8 +1397,9 @@ let speechHeard = false; // flips true once any utterance actually starts (iOS c
 const slideDirection    = () => saved.slideDirection === "en-ja" ? "en-ja" : "ja-en";
 const slideThinkSeconds = () => { const s = Number(saved.slideThink); return clamp(Number.isFinite(s) ? Math.round(s) : 3, 1, 10); };
 const readScale         = () => { const s = Number(saved.readScale); return clamp(Number.isFinite(s) ? s : 1, 0.8, 2); };
-// Explanations: "off", "short" or "long". An old saved true/false (showWhy) becomes short/off.
-if (!["off", "short", "long"].includes(saved.whyMode)) saved.whyMode = saved.showWhy ? "short" : "off";
+// Explanations: "why" (read one on every card) or "off" (only when asked for on a card).
+// Older saves had "short"/"long" (or a true/false showWhy): any of those that were on become "why".
+if (!["off", "why"].includes(saved.whyMode)) saved.whyMode = (["short", "long"].includes(saved.whyMode) || saved.showWhy === true) ? "why" : "off";
 const whyMode = () => saved.whyMode;
 
 function clearSlideTimers() {
@@ -1375,18 +1408,16 @@ function clearSlideTimers() {
   slideshow.timers = [];
 }
 
-/* ---------- top bar: 📝 Example · 💡 Short why · 📖 Long why · ⚙ ---------- */
+/* ---------- top bar: 📝 Example · 📖 Explanation · ⚙ ---------- */
 function renderSlideTopBar() {
-  const mode = whyMode();
+  const explanationsOn = whyMode() === "why";
   $("#sl-ex").classList.toggle("on", !!saved.showExample);
-  $("#sl-short").classList.toggle("on", mode === "short");
-  $("#sl-long").classList.toggle("on", mode === "long");
+  $("#sl-why").classList.toggle("on", explanationsOn);
   $("#sl-ex").setAttribute("aria-pressed", !!saved.showExample);
-  $("#sl-short").setAttribute("aria-pressed", mode === "short");
-  $("#sl-long").setAttribute("aria-pressed", mode === "long");
+  $("#sl-why").setAttribute("aria-pressed", explanationsOn);
   $("#sl-settings").classList.toggle("on", !$("#slopts").hidden);
 }
-// Short and Long are one three-way choice: tap one to pick it, tap the lit one to turn explanations off.
+// 📖 Explanation on = read it on every card. Off = only on cards where you tap 📖 under the English.
 function chooseWhyMode(mode) {
   saved.whyMode = whyMode() === mode ? "off" : mode;
   persist();
@@ -1394,8 +1425,7 @@ function chooseWhyMode(mode) {
   redrawCurrentSlideQuietly();
 }
 $("#sl-ex").onclick = () => { saved.showExample = !saved.showExample; persist(); renderSlideTopBar(); redrawCurrentSlideQuietly(); };
-$("#sl-short").onclick = () => chooseWhyMode("short");
-$("#sl-long").onclick = () => chooseWhyMode("long");
+$("#sl-why").onclick = () => chooseWhyMode("why");
 $("#sl-settings").onclick = () => { $("#slopts").hidden = !$("#slopts").hidden; renderSlideTopBar(); };
 
 /* While paused, a change of switches shows up straight away (silently).
@@ -1727,12 +1757,12 @@ function showSlide() {
   if (!askFirst) {
     // 日本語 → EN: the word, "means …", particles, example.
     reveal();
-    speakThenExplain([japaneseWord, { text: "means " + speakableEnglish(word.english), lang: "en-US", rate: englishRate() }].concat(afterWord));
+    speakThenExplain([japaneseWord].concat(meaningLines(word.english, "means"), afterWord));
     return;
   }
 
   // EN → 日本語: ask, give THINK seconds (the sun rises), then reveal and say it.
-  const question = [{ text: "How do you say, " + speakableEnglish(word.english) + "?", lang: "en-US", rate: englishRate() }];
+  const question = meaningLines(word.english, "How do you say,", "?");   // Japanese in the meaning is said in Japanese
   slideSpeak(question, isCurrent, spoke => {
     later(() => {
       if (!isCurrent()) return;
@@ -1763,8 +1793,7 @@ function showEverythingQuietly() {
    explanation for THIS slide, stored as {wordIndex, mode}. It's read in the
    explanation's usual place, or straight away if that point has passed (during
    the wait); then the wait starts over and the slideshow moves on by itself.
-   Tap the lit button again to un-queue it; tap the other to switch (if one was
-   already read, the other is read too). While paused, a tap shows and reads it
+   Tap the lit button again to un-queue it. While paused, a tap shows and reads it
    at once, straight from the tap, and stays paused. */
 function updateAskButtons() {
   const word = slideshow && slideshow.order[slideshow.index];
@@ -1772,8 +1801,7 @@ function updateAskButtons() {
   $("#sl-askwhy").hidden = whyMode() !== "off" || !hasNotes;
   const request = slideshow && slideshow.request;
   const litMode = request && request.wordIndex === slideshow.index ? request.mode : null;
-  $("#sl-ask-short").classList.toggle("on", litMode === "short");
-  $("#sl-ask-long").classList.toggle("on", litMode === "long");
+  $("#sl-ask-why").classList.toggle("on", litMode === "why");
 }
 function askAboutThisWord(mode) {
   if (!slideshow) return;
@@ -1796,8 +1824,7 @@ function askAboutThisWord(mode) {
     showEverythingQuietly();
   }
 }
-$("#sl-ask-short").onclick = () => askAboutThisWord("short");
-$("#sl-ask-long").onclick = () => askAboutThisWord("long");
+$("#sl-ask-why").onclick = () => askAboutThisWord("why");
 
 /* ---------- play / pause / move ---------- */
 function pauseSlideshow(paused) {
@@ -2053,7 +2080,7 @@ function showListenCard() {
 
   // Step 1 → 2: ask the question, then wait the THINK time.
   speakLinesThen(
-    [{ text: "How do you say, " + speakableEnglish(word.english) + "?", lang: "en-US", rate: englishRate() }],
+    meaningLines(word.english, "How do you say,", "?"),   // Japanese in the meaning is said in Japanese
     isStillCurrent,
     spoke => {
       const thinkMs = thinkSeconds() * 1000;
@@ -2788,13 +2815,13 @@ const notesFileChecked = loadLessonScript("vocab-notes.js");   // resolves false
 const notesFor = word => window.VOCAB_NOTES[wordKey(word)] || null;
 const asList = value => Array.isArray(value) ? value : (value ? [value] : []);
 
-// Long explanations as {title, text}; short ones line up with them by position.
+// Each word has ONE explanation: notes.why. (An older vocab-notes.js with
+// explain/short lists still works: the first long one is used.)
 function longExplanations(notes) {
-  return asList(notes && notes.explain).map(item => typeof item === "string" ? { title: "", text: item } : item);
+  if (notes && notes.why) return [{ title: "", text: notes.why }];
+  return asList(notes && notes.explain).map(item => typeof item === "string" ? { title: "", text: item } : item).slice(0, 1);
 }
-function shortExplanations(notes) {
-  return asList(notes && notes.short).map(item => typeof item === "string" ? item : item.text);
-}
+function shortExplanations(notes) { return []; }
 
 saved.lastLesson = saved.lastLesson || {};   // word → which explanation was used last time
 function pickLessonIndex(word) {
@@ -2863,15 +2890,9 @@ function drawNotes(word, mode, lessonIndex, showExample) {
     if (notes.en) exampleLines.push({ text: notes.en, lang: "en-US", rate: englishRate(), onStart: lightUp(enId) });
   }
 
-  // 💡 short / 📖 long explanation
-  const longList = longExplanations(notes), shortList = shortExplanations(notes);
-  const index = clamp(lessonIndex || 0, 0, Math.max(0, Math.max(longList.length, shortList.length) - 1));
-  const chosen = mode === "short" ? (shortList[index] || (longList[index] || {}).text)
-               : mode === "long"  ? (longList[index] || {}).text || shortList[index]
-               : null;
+  // 📖 the word's explanation
+  const chosen = mode ? (longExplanations(notes)[0] || {}).text : null;
   if (chosen) {
-    const title = (longList[index] && longList[index].title) || "";
-    const count = Math.max(longList.length, shortList.length);
     let body = "";
     explanationPieces(chosen).forEach(piece => {
       if (piece.lang === "ja") {
@@ -2893,8 +2914,7 @@ function drawNotes(word, mode, lessonIndex, showExample) {
         whyLines.push({ text: spoken, lang: "en-US", rate: englishRate(), onStart: lightUp(id) });
       });
     });
-    const icon = mode === "short" ? "💡" : "📖";
-    html += `<div class="why"><span class="lesson-title">${icon} ${mode === "short" ? "Short why" : "Long why"}${title ? " · " + escapeHtml(title) : ""}${count > 1 ? ` · ${index + 1} of ${count}` : ""}</span>${body}</div>`;
+    html += `<div class="why"><span class="lesson-title">📖 Explanation</span>${body}</div>`;
   }
 
   notesEl.innerHTML = html;
