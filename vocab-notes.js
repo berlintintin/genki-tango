@@ -24,7 +24,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "わたしは[大学|だいがく]の{一年生|いちねんせい}です。",
     en: "I'm a first-year student at college." },
   "ともだち|友だち": {
-    why: "「ともだち」 is a native Japanese word in two parts. 「とも」 means friend or companion, and 「だち」 is the group ending 「たち」 (like in 「わたしたち」, we). So a friend was first \"your companions\" as a group, and now the word works just as well for one friend.",
+    why: "「ともだち」 is two native Japanese pieces. 「とも」 means a companion, and 「だち」 is the group ending 「たち」 (like the 「たち」 in 「私たち|わたしたち」, we). So a friend was \"your companions\", and now the word works just as well for one friend.",
     ja: "メアリーさんは[友だち|ともだち]です。",
     en: "Mary is my friend." },
   "にほん|日本": {
@@ -48,7 +48,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "これはわたしの[本|ほん]です。",
     en: "This is my book." },
   "いま|": {
-    why: "「いま」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the present moment, the point in time you're standing in right now. It also builds 「いますぐ」, which adds 「すぐ」, right away, to mean this very instant. So 「いま」 always means now, this moment.",
+    why: "「いま」 is a native Japanese word that doesn't split into pieces, and its core idea is the present moment. A word built from it: 「今すぐ|いますぐ」, right now, is 「いま」 plus 「すぐ」, right away. So 「いま」 is the point in time you're standing in, and 「いますぐ」 makes it this very instant.",
     ja: "[いま]、{何時|なんじ}ですか。",
     en: "What time is it now?" },
   "えいご|": {
@@ -76,11 +76,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "わたしの[専攻|せんこう]はれきしです。",
     en: "My major is history." },
   "なまえ|": {
-    why: "「なまえ」 is a native Japanese word, so it doesn't break down into pieces you need. Its one core idea is what someone or something is called. It covers a person's name, a pet's name, a shop's name, the name of anything at all. So whenever you want to know what something is called, the word is 「なまえ」.",
+    why: "「なまえ」 is a native Japanese word that doesn't split into pieces, and its core idea is what someone or something is called. It covers a person's name, a pet's name, a shop's name, the name of anything at all. So whenever you ask what something is called, the word is 「なまえ」.",
     ja: "わたしの[なまえ]はメアリーです。",
     en: "My name is Mary." },
   "なん|": {
-    why: "「なん」 is a native Japanese word, a shortened form of 「なに」, what. It's the shape that shows up right before 「です」 and before counting words, like in 「なんじ」, what time, and 「なんさい」, how old. So 「なん」 is simply \"what\", in its short, quick form.",
+    why: "「なん」 is a native Japanese question word, the short form of 「なに」, what. The short form is the one that comes before 「です」, as in 「なんですか」, what is it, and before counters, as in 「なんじ」, what time, and 「なんさい」, how old. So 「なん」 is \"what\" in its quick, short form.",
     ja: "{専攻|せんこう}は[なん]ですか。",
     en: "What is your major?" },
   "にほんじん|": {
@@ -96,7 +96,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{電話|でんわ}[ばんごう]はなんですか。",
     en: "What's your phone number?" },
   "わたし|": {
-    why: "「わたし」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the person speaking: I or me. It's the neutral form that works for anyone in any situation. Adding the group ending 「たち」 gives 「わたしたち」, we. So 「わたし」 simply means I.",
+    why: "「わたし」 is a native Japanese word that doesn't split into pieces, and its core idea is the person speaking. A word built from it: 「私たち|わたしたち」, we, is 「わたし」 plus 「たち」, the group ending. So 「わたし」 means I or me, and with 「たち」 it becomes me and my group.",
     ja: "[わたし]はアメリカじんです。",
     en: "I am American." },
   "アメリカ|": {
@@ -180,11 +180,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[おにいさん]は{何歳|なんさい}ですか。",
     en: "How old is your older brother?" },
   "いもうと|": {
-    why: "「いもうと」 is a native Japanese word, so it doesn't split into pieces you need. Its one core idea is a sister who is younger than you. It has no polite pieces of its own, and adding 「さん」 gives 「いもうとさん」, someone else's younger sister. So 「いもうと」 means younger sister.",
+    why: "「いもうと」 is a native Japanese word that doesn't split into pieces, and its core idea is a sister who is younger than you. To talk about someone else's younger sister, you add 「さん」 and say 「いもうとさん」. So 「いもうと」 means younger sister, your own one.",
     ja: "[いもうと]は{十六歳|じゅうろくさい}です。",
     en: "My younger sister is sixteen." },
   "おとうと|": {
-    why: "「おとうと」 is a native Japanese word, so it doesn't split into pieces you need. Its one core idea is a brother who is younger than you. It has no polite pieces of its own, and adding 「さん」 gives 「おとうとさん」, someone else's younger brother. So 「おとうと」 means younger brother.",
+    why: "「おとうと」 is a native Japanese word that doesn't split into pieces, and its core idea is a brother who is younger than you. To talk about someone else's younger brother, you add 「さん」 and say 「おとうとさん」. So 「おとうと」 means younger brother, your own one.",
     ja: "[おとうと]は{高校生|こうこうせい}です。",
     en: "My younger brother is a high school student." },
   "かがく|": {
@@ -200,15 +200,15 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{日本|にほん}の[ぶんがく]の{先生|せんせい}です。",
     en: "She's a teacher of Japanese literature." },
   "かさ|傘": {
-    why: "「かさ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a cover you hold up over your head. It's the word for an umbrella against rain, and also for a parasol against the sun. So 「かさ」 is anything that shelters you from above.",
+    why: "「かさ」 is a native Japanese word that doesn't split into pieces, and its core idea is a cover you hold up over your head. It's the umbrella you take out in the rain, and also a parasol against the sun. So 「かさ」 is anything you hold up to shelter you from above.",
     ja: "[傘|かさ]はどこですか。",
     en: "Where is the umbrella?" },
   "くつ|靴": {
-    why: "「くつ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is footwear, anything you wear on your feet to walk outside. It's easy to hold onto through 「くつした」, socks, which is 「くつ」 plus 「した」, under. So 「くつ」 means shoes, and socks are what goes under them.",
+    why: "「くつ」 is a native Japanese word that doesn't split into pieces, and its core idea is footwear you wear to walk outside. A word built from it: 「靴下|くつした」, socks, is 「くつ」 plus 「した」, under. So 「くつ」 means shoes, and socks are what goes under them.",
     ja: "これはだれの[靴|くつ]ですか。",
     en: "Whose shoes are these?" },
   "さかな|魚": {
-    why: "「さかな」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is fish, both the ones swimming in the sea and the ones on your plate. It works for a single fish or for fish in general. So 「さかな」 simply means fish, alive or cooked.",
+    why: "「さかな」 is a native Japanese word that doesn't split into pieces, and its core idea is fish. It works for fish swimming in the sea and for fish on your plate, one fish or fish in general. So 「さかな」 simply means fish, alive or cooked.",
     ja: "あれは{日本|にほん}の[魚|さかな]です。",
     en: "That is a Japanese fish." },
   "しんぶん|新聞": {
@@ -232,7 +232,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "その[いす]は{先生|せんせい}のです。",
     en: "That chair is the teacher's." },
   "つくえ|机": {
-    why: "「つくえ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a flat surface you sit at to work: to write, read or study. It's the desk in a classroom or an office. So 「つくえ」 means a desk, the table you do your work on.",
+    why: "「つくえ」 is a native Japanese word that doesn't split into pieces, and its core idea is the flat surface you sit at to work. It's the desk in a classroom or an office, where you write, read and study. So 「つくえ」 means a desk, the table you do your work on.",
     ja: "これはわたしの[机|つくえ]です。",
     en: "This is my desk." },
   "ぼうし|帽子": {
@@ -264,7 +264,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{銀行|ぎんこう}は[どこ]ですか。",
     en: "Where is the bank?" },
   "だれ|": {
-    why: "「だれ」 is a native Japanese question word, so it doesn't split into pieces. Its one core idea is asking which person. Adding 「の」 gives 「だれの」, whose. So 「だれ」 means who.",
+    why: "「だれ」 is a native Japanese question word that doesn't split into pieces, and its core idea is asking which person. Add 「の」 and 「だれの」 means whose, as in 「だれのかさですか」, whose umbrella is it. Add 「か」 and 「だれか」 means someone. So 「だれ」 means who.",
     ja: "あの{人|ひと}は[だれ]ですか。",
     en: "Who is that person?" },
   "とんかつ|": {
@@ -284,7 +284,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "その[えんぴつ]はだれのですか。",
     en: "Whose pencil is that?" },
   "かばん|": {
-    why: "「かばん」 is a native Japanese word, so it doesn't split into pieces you need. Its one core idea is a bag you carry your things in: a school bag, a briefcase, a handbag. So 「かばん」 means a bag, whatever you carry your stuff around in.",
+    why: "「かばん」 is one word that doesn't split into pieces, and its core idea is a bag you carry your things in. It covers a school bag, a briefcase or a handbag. So 「かばん」 means a bag, whatever you carry your stuff around in.",
     ja: "あれはわたしの[かばん]です。",
     en: "That over there is my bag." },
   "ジーンズ|": {
@@ -316,7 +316,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "すみません、[おてあらい]はどこですか。",
     en: "Excuse me, where is the restroom?" },
   "たかい|": {
-    why: "「たかい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is high: up high, tall, and a high price, which is expensive. You can hear it in 「せがたかい」, where 「せ」 is height, so a tall person has a high height. So 「たかい」 always means high, whether it's a building or a price.",
+    why: "「たかい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is high. Up high means tall, and a high price means expensive. A phrase built from it: 「背が高い|せがたかい」, tall, is 「せ」, height, plus 「たかい」. So 「たかい」 always means high, whether it's a building, a person or a price.",
     ja: "この{時計|とけい}は[たかい]です。",
     en: "This watch is expensive." },
   "こくばん|": {
@@ -324,7 +324,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "あれは[こくばん]です。",
     en: "That over there is the blackboard." },
   "けしゴム|": {
-    why: "「けしゴム」 is a native Japanese verb plus a word from Dutch. 「けし」 comes from 「けす」, to erase, and 「ゴム」 is from Dutch gom, meaning rubber. So an eraser is \"erasing rubber\": the rubber you rub out pencil marks with.",
+    why: "「けしゴム」 is a native Japanese verb plus a word from Dutch. 「けし」 comes from 「消す|けす」, to erase (like in 「でんきをけす」, to turn off the light), and 「ゴム」 is from Dutch gom, meaning rubber. So an eraser is \"erasing rubber\": the rubber you rub out pencil marks with.",
     ja: "[けしゴム]をください。",
     en: "An eraser, please." },
   "ビデオ|": {
@@ -340,19 +340,19 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "あの[カーテン]はたかいです。",
     en: "That curtain is expensive." },
   "たべる|食べる": {
-    why: "「たべる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is putting food in your mouth and eating it. It's easy to hold onto through 「たべもの」, food, which is 「たべ」 plus 「もの」, thing. So 「たべる」 means to eat, and food is \"eating things\".",
+    why: "「たべる」 is a native Japanese verb that doesn't split into pieces, and its core idea is putting food in your mouth and eating it. A word built from it: 「食べ物|たべもの」, food, is 「たべる」 plus 「もの」, thing. So 「たべる」 means to eat, and food is simply \"eating things\".",
     ja: "{毎日|まいにち}{朝|あさ}ごはんを[食べます|たべます|たべる]。",
     en: "I eat breakfast every day." },
   "のむ|飲む": {
-    why: "「のむ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is swallowing something down: a drink, and also medicine, even pills. It builds 「のみもの」, a drink, which is 「のみ」 plus 「もの」, thing. So 「のむ」 means to drink, to take anything down by swallowing.",
+    why: "「のむ」 is a native Japanese verb that doesn't split into pieces, and its core idea is swallowing something down. Words built from it: 「飲み物|のみもの」, a drink, is 「のむ」 plus 「もの」, thing. And 「薬を飲む|くすりをのむ」 is to take medicine, because you swallow it. So 「のむ」 means to drink, or to take anything down by swallowing.",
     ja: "{朝|あさ}コーヒーを[飲みます|のみます|のむ]。",
     en: "I drink coffee in the morning." },
   "ねる|寝る": {
-    why: "「ねる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is lying down to rest: going to bed, sleeping, or just lying down. It also builds 「昼寝|ひるね」, a nap, which is 「ひる」, noon, plus 「ね」, sleep. So 「ねる」 means to lie down and sleep.",
+    why: "「ねる」 is a native Japanese verb that doesn't split into pieces, and its core idea is lying down to rest. Words built from it: 「昼寝をする|ひるねをする」, to take a nap, is 「ひる」, noon, plus 「ね」, sleep. And 「朝寝坊する|あさねぼうする」, to oversleep, starts with 「あさ」, morning, plus 「ね」. So 「ねる」 means to go to bed, to sleep.",
     ja: "{毎晩|まいばん}じゅういちじに[寝ます|ねます|ねる]。",
     en: "I go to bed at eleven every night." },
   "よむ|読む": {
-    why: "「よむ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is going through written words and taking them in, whether silently or out loud. You read a book, a letter, or a newspaper with it. So 「よむ」 means to read.",
+    why: "「よむ」 is a native Japanese verb that doesn't split into pieces, and its core idea is going through written words and taking them in. You can read silently or out loud, a book, a letter or a newspaper. So 「よむ」 means to read.",
     ja: "{図書館|としょかん}で{本|ほん}を[読みます|よみます|よむ]。",
     en: "I read books at the library." },
   "えいが|映画": {
@@ -412,7 +412,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{朝|あさ}[コーヒー]を{飲みます|のみます}。",
     en: "I drink coffee in the morning." },
   "みず|水": {
-    why: "「みず」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is water, cool or at room temperature. It builds 「みずうみ」, lake, which is 「みず」 plus 「うみ」, sea: a sea of fresh water. So 「みず」 means water.",
+    why: "「みず」 is a native Japanese word that doesn't split into pieces, and its core idea is water, cool or at room temperature. A word built from it: 「湖|みずうみ」, a lake, is 「みず」 plus 「うみ」, sea. So 「みず」 means water, and a lake is a sea of fresh water.",
     ja: "{毎日|まいにち}[水|みず]を{飲みます|のみます}。",
     en: "I drink water every day." },
   "あさごはん|朝ご飯": {
@@ -428,11 +428,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{家|うち}で[晩ご飯|ばんごはん]を{食べます|たべます}。",
     en: "I eat dinner at home." },
   "いえ|家": {
-    why: "「いえ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a house, the building that people live in. It points at the place itself more than the feeling of home. So 「いえ」 means a house, the building you live in.",
+    why: "「いえ」 is a native Japanese word that doesn't split into pieces, and its core idea is a house, the building people live in. It points at the place itself, the walls and the roof. So 「いえ」 means a house, the building you live in.",
     ja: "[家|いえ]で{勉強します|べんきょうします}。",
     en: "I study at home." },
   "うち|": {
-    why: "「うち」 is a native Japanese word, and its core idea is inside. Your home is the inside of your world, the place where your own people are. That's why going home is 「うちにかえる」. So 「うち」 means home: not just the building, but your own inside place.",
+    why: "「うち」 is a native Japanese word that doesn't split into pieces, and its core idea is inside. Its twin, 「内|うち」, with the same sound, is the same word meaning the inside of something. Your home is the inside of your own world, which is why going home is 「うちにかえる」. So 「うち」 means home, your own inside place.",
     ja: "{六時|ろくじ}に[うち]に{帰ります|かえります}。",
     en: "I go home at six." },
   "カフェ|": {
@@ -440,15 +440,15 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[カフェ]でコーヒーを{飲みます|のみます}。",
     en: "I drink coffee at a cafe." },
   "あした|明日": {
-    why: "「あした」 is a native Japanese word, so it doesn't split into sound pieces. It's written with the pieces for bright and day, the next bright day to come. It's read as one whole word. So 「あした」 means tomorrow: the day after this one.",
+    why: "「あした」 is a native Japanese word that doesn't split into pieces, and its core idea is the day that comes after today. You hear it in 「またあした」, see you tomorrow, which is 「また」, again, plus 「あした」. So 「あした」 means tomorrow.",
     ja: "[明日|あした]テニスをします。",
     en: "I will play tennis tomorrow." },
   "きょう|今日": {
-    why: "「きょう」 is a native Japanese word, so it doesn't split into sound pieces. It's written with the pieces for now and day, read together as one word. So 「きょう」 means \"the now day\": today.",
+    why: "「きょう」 is one word that doesn't split into pieces, and its core idea is the day you're in right now. A phrase built from it: 「今日中に|きょうじゅうに」, by the end of today, is 「きょう」 plus 「じゅう」, throughout, plus 「に」. So 「きょう」 means today, and 「きょうじゅうに」 means sometime before today is over.",
     ja: "[今日|きょう]は{土曜日|どようび}です。",
     en: "Today is Saturday." },
   "あさ|朝": {
-    why: "「あさ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is morning, the start of the day. It builds 「あさごはん」, breakfast, and 「まいあさ」, every morning. So 「あさ」 means morning.",
+    why: "「あさ」 is a native Japanese word that doesn't split into pieces, and its core idea is morning, the start of the day. Words built from it: 「朝ご飯|あさごはん」, breakfast, is 「あさ」 plus 「ごはん」, meal, and 「毎朝|まいあさ」 is 「まい」, every, plus 「あさ」. So 「あさ」 means morning.",
     ja: "[朝|あさ]{七時|しちじ}に{起きます|おきます}。",
     en: "I get up at seven in the morning." },
   "こんばん|今晩": {
@@ -468,7 +468,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[週末|しゅうまつ]に{友だち|ともだち}と{映画|えいが}を{見ます|みます}。",
     en: "I watch a movie with friends on the weekend." },
   "いつ|": {
-    why: "「いつ」 is a native Japanese question word, so it doesn't split into pieces. Its one core idea is asking about a time. It builds 「いつも」, always, which is 「いつ」 plus 「も」: at whatever time. So 「いつ」 means when.",
+    why: "「いつ」 is a native Japanese question word that doesn't split into pieces, and its core idea is asking about a time. A word built from it: 「いつも」, always, is 「いつ」 plus 「も」, any or every. So 「いつ」 means when, and 「いつも」 is \"at every when\": always.",
     ja: "[いつ]{日本|にほん}に{行きますか|いきますか}。",
     en: "When will you go to Japan?" },
   "〜ごろ|": {
@@ -476,31 +476,31 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{毎晩|まいばん}[十一時ごろ|じゅういちじごろ|〜ごろ]{寝ます|ねます}。",
     en: "I go to bed around eleven every night." },
   "いく|行く": {
-    why: "「いく」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is moving away from where you are now, toward somewhere else. It builds 「もっていく」, to take something along, which is holding it and going. So 「いく」 means to go, away from here.",
+    why: "「いく」 is a native Japanese verb that doesn't split into pieces, and its core idea is moving away from here, toward somewhere else. Words built from it: 「持っていく|もっていく」, to take something along, is holding it and going, and 「連れていく|つれていく」 is taking a person along. So 「いく」 means to go, away from where you are.",
     ja: "{図書館|としょかん}に[行きます|いきます|いく]。",
     en: "I go to the library." },
   "かえる|帰る": {
-    why: "「かえる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is going back to where you belong: home, your own country, your seat. A close relative is 「かえす」, to give something back. So 「かえる」 means to return, to go back home.",
+    why: "「かえる」 is a native Japanese verb that doesn't split into pieces, and its core idea is going back to where you belong. Its partner is 「返す|かえす」, to give something back: with 「かえる」 you go back, and with 「かえす」 you send a thing back. So 「かえる」 means to return home.",
     ja: "{六時|ろくじ}にうちに[帰ります|かえります|かえる]。",
     en: "I go home at six." },
   "はなす|話す": {
-    why: "「はなす」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is putting your thoughts into spoken words. It also gives the noun 「はなし」, a talk or a story. So 「はなす」 means to speak, to talk.",
+    why: "「はなす」 is a native Japanese verb that doesn't split into pieces, and its core idea is putting your thoughts into spoken words. Its noun form is 「話|はなし」, a talk or a story, as in 「話をする|はなしをする」, to have a talk. So 「はなす」 means to speak, and 「はなし」 is what you say.",
     ja: "{友だち|ともだち}と{日本語|にほんご}で[話します|はなします|はなす]。",
     en: "I talk with my friend in Japanese." },
   "おきる|起きる": {
-    why: "「おきる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is rising up: getting up out of bed, waking up, and also something happening. Its partner 「おこす」 means to wake someone else. So 「おきる」 means to get up.",
+    why: "「おきる」 is a native Japanese verb that doesn't split into pieces, and its core idea is rising up. You rise up out of bed, and an event rises up when it happens. Its partner is 「起こす|おこす」, to wake someone else up. So 「おきる」 means to get up, and 「おこす」 means to get someone else up.",
     ja: "{朝|あさ}{六時|ろくじ}に[起きます|おきます|おきる]。",
     en: "I get up at six in the morning." },
   "みる|見る": {
-    why: "「みる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is taking something in with your eyes: seeing, looking, watching a movie or TV. It also builds 「みせる」, to show, and 「みえる」, to be visible. So 「みる」 means to see or watch.",
+    why: "「みる」 is a native Japanese verb that doesn't split into pieces, and its core idea is taking something in with your eyes. Its partners are 「見せる|みせる」, to show, which is making someone see, and 「見える|みえる」, to be visible. The classic grammar 「〜てみる」 means to try doing something and see. So 「みる」 means to see or watch.",
     ja: "{今晩|こんばん}テレビを[見ます|みます|みる]。",
     en: "I will watch TV tonight." },
   "くる|来る": {
-    why: "「くる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is moving toward here, toward where the speaker is. It builds 「もってくる」, to bring, which is holding something and coming. So 「くる」 means to come, toward here.",
+    why: "「くる」 is a native Japanese verb that doesn't split into pieces, and its core idea is moving toward here, where the speaker is. Words built from it: 「持ってくる|もってくる」, to bring a thing, 「連れてくる|つれてくる」, to bring a person, and 「戻ってくる|もどってくる」, to come back. So 「くる」 means to come, toward here.",
     ja: "{友だち|ともだち}がうちに[来ます|きます|くる]。",
     en: "My friend is coming to my house." },
   "する|": {
-    why: "「する」 is a native Japanese verb, and its one core idea is doing or making. With 「に」 in front, as in 「コーヒーにする」, it means making your choice into coffee. So 「にする」 means to decide on an item: \"I'll make it that one.\"",
+    why: "「する」 is a native Japanese verb that doesn't split into pieces, and its core idea is doing or making. It builds many verbs, like 「勉強する|べんきょうする」, to study, and 「電話する|でんわする」, to call. The classic textbook example is 「コーヒーにします」, I'll have coffee, literally making your choice into coffee. So 「〜にする」 means deciding on an item.",
     ja: "{週末|しゅうまつ}テニスを[します|します|する]。",
     en: "I play tennis on the weekend." },
   "べんきょうする|勉強する": {
@@ -508,11 +508,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{図書館|としょかん}で[勉強します|べんきょうします|べんきょうする]。",
     en: "I study at the library." },
   "いい|": {
-    why: "「いい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is good: fine, nice, okay. It builds 「かっこいい」, cool, which is 「かっこう」, how you look, plus 「いい」. So 「いい」 means good, and good looking is just \"looks good\".",
+    why: "「いい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is good. Words built from it: 「頭がいい|あたまがいい」, smart, is a good head, and 「仲がいい|なかがいい」, getting along, is a good relationship. And 「かっこいい」, cool, is 「かっこう」, how you look, plus 「いい」. So 「いい」 means good.",
     ja: "それは[いい]ですね。",
     en: "That's good." },
   "あまり|": {
-    why: "「あまり」 is a native Japanese word, and its core idea is beyond the usual amount, extra. With a negative ending, it says something is not beyond the usual, as in 「あまりたべません」, I don't eat much. So 「あまり」 with a negative means not very, not much.",
+    why: "「あまり」 is a native Japanese word that doesn't split into pieces, and its core idea is beyond the usual amount. As a noun, the same word means what's left over. With a negative ending, as in 「あまりたべません」, I don't eat much, it says something doesn't go beyond the usual. So 「あまり」 with a negative means not very, not much.",
     ja: "テレビは[あまり]{見ません|みません}。",
     en: "I don't watch TV much." },
   "ぜんぜん|全然": {
@@ -524,11 +524,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[たいてい]{七時|しちじ}に{起きます|おきます}。",
     en: "I usually get up at seven." },
   "ちょっと|": {
-    why: "「ちょっと」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a small amount of anything: a little bit, or a short moment. That's why it can mean a little sugar or just a minute. So 「ちょっと」 means a little.",
+    why: "「ちょっと」 is a native Japanese word that doesn't split into pieces, and its core idea is a small amount of anything. That can be a little sugar, or a short moment, as in 「ちょっとまってください」, please wait a moment. So 「ちょっと」 means a little.",
     ja: "{日本語|にほんご}を[ちょっと]{話します|はなします}。",
     en: "I speak a little Japanese." },
   "ときどき|時々": {
-    why: "「ときどき」 is a native Japanese word you already know, said twice. 「とき」 means time, and repeating it gives the feeling of one time here, another time there. So 「ときどき」 is \"time to time\": sometimes.",
+    why: "「ときどき」 is one word you already know, said twice. 「とき」 means time, and saying it twice gives the feeling of one time here and another time there. So 「ときどき」 is \"times and times\": sometimes, now and then.",
     ja: "[時々|ときどき]{図書館|としょかん}に{行きます|いきます}。",
     en: "I sometimes go to the library." },
   "よく|": {
@@ -540,7 +540,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[そうですね]、テニスはどうですか。",
     en: "Let me see, how about tennis?" },
   "でも|": {
-    why: "「でも」 is a native Japanese word, short for 「それでも」, even so. It starts a new sentence and turns against what was just said. So 「でも」 means but, however: even so, here's the other side.",
+    why: "「でも」 is two small pieces you already know. 「で」 is the linking form of 「です」, and 「も」 means even or also. It starts a new sentence and turns against what was just said. So 「でも」 is \"even being so\": but, however.",
     ja: "[でも]、{今日|きょう}は{行きません|いきません}。",
     en: "But I won't go today." },
   "どうですか|": {
@@ -548,15 +548,15 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{明日|あした}は[どうですか]。",
     en: "How about tomorrow?" },
   "ええ|": {
-    why: "「ええ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is agreeing, a relaxed yes. It's softer and more conversational than 「はい」. So 「ええ」 means yes, that's right.",
+    why: "「ええ」 is a native Japanese word that doesn't split into pieces, and its core idea is agreeing with what someone just said. It's a relaxed, conversational yes, the kind you say while chatting with someone. So 「ええ」 means yes, that's right.",
     ja: "[ええ]、{行きます|いきます}。",
     en: "Yes, I'll go." },
   "きく|聞く": {
-    why: "「きく」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is taking something in through your ears: listening, and also asking, to hear an answer. It builds 「きこえる」, to be heard. So 「きく」 means to listen, or to ask.",
+    why: "「きく」 is a native Japanese verb that doesn't split into pieces, and its core idea is taking something in through your ears. Listening takes in sound, and asking takes in an answer. Its partner is 「聞こえる|きこえる」, to be heard, when sound just reaches you. So 「きく」 means to listen, or to ask.",
     ja: "{毎晩|まいばん}{音楽|おんがく}を[聞きます|ききます|きく]。",
     en: "I listen to music every night." },
   "はやい|早い": {
-    why: "「はやい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is ahead of time, before others. It gives 「はやく」, early or quickly. So 「はやい」 means early.",
+    why: "「はやい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is ahead of the rest. Its twin, 「速い|はやい」, with the same sound, is ahead in speed: fast. This one is ahead in time: early. Its adverb form is 「早く|はやく」, early or quickly. So 「はやい」 means early, and its twin means fast.",
     ja: "{今日|きょう}は[早く|はやく|はやい]{起きます|おきます}。",
     en: "Today I will get up early." },
   "どようび|土曜日": {
@@ -568,7 +568,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[日曜日|にちようび]に{家|いえ}で{勉強します|べんきょうします}。",
     en: "I study at home on Sunday." },
   "おどる|踊る": {
-    why: "「おどる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is moving your body to a rhythm. It gives the noun 「おどり」, a dance, as in 「盆踊り|ぼんおどり」, the summer dance. So 「おどる」 means to dance.",
+    why: "「おどる」 is a native Japanese verb that doesn't split into pieces, and its core idea is moving your body to a rhythm. Its noun form is 「おどり」, a dance, which appears in 「盆踊り|ぼんおどり」, the dancing at summer festivals. So 「おどる」 means to dance, and 「おどり」 is the dance itself.",
     ja: "{友だち|ともだち}と[踊りました|おどりました|おどる]。",
     en: "I danced with my friends." },
   "ピアノをひく|ピアノを弾く": {
@@ -588,11 +588,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{昨日|きのう}[風邪をひきました|かぜをひきました|かぜをひく]。",
     en: "I caught a cold yesterday." },
   "とり|鳥": {
-    why: "「とり」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a bird. On food, it also means chicken, as in 「焼き鳥|やきとり」, grilled chicken. So 「とり」 means bird, and in the kitchen, chicken.",
+    why: "「とり」 is a native Japanese word that doesn't split into pieces, and its core idea is a bird. When it's food, the bird is usually chicken, as in 「焼き鳥|やきとり」, grilled chicken, which is 「やく」, to grill, plus 「とり」. So 「とり」 means bird, and on a menu, chicken.",
     ja: "{木|き}の{上|うえ}に[鳥|とり]がいます。",
     en: "There is a bird in the tree." },
   "おぼえる|覚える": {
-    why: "「おぼえる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is taking something into your mind and keeping it there. Learning new words is 「おぼえる」, and 「おぼえています」 means it's still there, so you haven't forgotten. So 「おぼえる」 means getting something to stick in your head.",
+    why: "「おぼえる」 is a native Japanese verb that doesn't split into pieces, and its core idea is getting something into your mind so it stays. The classic textbook example is 「おぼえています」, I remember, which says it went in and is still there. So 「おぼえる」 means to memorize, and 「おぼえている」 means to remember.",
     ja: "{漢字|かんじ}を[覚えます|おぼえます|おぼえる]。",
     en: "I memorize kanji." },
   "かぶき|歌舞伎": {
@@ -600,15 +600,15 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{友だち|ともだち}と[歌舞伎|かぶき]を{見ました|みました}。",
     en: "I saw kabuki with a friend." },
   "いぬ|犬": {
-    why: "「いぬ」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is a dog, any dog, big or small. Add 「こ」, child, in front, and 「こいぬ」 is a puppy. So 「いぬ」 simply means a dog.",
+    why: "「いぬ」 is a native Japanese word that doesn't split into pieces, and its core idea is a dog, any dog, big or small. A word built from it: 「子犬|こいぬ」, a puppy, is 「こ」, child, plus 「いぬ」. So 「いぬ」 means a dog, and a puppy is a child dog.",
     ja: "{毎日|まいにち}[犬|いぬ]と{公園|こうえん}にいきます。",
     en: "I go to the park with my dog every day." },
   "ねこ|猫": {
-    why: "「ねこ」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is a cat, from a house cat to a stray. Add 「こ」, child, in front, and 「こねこ」 is a kitten. So 「ねこ」 simply means a cat.",
+    why: "「ねこ」 is a native Japanese word that doesn't split into pieces, and its core idea is a cat, from a house cat to a stray. A word built from it: 「子猫|こねこ」, a kitten, is 「こ」, child, plus 「ねこ」. So 「ねこ」 means a cat, and a kitten is a child cat.",
     ja: "[猫|ねこ]はいすのうえにいます。",
     en: "The cat is on the chair." },
   "はな|花": {
-    why: "「はな」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is a flower, the blooming part of a plant. Add 「や」, shop, the same 「や」 as in 「本屋|ほんや」, and 「はなや」 is a flower shop. So 「はな」 means a flower.",
+    why: "「はな」 is a native Japanese word that doesn't split into pieces, and its core idea is a flower, the blooming part of a plant. A word built from it: 「花屋|はなや」, a flower shop, is 「はな」 plus 「や」, shop, the same 「や」 as in 「本屋|ほんや」, a bookstore. So 「はな」 means a flower.",
     ja: "{公園|こうえん}に[花|はな]がたくさんあります。",
     en: "There are lots of flowers in the park." },
   "こうえん|公園": {
@@ -656,11 +656,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[クラス]に{学生|がくせい}が{十人|じゅうにん}います。",
     en: "There are ten students in the class." },
   "ひと|人": {
-    why: "「ひと」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is a person, any human being, as in 「あのひと」, that person, or 「いいひと」, a nice person. So 「ひと」 simply means a person.",
+    why: "「ひと」 is a native Japanese word that doesn't split into pieces, and its core idea is a person, any human being. Words built from it: 「男の人|おとこのひと」, a man, is 「おとこ」, male, plus 「ひと」, and 「女の人|おんなのひと」, a woman, is 「おんな」, female, plus 「ひと」. So 「ひと」 means a person.",
     ja: "あの[人|ひと]は{先生|せんせい}です。",
     en: "That person is a teacher." },
   "あなた|": {
-    why: "「あなた」 is a native Japanese word, so it doesn't split into pieces. It first meant over there, that direction, and came to point at the person over there, the one you're talking to. So 「あなた」 means you.",
+    why: "「あなた」 is a native Japanese word that doesn't split into pieces, and its core idea is the person you're talking to. Add the group ending 「たち」 and 「あなたたち」 means you all. So 「あなた」 means you.",
     ja: "[あなた]は{学生|がくせい}ですか。",
     en: "Are you a student?" },
   "レポート|": {
@@ -692,7 +692,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[本屋|ほんや]で{日本語|にほんご}の{本|ほん}をかいました。",
     en: "I bought a Japanese book at the bookstore." },
   "まち|町": {
-    why: "「まち」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is a place where houses and shops gather together: a town, or a part of a city. So 「まち」 means a town.",
+    why: "「まち」 is a native Japanese word that doesn't split into pieces, and its core idea is a place where houses and shops gather together. It can be a small town, or one part of a big city. So 「まち」 means a town.",
     ja: "この[町|まち]はしずかです。",
     en: "This town is quiet." },
   "レストラン|": {
@@ -700,7 +700,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{駅|えき}のちかくの[レストラン]で{食べました|たべました}。",
     en: "I ate at a restaurant near the station." },
   "きのう|昨日": {
-    why: "「きのう」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the day just before today. It sits in a row with 「今日|きょう」, today, and 「あした」, tomorrow. So 「きのう」 means yesterday.",
+    why: "「きのう」 is one word that doesn't split into pieces, and its core idea is the day just before today. It sits in a row with 「今日|きょう」, today, and 「明日|あした」, tomorrow. So 「きのう」 means yesterday.",
     ja: "[昨日|きのう]{映画|えいが}を{見ました|みました}。",
     en: "I saw a movie yesterday." },
   "〜じかん|〜時間": {
@@ -716,7 +716,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[先週|せんしゅう]{京都|きょうと}にいきました。",
     en: "I went to Kyoto last week." },
   "とき|時": {
-    why: "「とき」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is a point in time, a moment. After a description it means when, as in 「こどものとき」, when I was a child. Doubled, 「時々|ときどき」 means sometimes. So 「とき」 means time, or when.",
+    why: "「とき」 is a native Japanese word that doesn't split into pieces, and its core idea is a point in time. Doubled, 「時々|ときどき」 means sometimes. The classic textbook grammar puts it after a description, as in 「こどものとき」, when I was a child. So 「とき」 means time, or when.",
     ja: "{子供|こども}の[時|とき]、{犬|いぬ}がいました。",
     en: "When I was a child, I had a dog." },
   "げつようび|月曜日": {
@@ -740,35 +740,35 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[金曜日|きんようび]に{友だち|ともだち}と{出かけます|でかけます}。",
     en: "I go out with friends on Friday." },
   "あう|会う": {
-    why: "「あう」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is coming together, so two people end up face to face. The person you meet takes 「に」, as in 「ともだちにあう」, to meet a friend. So 「あう」 means meeting someone.",
+    why: "「あう」 is a native Japanese verb that doesn't split into pieces, and its core idea is coming together. Its twin, 「合う|あう」, with the same sound, is things coming together: fitting or matching. Words built from that twin: 「知り合う|しりあう」 is 「しる」, to know, plus 「あう」: to get to know each other, and 「似合う|にあう」 is to suit someone. So 「あう」 means people coming together: meeting.",
     ja: "{昨日|きのう}{友だち|ともだち}に[会いました|あいました|あう]。",
     en: "I met a friend yesterday." },
   "ある|": {
-    why: "「ある」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is something simply being there, a thing that can't move on its own, like a book, a building or an event. So 「ある」 means there is, or to have, for things.",
+    why: "「ある」 is a native Japanese verb that doesn't split into pieces, and its core idea is a thing simply being there, something that can't move on its own. Phrases built from it: 「熱がある|ねつがある」, to have a fever, and 「興味がある|きょうみがある」, to be interested. So 「ある」 means there is, or to have, for things.",
     ja: "{机|つくえ}のうえに{本|ほん}が[あります|あります|ある]。",
     en: "There is a book on the desk." },
   "かう|買う": {
-    why: "「かう」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is paying to get something. It's easier to hold onto through a word built from it. 「買い物|かいもの」 is 「かう」 plus 「もの」, thing: buying things, shopping. So 「かう」 means to buy.",
+    why: "「かう」 is a native Japanese verb that doesn't split into pieces, and its core idea is paying to get something. A word built from it: 「買い物|かいもの」, shopping, is 「かう」 plus 「もの」, thing: buying things. So 「かう」 means to buy.",
     ja: "スーパーで{肉|にく}を[買いました|かいました|かう]。",
     en: "I bought meat at the supermarket." },
   "かく|書く": {
-    why: "「かく」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is putting words down on paper: writing a letter, writing your name, writing a report. So 「かく」 means to write.",
+    why: "「かく」 is a native Japanese verb that doesn't split into pieces, and its core idea is making marks on a surface. Its twin, 「描く|かく」, with the same sound, is the same word used for drawing a picture. This one is for putting down words. So 「かく」 means to write, and its twin means to draw.",
     ja: "{手紙|てがみ}を[書きました|かきました|かく]。",
     en: "I wrote a letter." },
   "とる|撮る": {
-    why: "「とる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is taking, and this way of writing it is only for taking pictures or video, as in 「しゃしんをとる」, to take a photo. So this 「とる」 means capturing an image with a camera.",
+    why: "「とる」 is a native Japanese verb that doesn't split into pieces, and its core idea is taking. Its twin, 「取る|とる」, with the same sound, is the same word for taking anything, as in 「コピーを取る|コピーをとる」, to make a copy. This one is only for pictures, as in 「写真を撮る|しゃしんをとる」, to take a photo. So this 「とる」 means taking an image with a camera.",
     ja: "{海|うみ}で{写真|しゃしん}を[撮りました|とりました|とる]。",
     en: "I took pictures at the sea." },
   "まつ|待つ": {
-    why: "「まつ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is staying put until someone or something comes, as in 「ともだちをまつ」, to wait for a friend, or 「まってください」, please wait. So 「まつ」 means to wait.",
+    why: "「まつ」 is a native Japanese verb that doesn't split into pieces, and its core idea is staying put until someone or something comes. You hear it in 「まってください」, please wait, and 「ともだちをまつ」, to wait for a friend. So 「まつ」 means to wait.",
     ja: "{駅|えき}で{友だち|ともだち}を[待ちました|まちました|まつ]。",
     en: "I waited for my friend at the station." },
   "わかる|": {
-    why: "「わかる」 is a native Japanese verb, related to 「わける」, to divide or sort. Its core idea is things getting divided and sorted out, until they're clear. So understanding is something getting sorted out in your head.",
+    why: "「わかる」 is a native Japanese verb that doesn't split into pieces, and its core idea is things getting sorted out until they're clear. It shares its root with 「分ける|わける」, to divide, and 「別れる|わかれる」, to part from someone. So understanding is something getting sorted out in your head.",
     ja: "{日本語|にほんご}が[わかります|わかります|わかる]。",
     en: "I understand Japanese." },
   "いる|": {
-    why: "「いる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is a living thing being there, a person or an animal that could walk away on its own. So 「いる」 means there is, or to be, for people and animals.",
+    why: "「いる」 is a native Japanese verb that doesn't split into pieces, and its core idea is a living thing being there, a person or an animal that could move on its own. It's also the 「いる」 in the classic grammar 「〜ている」, as in 「たべている」, eating right now. So 「いる」 means there is, or to be, for people and animals.",
     ja: "{教室|きょうしつ}に{先生|せんせい}が[います|います|いる]。",
     en: "The teacher is in the classroom." },
   "〜ぐらい|": {
@@ -788,7 +788,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "あしたはテストです。[だから]、{勉強|べんきょう}します。",
     en: "There's a test tomorrow. So I'll study." },
   "たくさん|": {
-    why: "「たくさん」 is one word that doesn't break into useful pieces. Its one core idea is a large amount, and it works for anything: many people, lots of homework, plenty of water. So 「たくさん」 means a lot.",
+    why: "「たくさん」 is one word that doesn't split into pieces, and its core idea is a large amount. It works for anything at all: many people, lots of homework, plenty of water. So 「たくさん」 means a lot.",
     ja: "{公園|こうえん}に{人|ひと}が[たくさん]います。",
     en: "There are a lot of people in the park." },
   "〜と|": {
@@ -816,7 +816,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{海|うみ}の[写真|しゃしん]を{撮りました|とりました}。",
     en: "I took a picture of the sea." },
   "うみ|海": {
-    why: "「うみ」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is the sea, the wide salt water beyond the shore. So 「うみ」 means the sea, or the ocean.",
+    why: "「うみ」 is a native Japanese word that doesn't split into pieces, and its core idea is the sea, the wide water beyond the shore. A word built from it: 「湖|みずうみ」, a lake, is 「みず」, fresh water, plus 「うみ」. So 「うみ」 means the sea, and a lake is a sea of fresh water.",
     ja: "{夏|なつ}に[海|うみ]へいきます。",
     en: "I go to the sea in summer." },
   "サーフィン|": {
@@ -832,7 +832,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{母|はは}に[手紙|てがみ]を{書きました|かきました}。",
     en: "I wrote a letter to my mother." },
   "すき|好き": {
-    why: "「すき」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is being drawn toward something. It's easier to hold onto through a word built from it. 「大好き|だいすき」 is 「だい」, big, plus 「すき」: loving something. So 「すき」 means to like.",
+    why: "「すき」 is a native Japanese word that doesn't split into pieces, and its core idea is being drawn toward something. A word built from it: 「大好き|だいすき」, to love, is 「だい」, big, plus 「すき」. So 「すき」 means to like, and 「だいすき」 is liking something in a big way.",
     ja: "{私|わたし}は{猫|ねこ}が[好き|すき]です。",
     en: "I like cats." },
   "おいしい|": {
@@ -840,19 +840,19 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "このケーキはとても[おいしい]です。",
     en: "This cake is very delicious." },
   "おおきい|大きい": {
-    why: "「おおきい」 is a native Japanese adjective. 「おお」 means big, and it shows up in other words too (like the 「おお」 in 「大人|おとな」, a grown-up, and 「大家さん|おおやさん」, a landlord). So 「おおきい」 means big.",
+    why: "「おおきい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is big in size. A word built from it: 「大きさ|おおきさ」, size, is 「おおきい」 plus 「さ」, which turns a describing word into a measure. So 「おおきい」 means big, and 「おおきさ」 is how big something is.",
     ja: "{私|わたし}の{家|いえ}は[大きい|おおきい]です。",
     en: "My house is big." },
   "ちいさい|小さい": {
-    why: "「ちいさい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is small in size, the partner of 「大きい|おおきい」. So 「ちいさい」 means little, or small.",
+    why: "「ちいさい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is small in size. It covers a small room, a small dog or a small child. So 「ちいさい」 means little, or small.",
     ja: "この[小さい|ちいさい]{猫|ねこ}はかわいいです。",
     en: "This small cat is cute." },
   "あたらしい|新しい": {
-    why: "「あたらしい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is just made, not used before: a new phone, a new shirt, a new teacher. So 「あたらしい」 means new.",
+    why: "「あたらしい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is just made, not used before. It covers a new phone, a new shirt, or a new teacher. So 「あたらしい」 means new.",
     ja: "[新しい|あたらしい]{時計|とけい}を{買いました|かいました}。",
     en: "I bought a new watch." },
   "ふるい|古い": {
-    why: "「ふるい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is having been around a long time: an old house, an old car, old news. So 「ふるい」 means old, for things.",
+    why: "「ふるい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is having been around a long time. It covers an old house, an old car, or old news. It's for things, not for people's age. So 「ふるい」 means old, for things.",
     ja: "この[古い|ふるい]{お寺|おてら}はきれいです。",
     en: "This old temple is beautiful." },
   "たべもの|食べ物": {
@@ -888,7 +888,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{明日|あした}[テスト]があります。",
     en: "There is a test tomorrow." },
   "へや|部屋": {
-    why: "「へや」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is one closed-off space inside a building: your bedroom, a hotel room, a classroom. So 「へや」 means a room.",
+    why: "「へや」 is a native Japanese word that doesn't split into pieces, and its core idea is one closed-off space inside a building. It covers your bedroom, a hotel room, or a meeting room. So 「へや」 means a room.",
     ja: "{私|わたし}の[部屋|へや]は{小さい|ちいさい}です。",
     en: "My room is small." },
   "ぼく|僕": {
@@ -900,15 +900,15 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[エルサイズ]のシャツをください。",
     en: "A size L shirt, please." },
   "あつい|暑い": {
-    why: "「あつい」 is a native Japanese adjective, so it doesn't split into pieces. This way of writing it is for the air all around you: a hot day, a hot summer, a hot room. So this 「あつい」 means hot weather.",
+    why: "「あつい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is a lot of heat. Its twin, 「熱い|あつい」, with the same sound, is heat you touch, like hot coffee. This one is heat in the air all around you: a hot day, a hot summer. So this 「あつい」 means hot weather.",
     ja: "{今日|きょう}はとても[暑い|あつい]です。",
     en: "It's very hot today." },
   "さむい|寒い": {
-    why: "「さむい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is cold air all around you: a cold day, a cold winter, a cold room. So 「さむい」 means cold weather.",
+    why: "「さむい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is cold air all around you. It covers a cold day, a cold winter, or a cold room. So 「さむい」 means cold, for the weather and the air.",
     ja: "{冬|ふゆ}は[寒い|さむい]です。",
     en: "It's cold in winter." },
   "あつい|熱い": {
-    why: "「あつい」 is a native Japanese adjective, so it doesn't split into pieces. This way of writing it is for something hot to the touch: hot coffee, a hot bath, a hot pan. So this 「あつい」 means hot things.",
+    why: "「あつい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is a lot of heat. Its twin, 「暑い|あつい」, with the same sound, is heat in the air, like a hot day. This one is heat you touch: hot coffee, a hot bath, a hot pan. So this 「あつい」 means hot to the touch.",
     ja: "このおちゃは[熱い|あつい]です。",
     en: "This tea is hot." },
   "おもしろい|面白い": {
@@ -920,11 +920,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "その{映画|えいが}は[つまらない]です。",
     en: "That movie is boring." },
   "やさしい|": {
-    why: "「やさしい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is gentle, not harsh. A gentle person is kind, and a gentle test is easy. So 「やさしい」 means kind, or easy.",
+    why: "「やさしい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is gentle, not harsh. It's one word split into two meanings: 「優しい|やさしい」, a gentle person, is kind, and 「易しい|やさしい」, a gentle test, is easy. So 「やさしい」 means kind, or easy.",
     ja: "{先生|せんせい}は[やさしい]です。",
     en: "The teacher is kind." },
   "むずかしい|難しい": {
-    why: "「むずかしい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is something that takes a lot of effort to do or to understand: a hard test, a hard question. So 「むずかしい」 means difficult.",
+    why: "「むずかしい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is taking a lot of effort to do or understand. It covers a hard test, a hard question, or a hard job. So 「むずかしい」 means difficult.",
     ja: "{漢字|かんじ}は[難しい|むずかしい]です。",
     en: "Kanji are difficult." },
   "かっこいい|": {
@@ -932,11 +932,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "あの{人|ひと}は[かっこいい]です。",
     en: "That person is good-looking." },
   "こわい|怖い": {
-    why: "「こわい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is fear. It covers both sides: a movie that is scary, and a person who is scared. So 「こわい」 means frightening, or afraid.",
+    why: "「こわい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is fear. It covers both sides: a movie that is scary, and the person who feels scared. So 「こわい」 means frightening, or afraid.",
     ja: "この{映画|えいが}は[怖い|こわい]です。",
     en: "This movie is scary." },
   "きらい|嫌い": {
-    why: "「きらい」 is a native Japanese word, from the verb 「きらう」, to dislike. Its one core idea is pulling away from something you don't like. It pairs with 「好き|すき」, to like. So 「きらい」 means to dislike.",
+    why: "「きらい」 is a native Japanese word that doesn't split into pieces, and its core idea is pulling away from something you don't like. It's the noun form of the verb 「きらう」, to dislike. A word built from it: 「大嫌い|だいきらい」 is 「だい」, big, plus 「きらい」: to hate. So 「きらい」 means to dislike.",
     ja: "{私|わたし}は{肉|にく}が[嫌い|きらい]です。",
     en: "I dislike meat." },
   "だいすき|大好き": {
@@ -948,7 +948,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{私|わたし}はテストが[大嫌い|だいきらい]です。",
     en: "I hate tests." },
   "きれい|": {
-    why: "「きれい」 is one word that doesn't break into useful pieces. Its one core idea is pure and neat, with nothing out of place. A neat face is pretty, and a neat room is clean. So 「きれい」 means pretty, or clean.",
+    why: "「きれい」 is one word that doesn't split into pieces, and its core idea is neat and pure, with nothing out of place. A neat face is pretty, and a neat room is clean. So 「きれい」 means pretty, or clean.",
     ja: "この{部屋|へや}は[きれい]です。",
     en: "This room is clean." },
   "げんき|元気": {
@@ -956,27 +956,27 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{子供|こども}たちはとても[元気|げんき]です。",
     en: "The children are very energetic." },
   "しずか|静か": {
-    why: "「しずか」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is stillness, with no noise and no movement: a quiet library, a calm night. So 「しずか」 means quiet.",
+    why: "「しずか」 is a native Japanese word that doesn't split into pieces, and its core idea is stillness, with no noise and no movement. It covers a quiet library or a calm night. So 「しずか」 means quiet.",
     ja: "{図書館|としょかん}は[静か|しずか]です。",
     en: "The library is quiet." },
   "にぎやか|": {
-    why: "「にぎやか」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a place full of people and noise, in a good way, like a festival or a busy street. So 「にぎやか」 means lively.",
+    why: "「にぎやか」 is a native Japanese word that doesn't split into pieces, and its core idea is a place full of people and noise, in a good way. It covers a festival, a busy street, or a lively party. So 「にぎやか」 means lively.",
     ja: "この{町|まち}は[にぎやか]です。",
     en: "This town is lively." },
   "ひま|暇": {
-    why: "「ひま」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a gap in your time with nothing you have to do. It's the opposite of 「忙しい|いそがしい」, busy. So 「ひま」 means free time, or not busy.",
+    why: "「ひま」 is a native Japanese word that doesn't split into pieces, and its core idea is a gap in your time with nothing you have to do. You hear it in 「ひまなとき」, when I have free time. So 「ひま」 means free time, or not busy.",
     ja: "{明日|あした}は[暇|ひま]です。",
     en: "I'm free tomorrow." },
   "およぐ|泳ぐ": {
-    why: "「およぐ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is moving your body through water, in a pool, a river or the sea. So 「およぐ」 means to swim.",
+    why: "「およぐ」 is a native Japanese verb that doesn't split into pieces, and its core idea is moving your body through water. You can swim in a pool, a river, or the sea. So 「およぐ」 means to swim.",
     ja: "{海|うみ}で[泳ぎました|およぎました|およぐ]。",
     en: "I swam in the sea." },
   "のる|乗る": {
-    why: "「のる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is getting on top of something and riding it: a train, a bike, a horse. It's easier to hold onto through 「のりもの」, 「のる」 plus 「もの」, thing: a vehicle. So 「のる」 means to ride.",
+    why: "「のる」 is a native Japanese verb that doesn't split into pieces, and its core idea is getting onto something and riding it. Words built from it: 「乗り遅れる|のりおくれる」, to miss a train, is 「のる」 plus 「おくれる」, to be late, and 「のりもの」, a vehicle, is 「のる」 plus 「もの」, thing. Its partner 「のせる」 means to give someone a ride. So 「のる」 means to ride.",
     ja: "{毎日|まいにち}バスに[乗ります|のります|のる]。",
     en: "I ride the bus every day." },
   "やる|": {
-    why: "「やる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is sending something out from yourself. Sent down to a pet, a plant or a younger sibling, it means giving, as in 「いぬにえさをやる」, to feed the dog. So 「やる」 means to give, to someone below you.",
+    why: "「やる」 is a native Japanese verb that doesn't split into pieces, and its core idea is sending something out from yourself. The classic textbook example is 「いぬにえさをやる」, to feed the dog, where something goes down to a pet, a plant, or a younger sibling. So 「やる」 means to give, to someone below you.",
     ja: "{友だち|ともだち}とゲームを[やります|やります|やる]。",
     en: "I play games with my friend." },
   "でかける|出かける": {
@@ -996,7 +996,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[大丈夫|だいじょうぶ]ですか。",
     en: "Are you okay?" },
   "とても|": {
-    why: "「とても」 is one word that doesn't break into useful pieces. Its one core idea is a lot, to a high degree. It goes in front of a describing word, as in 「とてもおいしい」, very delicious. So 「とても」 means very.",
+    why: "「とても」 is one word that doesn't split into pieces, and its core idea is to a high degree. It goes in front of a describing word, as in 「とてもおいしい」, very delicious. So 「とても」 means very.",
     ja: "{今日|きょう}は[とても]{暑い|あつい}です。",
     en: "It's very hot today." },
   "どんな|": {
@@ -1016,11 +1016,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{京都|きょうと}で[お土産|おみやげ]を{買いました|かいました}。",
     en: "I bought souvenirs in Kyoto." },
   "いそがしい|忙しい": {
-    why: "「いそがしい」 is a native Japanese adjective related to 「急ぐ|いそぐ」, to hurry. Its core idea is feeling hurried, with too much to do and not enough time. So 「いそがしい」 means busy.",
+    why: "「いそがしい」 is a native Japanese adjective built on 「急ぐ|いそぐ」, to hurry. Its core idea is feeling hurried, with too much to do and not enough time. So 「いそがしい」 means busy: always having to hurry.",
     ja: "{月曜日|げつようび}はとても[忙しい|いそがしい]です。",
     en: "Mondays are very busy." },
   "あける|開ける": {
-    why: "「あける」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is making an opening, so something that was shut is now open: a door, a window, a box. So 「あける」 means to open.",
+    why: "「あける」 is a native Japanese verb that doesn't split into pieces, and its core idea is making an opening. Its partner is 「開く|あく」, to open by itself: with 「あける」 you open the door, and with 「あく」 the door opens. So 「あける」 means to open something.",
     ja: "{窓|まど}を[開けます|あけます|あける]。",
     en: "I'll open the window." },
   "でんき|電気": {
@@ -1028,15 +1028,15 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[電気|でんき]をつけてください。",
     en: "Please turn on the light." },
   "まど|窓": {
-    why: "「まど」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is an opening in a wall to let in light and air. So 「まど」 means a window.",
+    why: "「まど」 is a native Japanese word that doesn't split into pieces, and its core idea is an opening in a wall that lets in light and air. You hear it in 「まどをあける」, to open the window. So 「まど」 means a window.",
     ja: "[窓|まど]を{閉めて|しめて}ください。",
     en: "Please close the window." },
   "すわる|座る": {
-    why: "「すわる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is setting your body down on a seat: a chair, a bench, the floor. So 「すわる」 means to sit down.",
+    why: "「すわる」 is a native Japanese verb that doesn't split into pieces, and its core idea is setting your body down on a seat. It can be a chair, a bench, or the floor, as in 「すわってください」, please sit down. So 「すわる」 means to sit down.",
     ja: "ここに[座って|すわって|すわる]ください。",
     en: "Please sit here." },
   "たつ|立つ": {
-    why: "「たつ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is rising up and staying upright, as in 「たってください」, please stand up. So 「たつ」 means to stand.",
+    why: "「たつ」 is a native Japanese verb that doesn't split into pieces, and its core idea is rising up and staying upright. Its partner is 「たてる」, to stand something up. That gives 「建物|たてもの」, a building, which is 「たてる」, to put up, plus 「もの」, thing, and 「計画を立てる|けいかくをたてる」, to make a plan. So 「たつ」 means to stand.",
     ja: "みなさん、[立って|たって|たつ]ください。",
     en: "Everyone, please stand up." },
   "にもつ|荷物": {
@@ -1068,7 +1068,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{十|じゅう}[ページ]を{読んで|よんで}ください。",
     en: "Please read page ten." },
   "つぎ|次": {
-    why: "「つぎ」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is the one that comes right after, as in 「つぎのでんしゃ」, the next train. So 「つぎ」 means next.",
+    why: "「つぎ」 is a native Japanese word that doesn't split into pieces, and its core idea is the one that comes right after. You hear it in 「つぎのでんしゃ」, the next train, and 「つぎのひ」, the next day. So 「つぎ」 means next.",
     ja: "[次|つぎ]の{電車|でんしゃ}は{何時|なんじ}ですか。",
     en: "What time is the next train?" },
   "おかね|お金": {
@@ -1088,7 +1088,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[電車|でんしゃ]で{大学|だいがく}に{行きます|いきます}。",
     en: "I go to college by train." },
   "くに|国": {
-    why: "「くに」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is a land and the people who live there: a country, or your home region. So 「くに」 means a country.",
+    why: "「くに」 is a native Japanese word that doesn't split into pieces, and its core idea is a land and the people who live there. It can be a country, or the home region you come from. So 「くに」 means a country.",
     ja: "{私|わたし}の[国|くに]はアメリカです。",
     en: "My country is America." },
   "こんしゅう|今週": {
@@ -1104,7 +1104,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[来年|らいねん]、{日本|にほん}に{行きます|いきます}。",
     en: "I'll go to Japan next year." },
   "よる|夜": {
-    why: "「よる」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is the dark hours, from after the sun goes down until morning. So 「よる」 means night.",
+    why: "「よる」 is a native Japanese word that doesn't split into pieces, and its core idea is the dark hours, from after the sun goes down until morning. So 「よる」 means night.",
     ja: "[夜|よる]はテレビを{見ます|みます}。",
     en: "I watch TV at night." },
   "たいへん|大変": {
@@ -1112,23 +1112,23 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{毎日|まいにち}アルバイトです。[大変|たいへん]です。",
     en: "I work my part-time job every day. It's tough." },
   "あそぶ|遊ぶ": {
-    why: "「あそぶ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is spending time freely, just for fun: kids playing, or friends hanging out together. So 「あそぶ」 means to play, or to have a good time.",
+    why: "「あそぶ」 is a native Japanese verb that doesn't split into pieces, and its core idea is spending time freely, just for fun. It covers kids playing, or friends hanging out together. So 「あそぶ」 means to play, or to have a good time.",
     ja: "{友だち|ともだち}と[遊びます|あそびます|あそぶ]。",
     en: "I hang out with my friends." },
   "いそぐ|急ぐ": {
-    why: "「いそぐ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is moving faster because time is short. It's easier to hold onto through 「忙しい|いそがしい」, busy, a word built from it. So 「いそぐ」 means to hurry.",
+    why: "「いそぐ」 is a native Japanese verb that doesn't split into pieces, and its core idea is moving faster because time is short. A word built from it: 「忙しい|いそがしい」, busy, which is the feeling of always having to hurry. So 「いそぐ」 means to hurry.",
     ja: "[急いで|いそいで|いそぐ]ください。",
     en: "Please hurry." },
   "かえす|返す": {
-    why: "「かえす」 is a native Japanese verb that shares its root with 「帰る|かえる」, to go back home. Its core idea is turning something back the way it came. With 「かえる」 you go back. With 「かえす」 you send a thing back. So 「かえす」 means to return something.",
+    why: "「かえす」 is a native Japanese verb that doesn't split into pieces, and its core idea is turning something back the way it came. Its partner is 「帰る|かえる」, to go back. A word built from it: 「お返し|おかえし」, a return gift, is 「お」 plus 「かえす」. So 「かえす」 means to give something back.",
     ja: "{本|ほん}を[返します|かえします|かえす]。",
     en: "I'll return the book." },
   "けす|消す": {
-    why: "「けす」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is making something disappear: a light, a fire, a word on paper. It's easier to hold onto through 「けしゴム」, 「けす」 plus rubber: an eraser. So 「けす」 means to turn off, or erase.",
+    why: "「けす」 is a native Japanese verb that doesn't split into pieces, and its core idea is making something disappear: a light, a fire, a word on paper. Its partner is 「消える|きえる」, to go out or disappear by itself. A word built from it: 「けしゴム」, an eraser, is 「けす」 plus 「ゴム」, rubber. So 「けす」 means to turn off, or erase.",
     ja: "{電気|でんき}を[消して|けして|けす]ください。",
     en: "Please turn off the light." },
   "しぬ|死ぬ": {
-    why: "「しぬ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is a life coming to an end. So 「しぬ」 means to die.",
+    why: "「しぬ」 is a native Japanese verb that doesn't split into pieces, and its core idea is a life coming to an end. It's used for people and animals. So 「しぬ」 means to die.",
     ja: "{私|わたし}の{犬|いぬ}が[死にました|しにました|しぬ]。",
     en: "My dog died." },
   "たばこをすう|たばこを吸う": {
@@ -1136,39 +1136,39 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "ここで[たばこを吸っては|たばこをすっては|たばこをすう]いけません。",
     en: "You must not smoke here." },
   "つかう|使う": {
-    why: "「つかう」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is putting something to work for a purpose: a computer, chopsticks, money, or time. So 「つかう」 means to use.",
+    why: "「つかう」 is a native Japanese verb that doesn't split into pieces, and its core idea is putting something to work for a purpose. You can use a computer, chopsticks, money, or time. So 「つかう」 means to use.",
     ja: "パソコンを[使っても|つかっても|つかう]いいですか。",
     en: "May I use the computer?" },
   "はいる|入る": {
-    why: "「はいる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is moving from outside to inside: entering a room, getting into a bath, joining a club. So 「はいる」 means to enter.",
+    why: "「はいる」 is a native Japanese verb that doesn't split into pieces, and its core idea is moving from outside to inside. Its partner is 「入れる|いれる」, to put something in, like putting sugar in your coffee. A classic example is 「お風呂に入る|おふろにはいる」, to take a bath, literally to go into the bath. So 「はいる」 is you going in, and 「いれる」 is you putting something in.",
     ja: "{部屋|へや}に[入って|はいって|はいる]ください。",
     en: "Please come into the room." },
   "もつ|持つ": {
-    why: "「もつ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is having something in your hands and holding on to it. It's easier to hold onto through 「お金持ち|おかねもち」, someone who holds a lot of money: a rich person. So 「もつ」 means to hold, carry or own.",
+    why: "「もつ」 is a native Japanese verb that doesn't split into pieces, and its core idea is holding something in your hand. Built from it: 「お金持ち|おかねもち」, a rich person, is 「おかね」, money, plus 「もつ」. Joined with other verbs it gives 「持ってくる|もってくる」, to bring, holding it as you come, and 「持っていく|もっていく」, to take, holding it as you go. So 「もつ」 means to hold, carry or have.",
     ja: "{荷物|にもつ}を[持ちます|もちます|もつ]。",
     en: "I'll carry the bags." },
   "やすむ|休む": {
-    why: "「やすむ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is stopping to rest. That covers a short break, a day off, and staying home from school. So 「やすむ」 means to rest, or to be absent.",
+    why: "「やすむ」 is a native Japanese verb that doesn't split into pieces, and its core idea is stopping to rest. Words built from it: 「昼休み|ひるやすみ」, the lunch break, is 「ひる」, noon, plus 「やすむ」, and 「夏休み|なつやすみ」, summer vacation, is 「なつ」, summer, plus 「やすむ」. Its noun form is 「休み|やすみ」, a break or a day off. So 「やすむ」 means to rest, or to take a day off from school or work.",
     ja: "{今日|きょう}は{学校|がっこう}を[休みます|やすみます|やすむ]。",
     en: "I'm skipping school today." },
   "しめる|閉める": {
-    why: "「しめる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is shutting something tight so it's no longer open: a door, a window, a shop. So 「しめる」 means to close.",
+    why: "「しめる」 is a native Japanese verb that doesn't split into pieces, and its core idea is shutting something so it's no longer open. Its partner is 「閉まる|しまる」, something closing by itself, like a shop that closes at eight. With 「しめる」, someone does the closing, like closing a door or a window. So 「しめる」 means to close something yourself.",
     ja: "ドアを[閉めて|しめて|しめる]ください。",
     en: "Please close the door." },
   "おしえる|教える": {
-    why: "「おしえる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is passing something you know on to someone else. That covers teaching a class and telling someone your phone number. So 「おしえる」 means to teach, or to tell.",
+    why: "「おしえる」 is a native Japanese verb that doesn't split into pieces, and its core idea is passing what you know on to someone else. That's why it covers both teaching a class and telling someone a fact. A classic example is 「電話番号を教えてください|でんわばんごうをおしえてください」, please tell me your phone number. So 「おしえる」 means to teach, or to tell.",
     ja: "{先生|せんせい}は{日本語|にほんご}を[教えます|おしえます|おしえる]。",
     en: "The teacher teaches Japanese." },
   "わすれる|忘れる": {
-    why: "「わすれる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is something slipping away from you. It can slip out of your mind, or you can leave it behind, as in 「わすれもの」, a thing left behind. So 「わすれる」 means to forget.",
+    why: "「わすれる」 is a native Japanese verb that doesn't split into pieces, and its core idea is something slipping away from you. Built from it: 「忘れ物|わすれもの」, a thing left behind, is 「わすれる」 plus 「もの」, thing. Something can slip out of your mind, or stay behind on the train. So 「わすれる」 means to forget, or to leave something behind.",
     ja: "{宿題|しゅくだい}を[忘れました|わすれました|わすれる]。",
     en: "I forgot my homework." },
   "おりる|降りる": {
-    why: "「おりる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is going down from something higher: getting off a train or bus, coming down a mountain. So 「おりる」 means to get off.",
+    why: "「おりる」 is a native Japanese verb that doesn't split into pieces, and its core idea is going down from something higher. Its twin, 「下りる|おりる」, with the same sound, is going down stairs or down a mountain. Its partner is 「下ろす|おろす」, to bring something down, like taking money out of the bank. So 「おりる」 is you coming down, like getting off a train or a bus.",
     ja: "{電車|でんしゃ}を[降ります|おります|おりる]。",
     en: "I'll get off the train." },
   "かりる|借りる": {
-    why: "「かりる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is getting the use of something that still belongs to someone else, like a book or an umbrella. So 「かりる」 means to borrow.",
+    why: "「かりる」 is a native Japanese verb that doesn't split into pieces, and its core idea is getting the use of something that still belongs to someone else. A classic example is 「ペンを借りてもいいですか|ペンをかりてもいいですか」, may I borrow your pen. You use it for a while, then give it back. So 「かりる」 means to borrow.",
     ja: "{図書館|としょかん}で{本|ほん}を[借ります|かります|かりる]。",
     en: "I borrow books at the library." },
   "シャワーをあびる|シャワーを浴びる": {
@@ -1176,7 +1176,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{毎朝|まいあさ}[シャワーを浴びます|シャワーをあびます|シャワーをあびる]。",
     en: "I take a shower every morning." },
   "つける|": {
-    why: "「つける」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is attaching one thing to another so it stays on. Putting fire to something, 「ひをつける」, comes from that, and so does switching on a light or a TV. So 「つける」 here means to turn something on and get it going.",
+    why: "「つける」 is a native Japanese verb that doesn't split into pieces, and its core idea is attaching one thing to another so it stays on. Its partner is 「つく」, something coming on by itself, like the lights coming on. A classic example is 「電気をつける|でんきをつける」, to turn on the light. So 「つける」 here means to switch something on, and 「つく」 is it coming on.",
     ja: "テレビを[つけて|つけて|つける]ください。",
     en: "Please turn on the TV." },
   "でんわする|電話する": {
@@ -1196,11 +1196,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[後で|あとで]{電話します|でんわします}。",
     en: "I'll call you later." },
   "すぐ|": {
-    why: "「すぐ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is no gap, with nothing standing in between. In time, that means right away. In space, it means very close, as in 「すぐそこ」, right over there. So 「すぐ」 means with nothing in between: immediately, or right nearby.",
+    why: "「すぐ」 is a native Japanese word that doesn't split into pieces, and its core idea is no gap, with nothing in between. Words built from it: 「もうすぐ」, soon, is 「もう」, already, plus 「すぐ」, and 「今すぐ|いますぐ」, right this minute, is 「いま」, now, plus 「すぐ」. 「まっすぐ」, straight ahead, is 「まっ」, truly, plus 「すぐ」. So 「すぐ」 means with nothing in between: immediately, or right nearby.",
     ja: "[すぐ]{行きます|いきます}。",
     en: "I'll go right away." },
   "ゆっくり|": {
-    why: "「ゆっくり」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is taking your time, with no rush at all. That covers moving slowly, speaking slowly, and resting at your ease, as in 「ゆっくりやすむ」. So 「ゆっくり」 means at an easy, unhurried pace.",
+    why: "「ゆっくり」 is a native Japanese word that doesn't split into pieces, and its core idea is taking your time, with no rush at all. A classic example is 「ゆっくり話してください|ゆっくりはなしてください」, please speak slowly. It also means resting at your ease. So 「ゆっくり」 means at an easy, unhurried pace.",
     ja: "[ゆっくり]{話して|はなして}ください。",
     en: "Please speak slowly." },
   "けっこうです|結構です": {
@@ -1212,23 +1212,23 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "あしたテストですか。[本当ですか|ほんとうですか]。",
     en: "There's a test tomorrow? Really?" },
   "めがね|": {
-    why: "「めがね」 is a native Japanese word that begins with 「め」, eye, the word you already know. Its one core idea is a pair of lenses that sit in front of your eyes to help you see. So 「めがね」 means glasses: eye lenses you wear on your face.",
+    why: "「めがね」 is a native Japanese word whose first piece is 「め」, eye, the word you already know. The rest isn't a word you'll meet on its own, so it's best held as one word. Its core idea is a pair of lenses that sit in front of your eyes. A classic example is 「めがねをかける」, to put on glasses. So 「めがね」 means glasses, the lenses for your eyes.",
     ja: "{父|ちち}は[めがね]をかけています。",
     en: "My father wears glasses." },
   "うたう|歌う": {
-    why: "「うたう」 is a native Japanese verb built right on 「うた」, a song. Its one core idea is letting your voice out in a tune. You 「うたう」 a song, a part, or even a poem. So 「うたう」 means to do a 「うた」: to sing.",
+    why: "「うたう」 is a native Japanese verb built right on 「うた」, a song, the noun you already know. Its core idea is letting your voice out in a tune. You 「うたう」 a song, a part in a choir, or a song at karaoke. So 「うたう」 means to do a 「うた」: to sing.",
     ja: "カラオケで[歌います|うたいます|うたう]。",
     en: "I sing at karaoke." },
   "かみ|髪": {
-    why: "「かみ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the hair on top of your head, not hair on your arms or an animal's fur. It's easier to hold onto through phrases like 「かみをきる」, to cut your hair. So 「かみ」 means the hair on your head.",
+    why: "「かみ」 is a native Japanese word that doesn't split into pieces, and its core idea is the hair on top of your head, not hair on your arms or an animal's fur. Classic examples are 「髪が長い|かみがながい」, to have long hair, and 「髪を切る|かみをきる」, to cut your hair. So 「かみ」 means the hair on your head.",
     ja: "{姉|あね}は[髪|かみ]が{長い|ながい}です。",
     en: "My older sister has long hair." },
   "め|目": {
-    why: "「め」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the eye, the part of you that sees. It's easier to hold onto through a word built from it, 「めがね」, glasses, which starts with this same 「め」. So 「め」 means eye.",
+    why: "「め」 is a native Japanese word that doesn't split into pieces, and its core idea is the eye, the part of you that sees. Built from it: 「めがね」, glasses, starts with this same 「め」. A classic example is 「目が大きい|めがおおきい」, to have big eyes. So 「め」 means eye.",
     ja: "{妹|いもうと}は[目|め]が{大きい|おおきい}です。",
     en: "My younger sister has big eyes." },
   "くち|口": {
-    why: "「くち」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is an opening where things go in and come out. For your body, that's the mouth, where food goes in and words come out. So 「くち」 means mouth.",
+    why: "「くち」 is a native Japanese word that doesn't split into pieces, and its core idea is an opening where things go in and come out. For your body, that's the mouth, where food goes in and words come out. A classic example is 「口が大きい|くちがおおきい」, to have a big mouth. So 「くち」 means mouth.",
     ja: "{弟|おとうと}は[口|くち]が{大きい|おおきい}です。",
     en: "My younger brother has a big mouth." },
   "せがたかい|背が高い": {
@@ -1236,7 +1236,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{兄|あに}は[背が高い|せがたかい]です。",
     en: "My older brother is tall." },
   "かぶる|": {
-    why: "「かぶる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is covering something from the top down, putting something over your head. That's why it goes with hats and helmets, as in 「ぼうしをかぶる」. So 「かぶる」 means to put something on over your head.",
+    why: "「かぶる」 is a native Japanese verb that doesn't split into pieces, and its core idea is covering something from the top down, putting something over your head. A classic example is 「帽子をかぶる|ぼうしをかぶる」, to put on a hat. It goes with hats and helmets. So 「かぶる」 means to put something on over your head.",
     ja: "{父|ちち}はぼうしを[かぶっています|かぶっています|かぶる]。",
     en: "My father is wearing a hat." },
   "おじいさん|": {
@@ -1244,11 +1244,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[おじいさん]は{八十|はちじゅう}さいです。",
     en: "My grandfather is eighty." },
   "きる|着る": {
-    why: "「きる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is putting clothes on your body, especially things that wrap your upper body, like shirts, jackets and dresses. It's easier to hold onto through 「着物|きもの」, which is 「きる」 plus 「もの」, thing. So 「きる」 means to wear or put on clothes.",
+    why: "「きる」 is a native Japanese verb that doesn't split into pieces, and its core idea is putting clothes on your body, especially things that wrap your upper body, like shirts, jackets and dresses. Built from it: 「着物|きもの」 is 「きる」 plus 「もの」, thing, so a kimono is literally a thing to wear. So 「きる」 means to wear or put on clothes.",
     ja: "{新しい|あたらしい}セーターを[着ています|きています|きる]。",
     en: "I'm wearing a new sweater." },
   "かわいい|": {
-    why: "「かわいい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is something that makes you want to care for it and protect it, like a baby, a puppy or a small sweet thing. So 「かわいい」 means cute: small and lovely in a way that makes you want to look after it.",
+    why: "「かわいい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is something that makes you want to care for it and protect it, like a baby, a puppy or a small sweet thing. So 「かわいい」 means cute: small and lovely in a way that makes you want to look after it.",
     ja: "この{猫|ねこ}は[かわいい]です。",
     en: "This cat is cute." },
   "かぞく|家族": {
@@ -1260,19 +1260,19 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[おばあさん]はやさしいです。",
     en: "My grandmother is kind." },
   "ちち|父": {
-    why: "「ちち」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is father, said in a plain and modest way. It's the word you use for your own father when you talk about him to other people. So 「ちち」 means my father.",
+    why: "「ちち」 is a native Japanese word that doesn't split into pieces, and its core idea is father, said in a plain and modest way. It's the word you use for your own father when you talk about him to other people, as in 「父は先生です|ちちはせんせいです」, my father is a teacher. So 「ちち」 means my father.",
     ja: "[父|ちち]は{会社員|かいしゃいん}です。",
     en: "My father is an office worker." },
   "はは|母": {
-    why: "「はは」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is mother, said in a plain and modest way. It's the word you use for your own mother when you talk about her to other people. So 「はは」 means my mother.",
+    why: "「はは」 is a native Japanese word that doesn't split into pieces, and its core idea is mother, said in a plain and modest way. It's the word you use for your own mother when you talk about her to other people, as in 「母は会社員です|はははかいしゃいんです」, my mother works for a company. So 「はは」 means my mother.",
     ja: "[母|はは]は{先生|せんせい}です。",
     en: "My mother is a teacher." },
   "あに|兄": {
-    why: "「あに」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is older brother, said in a plain and modest way. It's the word you use for your own older brother when you talk about him to other people. So 「あに」 means my older brother.",
+    why: "「あに」 is a native Japanese word that doesn't split into pieces, and its core idea is older brother, said in a plain and modest way. It's the word you use for your own older brother when you talk about him to other people. So 「あに」 means my older brother.",
     ja: "[兄|あに]は{大学生|だいがくせい}です。",
     en: "My older brother is a college student." },
   "あね|姉": {
-    why: "「あね」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is older sister, said in a plain and modest way. It's the word you use for your own older sister when you talk about her to other people. So 「あね」 means my older sister.",
+    why: "「あね」 is a native Japanese word that doesn't split into pieces, and its core idea is older sister, said in a plain and modest way. It's the word you use for your own older sister when you talk about her to other people. So 「あね」 means my older sister.",
     ja: "[姉|あね]は{東京|とうきょう}に{住んでいます|すんでいます}。",
     en: "My older sister lives in Tokyo." },
   "きょうだい|兄弟": {
@@ -1296,7 +1296,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[食堂|しょくどう]で{昼ごはん|ひるごはん}を{食べます|たべます}。",
     en: "I eat lunch in the cafeteria." },
   "うた|歌": {
-    why: "「うた」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is words carried on a tune and let out with your voice. It's easier to hold onto through 「うたう」, to sing, which is built right on it. So 「うた」 means a song.",
+    why: "「うた」 is a native Japanese word that doesn't split into pieces, and its core idea is words carried on a tune and let out with your voice. Its verb form is 「歌う|うたう」, to sing, built right on it. So 「うた」 means a song, the thing you 「うたう」.",
     ja: "この[歌|うた]が{好き|すき}です。",
     en: "I like this song." },
   "サークル|": {
@@ -1304,19 +1304,19 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "テニスの[サークル]に{入っています|はいっています}。",
     en: "I'm in a tennis club." },
   "くるま|車": {
-    why: "「くるま」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a wheel, something that turns round and round, and from that anything that rolls along on wheels. Today it usually means a car. So 「くるま」 is a car, the thing that rolls you along on wheels.",
+    why: "「くるま」 is a native Japanese word that doesn't split into pieces, and its core idea is a wheel, and from that anything that rolls along on wheels. Built from it: 「車いす|くるまいす」, a wheelchair, is 「くるま」 plus 「いす」, chair. Today it usually means a car. So 「くるま」 is a car, the thing that rolls you along on wheels.",
     ja: "[車|くるま]で{会社|かいしゃ}に{行きます|いきます}。",
     en: "I go to work by car." },
   "ながい|長い": {
-    why: "「ながい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is stretching out a long way, in space or in time. That covers long hair, a long river, and a long holiday. So 「ながい」 means long, however you measure it.",
+    why: "「ながい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is stretching out a long way, in space or in time. A classic example is 「髪が長い|かみがながい」, to have long hair. It also covers a long river and a long holiday. So 「ながい」 means long, however you measure it.",
     ja: "{妹|いもうと}は{髪|かみ}が[長い|ながい]です。",
     en: "My younger sister has long hair." },
   "みじかい|短い": {
-    why: "「みじかい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is not reaching very far, in space or in time. That covers short hair, a short pencil, and a short break. So 「みじかい」 means short in length or in time.",
+    why: "「みじかい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is not reaching very far, in space or in time. A classic example is 「髪が短い|かみがみじかい」, to have short hair. It also covers a short pencil and a short break. So 「みじかい」 means short in length or in time.",
     ja: "{兄|あに}は{髪|かみ}が[短い|みじかい]です。",
     en: "My older brother has short hair." },
   "はやい|速い": {
-    why: "「はやい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is covering ground quickly, at a high speed. That covers a fast car, a fast runner, and a fast train. So 「はやい」 here means fast in speed.",
+    why: "「はやい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is getting there ahead. Its twin, 「早い|はやい」, with the same sound, means early, ahead in time. This one means fast, ahead in speed, like a fast train. Its adverb, 「はやく」, means quickly or early. So 「はやい」 here means fast in speed.",
     ja: "{電車|でんしゃ}は[速い|はやい]です。",
     en: "Trains are fast." },
   "せがひくい|背が低い": {
@@ -1336,31 +1336,31 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "コンビニは[便利|べんり]です。",
     en: "Convenience stores are convenient." },
   "はく|": {
-    why: "「はく」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is pulling something on over your legs or feet. That covers pants, skirts, socks and shoes, as in 「くつをはく」. So 「はく」 means to put on clothes from the waist down.",
+    why: "「はく」 is a native Japanese verb that doesn't split into pieces, and its core idea is pulling something on over your legs or feet. A classic example is 「靴をはく|くつをはく」, to put on shoes. It covers pants, skirts and socks too. So 「はく」 means to put on clothes from the waist down.",
     ja: "くつを[はきます|はきます|はく]。",
     en: "I put on my shoes." },
   "しる|知る": {
-    why: "「しる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is coming to know something, getting a fact into your head. That's why 「しっています」 means I know: you came to know it, and it's still with you. So 「しる」 means to find out, and then to know.",
+    why: "「しる」 is a native Japanese verb that doesn't split into pieces, and its core idea is coming to know something. Built from it: 「知り合い|しりあい」, an acquaintance, is 「しる」 plus 「あう」, to meet. A classic example is 「知っています|しっています」, I know: you came to know it, and it's still with you. So 「しる」 means to find out, and then to know.",
     ja: "{先生|せんせい}の{電話番号|でんわばんごう}を[知っています|しっています|しる]か。",
     en: "Do you know the teacher's phone number?" },
   "すむ|住む": {
-    why: "「すむ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is settling down in one place and making your life there. You 「すむ」 in a city, a house or an apartment. So 「すむ」 means to live somewhere, to have your home there.",
+    why: "「すむ」 is a native Japanese verb that doesn't split into pieces, and its core idea is settling down in one place and making your life there. A classic example is 「東京に住んでいます|とうきょうにすんでいます」, I live in Tokyo. You 「すむ」 in a city, a house or an apartment. So 「すむ」 means to live somewhere, to have your home there.",
     ja: "{東京|とうきょう}に[住んでいます|すんでいます|すむ]。",
     en: "I live in Tokyo." },
   "はたらく|働く": {
-    why: "「はたらく」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is putting your body and effort into getting work done. It covers working at a company, at a shop, or on a farm. So 「はたらく」 means to work, especially at a job.",
+    why: "「はたらく」 is a native Japanese verb that doesn't split into pieces, and its core idea is putting your effort into getting work done. A classic example is 「会社で働いています|かいしゃではたらいています」, I work at a company. It also covers working at a shop or on a farm. So 「はたらく」 means to work, especially at a job.",
     ja: "{母|はは}は{銀行|ぎんこう}で[働いています|はたらいています|はたらく]。",
     en: "My mother works at a bank." },
   "ふとる|太る": {
-    why: "「ふとる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is becoming bigger around, getting thicker. That's why 「ふとりました」 means you gained weight, and 「ふとっています」 means someone is heavy now. So 「ふとる」 means to put on weight.",
+    why: "「ふとる」 is a native Japanese verb that doesn't split into pieces, and its core idea is becoming bigger around. Classic examples are 「太りました|ふとりました」, I gained weight, and 「太っています|ふとっています」, someone is heavy now, the result still showing. So 「ふとる」 means to put on weight.",
     ja: "{毎日|まいにち}ケーキを{食べます|たべます}から、[太りました|ふとりました|ふとる]。",
     en: "I eat cake every day, so I gained weight." },
   "かける|かける": {
-    why: "「かける」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is hanging or putting one thing onto another. You put glasses on your face with 「めがねをかける」, and the same verb makes a phone call, 「でんわをかける」. So 「かける」 means to put one thing on another so it hangs there.",
+    why: "「かける」 is a native Japanese verb that doesn't split into pieces, and its core idea is hanging or putting one thing onto another. Its partner is 「かかる」, something hanging on something else, like a trip that takes time. Classic examples are 「めがねをかける」, to put on glasses, and 「電話をかける|でんわをかける」, to make a phone call. So 「かける」 means to put one thing on another so it hangs there.",
     ja: "{父|ちち}はめがねを[かけています|かけています|かける]。",
     en: "My father wears glasses." },
   "やせる|": {
-    why: "「やせる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is becoming thinner, losing flesh. That's why 「やせました」 means you lost weight, and 「やせています」 means someone is thin now. So 「やせる」 means to lose weight and become slim.",
+    why: "「やせる」 is a native Japanese verb that doesn't split into pieces, and its core idea is becoming thinner. Classic examples are 「やせました」, I lost weight, and 「やせています」, someone is thin now, the result still showing. So 「やせる」 means to lose weight and become slim.",
     ja: "{兄|あに}は[やせています|やせています|やせる]。",
     en: "My older brother is thin." },
   "けっこんする|結婚する": {
@@ -1408,11 +1408,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[お姉さん|おねえさん]はどこに{住んでいますか|すんでいますか}。",
     en: "Where does your older sister live?" },
   "いもうと|妹": {
-    why: "「いもうと」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a sister who is younger than you. It's the word you use for your own little sister when you talk about her. So 「いもうと」 means younger sister.",
+    why: "「いもうと」 is a native Japanese word that doesn't split into pieces, and its core idea is a sister who is younger than you. It's the word for your own little sister, as in 「妹が一人います|いもうとがひとりいます」, I have one younger sister. So 「いもうと」 means younger sister.",
     ja: "[妹|いもうと]は{高校生|こうこうせい}です。",
     en: "My younger sister is a high school student." },
   "おとうと|弟": {
-    why: "「おとうと」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a brother who is younger than you. It's the word you use for your own little brother when you talk about him. So 「おとうと」 means younger brother.",
+    why: "「おとうと」 is a native Japanese word that doesn't split into pieces, and its core idea is a brother who is younger than you. It's the word for your own little brother, as in 「弟が一人います|おとうとがひとりいます」, I have one younger brother. So 「おとうと」 means younger brother.",
     ja: "[弟|おとうと]は{十|じゅう}さいです。",
     en: "My younger brother is ten years old." },
   "そうじする|掃除する": {
@@ -1420,7 +1420,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{毎週|まいしゅう}{土曜日|どようび}にへやを[掃除します|そうじします|そうじする]。",
     en: "I clean my room every Saturday." },
   "あめ|雨": {
-    why: "「あめ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is water falling from the sky. It's easier to hold onto through phrases like 「あめがふる」, rain falls, and 「あめがやむ」, the rain stops. So 「あめ」 means rain.",
+    why: "「あめ」 is a native Japanese word that doesn't split into pieces, and its core idea is water falling from the sky. A classic example is 「雨が降っています|あめがふっています」, it's raining, literally rain is falling. So 「あめ」 means rain.",
     ja: "{今日|きょう}は[雨|あめ]がふっています。",
     en: "It is raining today." },
   "せんたくする|洗濯する": {
@@ -1432,15 +1432,15 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{母|はは}はよく[料理します|りょうりします|りょうりする]。",
     en: "My mother often cooks." },
   "あらう|洗う": {
-    why: "「あらう」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is cleaning something with water. It's easier to hold onto through 「お手洗い|おてあらい」, the restroom, which is literally the place to wash your hands. So 「あらう」 means to wash.",
+    why: "「あらう」 is a native Japanese verb that doesn't split into pieces, and its core idea is cleaning something with water. Built from it: 「お手洗い|おてあらい」, the restroom, is a polite 「お」 plus 「て」, hand, plus 「あらう」: the place to wash your hands. So 「あらう」 means to wash.",
     ja: "{手|て}を[洗います|あらいます|あらう]。",
     en: "I wash my hands." },
   "はれ|晴れ": {
-    why: "「はれ」 is the noun form of the native verb 「はれる」, to clear up. Its one core idea is the sky opening up bright, with the clouds gone. So 「はれ」 means sunny weather, a clear sky.",
+    why: "「はれ」 is the noun form of the native verb 「晴れる|はれる」, to clear up, so they're one word in two forms. Its core idea is the sky opening up bright, with the clouds gone. A classic example is 「あしたは晴れでしょう|あしたははれでしょう」, it will probably be sunny tomorrow. So 「はれ」 means sunny weather, a clear sky.",
     ja: "{明日|あした}は[晴れ|はれ]です。",
     en: "It will be sunny tomorrow." },
   "くもり|曇り": {
-    why: "「くもり」 is the noun form of the native verb 「くもる」, to cloud over, which shares its root with 「くも」, a cloud. Its one core idea is the sky covered up. So 「くもり」 means cloudy weather.",
+    why: "「くもり」 is the noun form of the native verb 「曇る|くもる」, to cloud over, which shares its root with 「くも」, a cloud. Its core idea is the sky covered up. A classic example is 「きょうはくもりです」, it's cloudy today. So 「くもり」 means cloudy weather.",
     ja: "{今日|きょう}は[曇り|くもり]です。",
     en: "It's cloudy today." },
   "ゆうめい|有名": {
@@ -1448,7 +1448,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "この{店|みせ}は[有名|ゆうめい]です。",
     en: "This shop is famous." },
   "ゆき|雪": {
-    why: "「ゆき」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is frozen white flakes falling from the sky. It's easier to hold onto through the phrase 「ゆきがふる」, snow falls. So 「ゆき」 means snow.",
+    why: "「ゆき」 is a native Japanese word that doesn't split into pieces, and its core idea is frozen white flakes falling from the sky. A classic example is 「雪が降っています|ゆきがふっています」, it's snowing, literally snow is falling. So 「ゆき」 means snow.",
     ja: "{冬|ふゆ}は[雪|ゆき]がたくさんふります。",
     en: "It snows a lot in winter." },
   "てんきよほう|天気予報": {
@@ -1460,11 +1460,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{今日|きょう}の[気温|きおん]は{三十度|さんじゅうど}です。",
     en: "Today's temperature is thirty degrees." },
   "なつ|夏": {
-    why: "「なつ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the hottest season of the year, the long bright months between spring and fall. It's easier to hold onto through 「なつやすみ」, summer vacation, which is 「なつ」 plus 「やすみ」, a break. So 「なつ」 means summer.",
+    why: "「なつ」 is a native Japanese word that doesn't split into pieces, and its core idea is the hottest season of the year. Built from it: 「夏休み|なつやすみ」, summer vacation, is 「なつ」 plus 「やすみ」, a break. So 「なつ」 means summer.",
     ja: "{日本|にほん}の[夏|なつ]はあついです。",
     en: "Summer in Japan is hot." },
   "ふゆ|冬": {
-    why: "「ふゆ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the coldest season of the year, the dark months between fall and spring. It's easier to hold onto through 「ふゆやすみ」, winter vacation, which is 「ふゆ」 plus 「やすみ」, a break. So 「ふゆ」 means winter.",
+    why: "「ふゆ」 is a native Japanese word that doesn't split into pieces, and its core idea is the coldest season of the year. Built from it: 「冬休み|ふゆやすみ」, winter vacation, is 「ふゆ」 plus 「やすみ」, a break. So 「ふゆ」 means winter.",
     ja: "[冬|ふゆ]はさむいです。",
     en: "Winter is cold." },
   "けさ|今朝": {
@@ -1472,7 +1472,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[今朝|けさ]{七時|しちじ}に{起きました|おきました}。",
     en: "I got up at seven this morning." },
   "あさって|": {
-    why: "「あさって」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the day after tomorrow, two days from now. It's the next step in the line 「きのう」, 「きょう」, 「あした」, 「あさって」. So 「あさって」 means the day after 「あした」.",
+    why: "「あさって」 is a native Japanese word that doesn't split into pieces, and its core idea is two days from now. It's the next step in the line 「きのう」, 「きょう」, 「あした」, 「あさって」. So 「あさって」 means the day after 「あした」, the day after tomorrow.",
     ja: "[あさって]テストがあります。",
     en: "I have a test the day after tomorrow." },
   "まいしゅう|毎週": {
@@ -1492,7 +1492,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{新しい|あたらしい}[カメラ]をかいました。",
     en: "I bought a new camera." },
   "ところ|所": {
-    why: "「ところ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a place or a spot, any place at all, big or small: a town, a room, a corner. You hear it in 「どんなところですか」, what kind of place is it. So 「ところ」 means a place.",
+    why: "「ところ」 is a native Japanese word that doesn't split into pieces, and its core idea is a place or a spot, big or small: a town, a room, a corner. A classic example is 「どんなところですか」, what kind of place is it. So 「ところ」 means a place.",
     ja: "きれいな[所|ところ]ですね。",
     en: "It's a beautiful place, isn't it?" },
   "トマト|": {
@@ -1500,7 +1500,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[トマト]をきってください。",
     en: "Please cut the tomato." },
   "はし|": {
-    why: "「はし」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a pair of thin sticks you use to pick up food. You often hear it with a polite 「お」 in front, as 「おはし」. So 「はし」 means chopsticks.",
+    why: "「はし」 is a native Japanese word that doesn't split into pieces, and its core idea is a pair of thin sticks you use to pick up food. You often hear it with a polite 「お」 in front, as 「おはし」. So 「はし」 means chopsticks.",
     ja: "[はし]でごはんを{食べます|たべます}。",
     en: "I eat rice with chopsticks." },
   "パーティー|": {
@@ -1528,11 +1528,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{田中|たなか}さんはテニスが[上手|じょうず]です。",
     en: "Mr. Tanaka is good at tennis." },
   "へた|下手": {
-    why: "「へた」 is a native Japanese word that's best held as one piece. Its one core idea is a lower, clumsy hand: you try, but your skill stays below where it should be. It's the opposite of 「上手|じょうず」, skillful. So 「へた」 means bad at something.",
+    why: "「へた」 is a native Japanese word that's best held as one piece, and its core idea is trying but not doing it well. A classic example is 「料理が下手です|りょうりがへたです」, I'm bad at cooking, with the skill coming before 「が」. Its opposite is 「上手|じょうず」, skillful. So 「へた」 means bad at something.",
     ja: "わたしは{歌|うた}が[下手|へた]です。",
     en: "I'm bad at singing." },
   "いう|言う": {
-    why: "「いう」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is putting something into words. That covers saying, telling, and being called, as in 「なんといいますか」, what is it called. So 「いう」 means to say.",
+    why: "「いう」 is a native Japanese verb that doesn't split into pieces, and its core idea is putting something into words. A classic example is 「日本語で何と言いますか|にほんごでなんといいますか」, how do you say it in Japanese. It also means being called. So 「いう」 means to say.",
     ja: "{先生|せんせい}はあした{休み|やすみ}だと[言いました|いいました|いう]。",
     en: "The teacher said there's no class tomorrow." },
   "おそくなる|遅くなる": {
@@ -1544,19 +1544,19 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{毎晩|まいばん}[お風呂に入ります|おふろにはいります|おふろにはいる]。",
     en: "I take a bath every night." },
   "おもう|思う": {
-    why: "「おもう」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is holding something in your mind. That covers thinking, believing, and feeling, as in 「いいとおもいます」, I think it's good. So 「おもう」 means to think.",
+    why: "「おもう」 is a native Japanese verb that doesn't split into pieces, and its core idea is holding something in your mind. Built from it: 「思い出|おもいで」, a memory, is 「おもう」 plus 「でる」, to come out: something that comes out of your mind. A classic example is 「いいと思います|いいとおもいます」, I think it's good. So 「おもう」 means to think.",
     ja: "あしたは{雨|あめ}だと[思います|おもいます|おもう]。",
     en: "I think it will rain tomorrow." },
   "きる|切る": {
-    why: "「きる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is separating something with a blade or a sharp edge. That covers cutting paper, cutting hair, and even cutting off a phone call, 「でんわをきる」, to hang up. So 「きる」 means to cut.",
+    why: "「きる」 is a native Japanese verb that doesn't split into pieces, and its core idea is separating something with a blade or a sharp edge. Its partner is 「切れる|きれる」, something getting cut, or running out. A classic example is 「髪を切る|かみをきる」, to cut your hair. So 「きる」 means to cut.",
     ja: "{肉|にく}を[切ります|きります|きる]。",
     en: "I cut the meat." },
   "つくる|作る": {
-    why: "「つくる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is bringing something into being with your own effort. That covers making food, making things by hand, and making friends. So 「つくる」 means to make.",
+    why: "「つくる」 is a native Japanese verb that doesn't split into pieces, and its core idea is bringing something into being with your own effort. A classic example is 「料理を作る|りょうりをつくる」, to cook a meal. It also covers making things by hand and making friends. So 「つくる」 means to make.",
     ja: "{母|はは}とケーキを[作りました|つくりました|つくる]。",
     en: "I made a cake with my mother." },
   "ふる|降る": {
-    why: "「ふる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is coming down from the sky. It's what rain and snow do, as in 「あめがふる」 and 「ゆきがふる」. So 「ふる」 means to fall, the way rain and snow come down.",
+    why: "「ふる」 is a native Japanese verb that doesn't split into pieces, and its core idea is coming down from the sky. Classic examples are 「雨が降る|あめがふる」, rain falls, and 「雪が降る|ゆきがふる」, snow falls. So 「ふる」 means to fall, the way rain and snow come down.",
     ja: "{雨|あめ}が[降っています|ふっています|ふる]。",
     en: "It's raining." },
   "もっていく|持っていく": {
@@ -1564,11 +1564,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "かさを[持っていきます|もっていきます|もっていく]。",
     en: "I'll take an umbrella." },
   "すてる|捨てる": {
-    why: "「すてる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is letting go of something you don't want anymore. That covers throwing out trash and getting rid of old things. So 「すてる」 means to throw away.",
+    why: "「すてる」 is a native Japanese verb that doesn't split into pieces, and its core idea is letting go of something you don't want anymore. A classic example is 「ごみを捨てる|ごみをすてる」, to throw out the trash. So 「すてる」 means to throw away.",
     ja: "ごみを[捨てます|すてます|すてる]。",
     en: "I throw away the trash." },
   "はじめる|始める": {
-    why: "「はじめる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is starting something off, the first step. The greeting 「はじめまして」 comes from the same idea: this is the first time we've met. So 「はじめる」 means to begin something.",
+    why: "「はじめる」 is a native Japanese verb that doesn't split into pieces, and its core idea is starting something off, the first step. Its partner is 「始まる|はじまる」, something starting by itself, like a class that starts at nine. The greeting 「はじめまして」 shares its root: this is the first time we've met. So 「はじめる」 means to begin something.",
     ja: "{九時|くじ}にしごとを[始めます|はじめます|はじめる]。",
     en: "I begin work at nine." },
   "うんてんする|運転する": {
@@ -1576,11 +1576,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{父|ちち}は{車|くるま}を[運転します|うんてんします|うんてんする]。",
     en: "My father drives a car." },
   "うん|": {
-    why: "「うん」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a short sound of agreement, much like mm-hmm. It's what you say to friends and family. So 「うん」 is a casual yes.",
+    why: "「うん」 is a native Japanese word that doesn't split into pieces, and its core idea is a short sound of agreement, much like mm-hmm. It's what you say to friends and family. Its partner is 「ううん」, the casual no. So 「うん」 is a casual yes.",
     ja: "[うん]、いいよ。",
     en: "Yeah, sure." },
   "ううん|": {
-    why: "「ううん」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a short sound of disagreement, much like uh-uh. It's what you say to friends and family. So 「ううん」 is a casual no.",
+    why: "「ううん」 is a native Japanese word that doesn't split into pieces, and its core idea is a short sound of disagreement, much like uh-uh. It's what you say to friends and family. Its partner is 「うん」, the casual yes. So 「ううん」 is a casual no.",
     ja: "[ううん]、{行かない|いかない}。",
     en: "No, I'm not going." },
   "いつも|": {
@@ -1604,7 +1604,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "あした{来ません|きません}か。[残念|ざんねん]ですね。",
     en: "You're not coming tomorrow? That's too bad." },
   "まだ|": {
-    why: "「まだ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is nothing has changed yet. With a positive verb it means still, and with a negative it means not yet, as in 「まだたべていません」. So 「まだ」 means still, or not yet.",
+    why: "「まだ」 is a native Japanese word that doesn't split into pieces, and its core idea is nothing has changed yet. With a positive verb it means still. A classic example with a negative is 「まだ食べていません|まだたべていません」, I haven't eaten yet. So 「まだ」 means still, or not yet.",
     ja: "[まだ]{食べていません|たべていません}。",
     en: "I haven't eaten yet." },
   "〜について|": {
@@ -1636,11 +1636,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "どの[季節|きせつ]が{好き|すき}ですか。",
     en: "Which season do you like?" },
   "はる|春": {
-    why: "「はる」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the warm season when everything starts to grow again, between winter and summer. It's easier to hold onto through 「はるやすみ」, spring break, 「はる」 plus 「やすみ」. So 「はる」 means spring.",
+    why: "「はる」 is a native Japanese word that doesn't split into pieces, and its core idea is the warm season when everything starts to grow again. Built from it: 「春休み|はるやすみ」, spring break, is 「はる」 plus 「やすみ」, a break. So 「はる」 means spring.",
     ja: "[春|はる]はさくらがきれいです。",
     en: "Cherry blossoms are pretty in spring." },
   "あき|秋": {
-    why: "「あき」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the cool season of harvest, between summer and winter, when the leaves change color. So 「あき」 means fall, or autumn.",
+    why: "「あき」 is a native Japanese word that doesn't split into pieces, and its core idea is the cool season of harvest, between summer and winter, when the leaves change color. So 「あき」 means fall, or autumn.",
     ja: "[秋|あき]はすずしいです。",
     en: "Fall is cool." },
   "ぎゅうにゅう|牛乳": {
@@ -1652,15 +1652,15 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{母|はは}と[ケーキ]を{作りました|つくりました}。",
     en: "I made a cake with my mother." },
   "すし|": {
-    why: "「すし」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is rice seasoned with vinegar, with a slightly sour taste, paired with fish or vegetables. You often hear it with a polite 「お」, as 「おすし」. So 「すし」 means vinegared rice with toppings.",
+    why: "「すし」 is a native Japanese word that doesn't split into pieces, and its core idea is rice seasoned with vinegar, with a slightly sour taste, paired with fish or vegetables. You often hear it with a polite 「お」, as 「おすし」. So 「すし」 means vinegared rice with toppings.",
     ja: "[すし]を{食べに|たべに}{行きましょう|いきましょう}。",
     en: "Let's go eat sushi." },
   "てんぷら|天ぷら": {
-    why: "「てんぷら」 is a loanword, most likely from Portuguese, so it doesn't split into Japanese pieces. Its one core idea is food dipped in a light batter and deep fried. That covers shrimp, fish and vegetables. So 「てんぷら」 means battered and fried seafood and vegetables.",
+    why: "「てんぷら」 is generally thought to be a loanword from Portuguese, so it doesn't split into Japanese pieces. Its core idea is food dipped in a light batter and deep fried, like shrimp, fish and vegetables. So 「てんぷら」 means battered and fried seafood and vegetables.",
     ja: "[天ぷら|てんぷら]はおいしいです。",
     en: "Tempura is delicious." },
   "りんご|": {
-    why: "「りんご」 is one word that doesn't split into useful pieces. Its one core idea is the round, crisp fruit, red or green, that grows on trees. So 「りんご」 means apple.",
+    why: "「りんご」 is one word that doesn't split into useful pieces. Its core idea is the round, crisp fruit, red or green, that grows on trees. You can eat it fresh or drink it as juice. So 「りんご」 means apple.",
     ja: "[りんご]を{一つ|ひとつ}ください。",
     en: "One apple, please." },
   "りょうり|料理": {
@@ -1688,7 +1688,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "きのう[有名人|ゆうめいじん]を{見ました|みました}。",
     en: "I saw a celebrity yesterday." },
   "かお|顔": {
-    why: "「かお」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the front of your head, where your eyes, nose and mouth are. That's why 「かおをあらう」 is to wash your face. So 「かお」 means face.",
+    why: "「かお」 is a native Japanese word that doesn't split into pieces, and its core idea is the front of your head, where your eyes, nose and mouth are. A classic example is 「顔を洗う|かおをあらう」, to wash your face. So 「かお」 means face.",
     ja: "[顔|かお]を{洗います|あらいます}。",
     en: "I wash my face." },
   "としうえ|年上": {
@@ -1696,7 +1696,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{田中|たなか}さんはわたしより[年上|としうえ]です。",
     en: "Mr. Tanaka is older than me." },
   "えき|駅": {
-    why: "「えき」 is a single borrowed Chinese piece, so it doesn't split further. Its one core idea is a stopping place along a route where travelers get on and off. It's easier to hold onto through 「駅員|えきいん」, station staff, 「えき」 plus 「いん」, member. So 「えき」 means a train station.",
+    why: "「えき」 is a single borrowed Chinese piece, so it doesn't split further. Its core idea is a stopping place along a route where travelers get on and off. Built from it: 「駅員|えきいん」, station staff, is 「えき」 plus 「いん」, member, and 「駅前|えきまえ」, the area by the station, is 「えき」 plus 「まえ」, front. So 「えき」 means a train station.",
     ja: "[駅|えき]までバスで{十分|じゅっぷん}です。",
     en: "It's ten minutes to the station by bus." },
   "しんかんせん|新幹線": {
@@ -1708,7 +1708,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[地下鉄|ちかてつ]で{学校|がっこう}に{行きます|いきます}。",
     en: "I go to school by subway." },
   "ふね|船": {
-    why: "「ふね」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is something that carries people or things across water. That covers small boats and big ships alike. So 「ふね」 means a boat or a ship.",
+    why: "「ふね」 is a native Japanese word that doesn't split into pieces, and its core idea is something that carries people or things across water. That covers small boats and big ships alike. So 「ふね」 means a boat or a ship.",
     ja: "[船|ふね]で{島|しま}に{行きました|いきました}。",
     en: "I went to the island by boat." },
   "ひこうき|飛行機": {
@@ -1748,27 +1748,27 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{日本|にほん}の[生活|せいかつ]はたのしいです。",
     en: "Life in Japan is fun." },
   "ことし|今年": {
-    why: "「ことし」 is a native Japanese word that's best held as one piece. It ends in 「とし」, year, the same 「とし」 as in 「年上|としうえ」, older. So 「ことし」 means this year, the year we're in now.",
+    why: "「ことし」 is a native Japanese word that's best held as one piece. It ends in 「とし」, year, the same 「とし」 as in 「年上|としうえ」, older. The front points to now, the year we're in. So 「ことし」 means this year.",
     ja: "[今年|ことし]{日本|にほん}に{行きます|いきます}。",
     en: "I'm going to Japan this year." },
   "あたたかい|暖かい": {
-    why: "「あたたかい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is a pleasant warmth all around you, like a sunny spring day or a heated room. It is never too hot, just comfortably warm. So 「あたたかい」 means warm in a way that feels good.",
+    why: "「あたたかい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is a pleasant warmth all around you, like a sunny spring day or a heated room. It's never too hot, just comfortably warm. So 「あたたかい」 means warm in a way that feels good.",
     ja: "{今日|きょう}は[暖かい|あたたかい]です。",
     en: "It's warm today." },
   "すずしい|涼しい": {
-    why: "「すずしい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is air that is pleasantly cool, the relief of a breeze or a shady spot on a hot day. It is about the weather and the air around you, and it always feels nice. So 「すずしい」 means comfortably cool.",
+    why: "「すずしい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is air that is pleasantly cool, like a breeze or a shady spot on a hot day. It's about the weather and the air around you. So 「すずしい」 means comfortably cool.",
     ja: "{秋|あき}は[涼しい|すずしい]です。",
     en: "Fall is cool." },
   "つめたい|冷たい": {
-    why: "「つめたい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is cold that you feel by touching it: cold water, a cold drink, cold hands. It can also describe a person who feels cold toward you. So 「つめたい」 means cold to the touch.",
+    why: "「つめたい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is cold you feel by touching it: cold water, a cold drink, cold hands. It can also describe a person who feels cold toward you. So 「つめたい」 means cold to the touch.",
     ja: "[冷たい|つめたい]{水|みず}を{飲みます|のみます}。",
     en: "I drink cold water." },
   "おそい|遅い": {
-    why: "「おそい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is taking more time than you'd expect. That covers both slow, like a slow bus, and late, like a late hour or arriving late. So 「おそい」 means behind in time, whether slow or late.",
+    why: "「おそい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is taking more time than you'd expect. That covers both slow, like a slow bus, and late, like a late hour. A classic example is 「遅くなってすみません|おそくなってすみません」, sorry I'm late. So 「おそい」 means behind in time, whether slow or late.",
     ja: "このバスは[遅い|おそい]です。",
     en: "This bus is slow." },
   "ねむい|眠い": {
-    why: "「ねむい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is the body wanting to sleep: heavy eyes, yawning, struggling to stay awake. It shares its root with 「ねむる」, to sleep. So 「ねむい」 means sleepy, that feeling of needing sleep.",
+    why: "「ねむい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is the body wanting to sleep: heavy eyes, yawning, struggling to stay awake. Its partner is 「眠る|ねむる」, to sleep, from the same root. So 「ねむい」 means sleepy, that feeling of needing sleep.",
     ja: "{今朝|けさ}はとても[眠い|ねむい]です。",
     en: "I'm very sleepy this morning." },
   "かんたん|簡単": {
@@ -1776,19 +1776,19 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "このテストは[簡単|かんたん]でした。",
     en: "This test was easy." },
   "かかる|": {
-    why: "「かかる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is something hanging on or resting on something else. A trip hangs on a certain amount of time, and a purchase hangs on a certain amount of money. Its partner 「かける」 means to hang or put something on. So 「かかる」 means it takes time or costs money.",
+    why: "「かかる」 is a native Japanese verb that doesn't split into pieces, and its core idea is something hanging on something else. Its partner is 「かける」, to hang or put something on. Classic examples are 「時間がかかる|じかんがかかる」, it takes time, and 「お金がかかる|おかねがかかる」, it costs money. So 「かかる」 means it takes time or costs money.",
     ja: "{駅|えき}まで{十分|じゅっぷん}[かかります|かかります|かかる]。",
     en: "It takes ten minutes to the station." },
   "とまる|泊まる": {
-    why: "「とまる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is coming to a stop and staying put. It is the same native word as 「止まる|とまる」, to stop, used here for stopping somewhere for the night. So 「とまる」 means staying overnight at a hotel or a friend's place.",
+    why: "「とまる」 is a native Japanese verb that doesn't split into pieces, and its core idea is coming to a stop and staying put. Its twin, 「止まる|とまる」, with the same sound, means to stop. This one is stopping somewhere for the night. Its partner is 「泊める|とめる」, to let someone stay over. So 「とまる」 means staying overnight at a hotel or a friend's place.",
     ja: "ホテルに[泊まりました|とまりました|とまる]。",
     en: "I stayed at a hotel." },
   "なる|": {
-    why: "「なる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is change: something turning into a new state. You become a doctor, it becomes cold, a child becomes an adult. The thing you turn into comes right before it. So 「なる」 means to become.",
+    why: "「なる」 is a native Japanese verb that doesn't split into pieces, and its core idea is change: something turning into a new state. Classic examples are 「医者になる|いしゃになる」, to become a doctor, and 「寒くなる|さむくなる」, to get cold. The thing you turn into comes right before it. So 「なる」 means to become.",
     ja: "{兄|あに}は{医者|いしゃ}に[なりました|なりました|なる]。",
     en: "My older brother became a doctor." },
   "きめる|決める": {
-    why: "「きめる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is settling something so it's fixed and won't move. Its partner 「決まる|きまる」 means something gets decided by itself, while 「きめる」 is you doing the deciding. So 「きめる」 means to decide.",
+    why: "「きめる」 is a native Japanese verb that doesn't split into pieces, and its core idea is settling something so it's fixed and won't move. Its partner 「決まる|きまる」 means something gets decided, while 「きめる」 is you doing the deciding. So 「きめる」 means to decide.",
     ja: "{旅行|りょこう}の{日|ひ}を[決めました|きめました|きめる]。",
     en: "We decided the date of the trip." },
   "ごろごろする|": {
@@ -1868,7 +1868,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{山|やま}で[キャンプ]をしました。",
     en: "I went camping in the mountains." },
   "やま|山": {
-    why: "「やま」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is high ground rising up from the land, anything from a hill to a tall peak. It's easier to hold onto through a phrase you'll hear, 「山にのぼる|やまにのぼる」, to climb a mountain. So 「やま」 means mountain.",
+    why: "「やま」 is a native Japanese noun that doesn't split into pieces, and its core idea is high ground rising up from the land, anything from a hill to a tall peak. Built from it: 「山登り|やまのぼり」, mountain climbing, is 「やま」 plus 「のぼる」, to climb. So 「やま」 means mountain.",
     ja: "{友だち|ともだち}と[山|やま]にのぼりました。",
     en: "I climbed a mountain with a friend." },
   "みずうみ|湖": {
@@ -1888,7 +1888,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[外国|がいこく]にいったことがありますか。",
     en: "Have you ever been to a foreign country?" },
   "かわ|川": {
-    why: "「かわ」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is water flowing along through the land in a long channel, from a small stream to a wide river. So 「かわ」 means river.",
+    why: "「かわ」 is a native Japanese noun that doesn't split into pieces, and its core idea is water flowing through the land in a long channel, from a small stream to a wide river. So 「かわ」 means river.",
     ja: "[川|かわ]でつりをしました。",
     en: "I went fishing in the river." },
   "ドライブ|": {
@@ -1920,7 +1920,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[将来|しょうらい]、{先生|せんせい}になりたいです。",
     en: "In the future, I want to be a teacher." },
   "ゆめ|夢": {
-    why: "「ゆめ」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is something you see that isn't real yet. That covers the dreams you have while sleeping and the dreams you hope for in life. Both are \"seen\", so it goes with 「みる」: 「ゆめをみる」. So 「ゆめ」 means dream.",
+    why: "「ゆめ」 is a native Japanese noun that doesn't split into pieces, and its core idea is something you see that isn't real yet. That covers dreams while sleeping and dreams you hope for. A classic example is 「夢を見る|ゆめをみる」, to have a dream, literally to see a dream. So 「ゆめ」 means dream.",
     ja: "{昨日|きのう}、こわい[夢|ゆめ]を{見ました|みました}。",
     en: "I had a scary dream yesterday." },
   "おまつり|お祭り": {
@@ -1940,7 +1940,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{日本|にほん}の[ビール]はおいしいです。",
     en: "Japanese beer is tasty." },
   "おもちゃ|": {
-    why: "「おもちゃ」 is a native Japanese noun, so it doesn't split into pieces in a useful way. Its one core idea is something a child holds and plays with: dolls, blocks, toy cars. It can also describe something cheap that only looks like the real thing. So 「おもちゃ」 means a toy.",
+    why: "「おもちゃ」 is a native Japanese noun that's best held as one word, and its core idea is something a child holds and plays with: dolls, blocks, toy cars. It can also describe something cheap that only looks like the real thing. So 「おもちゃ」 means a toy.",
     ja: "{子供|こども}の[おもちゃ]がたくさんあります。",
     en: "There are lots of children's toys." },
   "こんがっき|今学期": {
@@ -1968,7 +1968,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[おなかがすきました|おなかがすきました|おなかがすく]。なにかたべたいです。",
     en: "I am hungry. I want to eat something." },
   "かう|飼う": {
-    why: "「かう」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is keeping an animal and feeding it, day after day: a dog, a cat, fish in a tank. It only works for animals, never for things. So 「かう」 means to own and care for a pet.",
+    why: "「かう」 is a native Japanese verb that doesn't split into pieces, and its core idea is keeping an animal and feeding it, day after day. A classic example is 「犬を飼っています|いぬをかっています」, I have a dog. So 「かう」 means to own and care for a pet.",
     ja: "{犬|いぬ}を[飼っています|かっています|かう]。",
     en: "I have a dog." },
   "サボる|": {
@@ -1976,27 +1976,27 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{今日|きょう}は{授業|じゅぎょう}を[サボりました|サボりました|サボる]。",
     en: "I skipped class today." },
   "とる|取る": {
-    why: "「とる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is getting hold of something with your hand and making it yours. You take a book, pass the salt, take a class, get a good grade. So 「とる」 means to take or to get.",
+    why: "「とる」 is a native Japanese verb that doesn't split into pieces, and its core idea is getting hold of something and making it yours. Its twin, 「撮る|とる」, with the same sound, is taking a photo, catching a picture. This one is taking a book, a class, or a good grade. So 「とる」 means to take or to get.",
     ja: "{日本語|にほんご}のクラスを[取っています|とっています|とる]。",
     en: "I am taking a Japanese class." },
   "ならう|習う": {
-    why: "「ならう」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is learning by following someone who already knows how, like a teacher or a coach. The person you learn from comes with 「に」. So 「ならう」 means to learn from someone, to take lessons.",
+    why: "「ならう」 is a native Japanese verb that doesn't split into pieces, and its core idea is learning by following someone who already knows how, like a teacher or a coach. A classic example is 「ピアノを習う|ピアノをならう」, to take piano lessons. So 「ならう」 means to learn from someone, to take lessons.",
     ja: "{母|はは}にりょうりを[習いました|ならいました|ならう]。",
     en: "I learned cooking from my mother." },
   "のぼる|登る": {
-    why: "「のぼる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is going upward step by step. You climb a mountain, go up the stairs, and the sun rises. The place you go up comes with 「に」, as in 「山にのぼる|やまにのぼる」. So 「のぼる」 means to climb.",
+    why: "「のぼる」 is a native Japanese verb that doesn't split into pieces, and its core idea is going upward step by step. Its twin, 「上る|のぼる」, with the same sound, is going up stairs or a slope. Built from it: 「山登り|やまのぼり」, mountain climbing, is 「やま」, mountain, plus 「のぼる」. So 「のぼる」 means to climb.",
     ja: "{友だち|ともだち}と{山|やま}に[登りました|のぼりました|のぼる]。",
     en: "I climbed a mountain with a friend." },
   "はしる|走る": {
-    why: "「はしる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is moving along fast. People run, and so do trains, cars and even roads that run along a river. So 「はしる」 means to run, or to move quickly along.",
+    why: "「はしる」 is a native Japanese verb that doesn't split into pieces, and its core idea is moving along fast. People run, and so do trains and cars. So 「はしる」 means to run, or to move quickly along.",
     ja: "{毎朝|まいあさ}{公園|こうえん}を[走ります|はしります|はしる]。",
     en: "I run in the park every morning." },
   "つかれる|疲れる": {
-    why: "「つかれる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is your energy getting used up. It's easier to hold onto through a word built from it, 「お疲れ様|おつかれさま」, said to someone who has worked hard. So 「つかれる」 means to get tired.",
+    why: "「つかれる」 is a native Japanese verb that doesn't split into pieces, and its core idea is your energy getting used up. Built from it: 「お疲れ様|おつかれさま」, said to someone who has worked hard, is a polite 「お」 plus 「つかれる」 plus 「さま」. A classic example is 「疲れました|つかれました」, I'm tired. So 「つかれる」 means to get tired.",
     ja: "{今日|きょう}はとても[疲れました|つかれました|つかれる]。",
     en: "I got very tired today." },
   "やめる|": {
-    why: "「やめる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is choosing to end something you were doing. You quit a job, give up smoking, or stop a habit. The thing you quit comes with 「を」. So 「やめる」 means to quit or give up.",
+    why: "「やめる」 is a native Japanese verb that doesn't split into pieces, and its core idea is choosing to end something you were doing. Its partner is 「やむ」, something stopping by itself, like rain that stops. You quit a job, or give up smoking. So 「やめる」 means to quit or give up.",
     ja: "{父|ちち}はたばこを[やめました|やめました|やめる]。",
     en: "My father quit smoking." },
   "けんかする|": {
@@ -2032,11 +2032,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "テストは[まあまあ]でした。",
     en: "The test was so-so." },
   "もっと|": {
-    why: "「もっと」 is a native Japanese adverb, so it doesn't split into pieces. Its one core idea is going further in the same direction: more, or even more than now. It goes right before what you want more of, as in 「もっとたべたい」. So 「もっと」 means more.",
+    why: "「もっと」 is a native Japanese adverb that doesn't split into pieces, and its core idea is going further in the same direction: more than now. A classic example is 「もっと食べたい|もっとたべたい」, I want to eat more. So 「もっと」 means more.",
     ja: "[もっと]{日本語|にほんご}を{勉強したい|べんきょうしたい}です。",
     en: "I want to study Japanese more." },
   "あと|後": {
-    why: "「あと」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is what comes after or behind. It's in 「後で|あとで」, later. When you've used up part of something, what comes after is what's left. So 「あと」 means the rest.",
+    why: "「あと」 is a native Japanese word that doesn't split into pieces, and its core idea is what comes after or behind. Built from it: 「後で|あとで」, later, is 「あと」 plus 「で」. When you've used up part of something, what comes after is what's left. So 「あと」 means the rest.",
     ja: "{授業|じゅぎょう}の[後|あと]、テニスをします。",
     en: "I play tennis after class." },
   "そして|": {
@@ -2108,15 +2108,15 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[おなか]がいたいです。",
     en: "My stomach hurts." },
   "あし|足": {
-    why: "「あし」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is the part of your body you stand and walk on. It covers the whole thing, from the hip down to the toes, both leg and foot. So 「あし」 means leg or foot.",
+    why: "「あし」 is a native Japanese noun that doesn't split into pieces, and its core idea is the part of your body you stand and walk on. It covers the whole thing, from the hip down to the toes, both leg and foot. So 「あし」 means leg or foot.",
     ja: "たくさん{歩いて|あるいて}、[足|あし]がいたいです。",
     en: "I walked a lot, and my legs hurt." },
   "は|歯": {
-    why: "「は」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is a tooth. It's easier to hold onto through a word built from it, 「歯医者|はいしゃ」, which is 「は」 plus 「いしゃ」, doctor: a tooth doctor, a dentist. So 「は」 means tooth.",
+    why: "「は」 is a native Japanese noun that doesn't split into pieces, and its core idea is a tooth. Built from it: 「歯医者|はいしゃ」, a dentist, is 「は」 plus 「いしゃ」, doctor, and 「歯みがき|はみがき」, brushing your teeth, is 「は」 plus 「みがく」, to polish. So 「は」 means tooth.",
     ja: "{毎日|まいにち}[歯|は]をみがきます。",
     en: "I brush my teeth every day." },
   "のど|": {
-    why: "「のど」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is your throat, where you swallow and where your voice comes from. It shows up in 「のどがいたい」, a sore throat, and 「のどがかわく」, to be thirsty. So 「のど」 means throat.",
+    why: "「のど」 is a native Japanese noun that doesn't split into pieces, and its core idea is your throat, where you swallow and where your voice comes from. Classic examples are 「のどが痛い|のどがいたい」, a sore throat, and 「のどがかわく」, to be thirsty. So 「のど」 means throat.",
     ja: "かぜで[のど]がいたいです。",
     en: "My throat hurts because of a cold." },
   "ねつ|熱": {
@@ -2124,7 +2124,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{子供|こども}は[熱|ねつ]があります。",
     en: "My child has a fever." },
   "せき|": {
-    why: "「せき」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is a cough, the sudden push of air from your chest. It comes with 「でる」, to come out: 「せきがでる」, a cough comes out. So 「せき」 means a cough.",
+    why: "「せき」 is a native Japanese noun that doesn't split into pieces, and its core idea is the sudden push of air from your chest. A classic example is 「せきが出る|せきがでる」, to have a cough, literally a cough comes out. So 「せき」 means a cough.",
     ja: "かぜで[せき]がでます。",
     en: "I have a cough from my cold." },
   "びょうき|病気": {
@@ -2148,7 +2148,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[インフルエンザ]で{学校|がっこう}をやすみました。",
     en: "I missed school because of the flu." },
   "かぜ|風邪": {
-    why: "「かぜ」 is a native Japanese word, the very same word as 「風|かぜ」, wind. A cold was thought of as a bad wind that gets into your body. That's why you \"pull it in\" with 「ひく」: 「風邪をひく|かぜをひく」. So 「かぜ」 here means a cold.",
+    why: "「かぜ」 is a native Japanese word that doesn't split into pieces, and its core idea is a bad wind that gets into your body. Its twin, 「風|かぜ」, with the same sound, is the wind itself. A classic example is 「風邪をひく|かぜをひく」, to catch a cold, literally to pull it in. So 「かぜ」 here means a cold.",
     ja: "[風邪|かぜ]をひきました。",
     en: "I caught a cold." },
   "ホームシック|": {
@@ -2164,7 +2164,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{朝|あさ}、オレンジ[ジュース]を{飲みます|のみます}。",
     en: "I drink orange juice in the morning." },
   "たまご|卵": {
-    why: "「たまご」 is a native Japanese word, usually explained as 「たま」, a ball or round thing, plus 「こ」, child. So an egg is \"a round little one\": the egg a bird lays, and the egg you eat.",
+    why: "「たまご」 is two native pieces. 「たま」 means a ball or a round thing, and 「ご」 means child. So an egg is \"a round little one\": the egg a bird lays, and the egg you eat.",
     ja: "{毎朝|まいあさ}[卵|たまご]を{食べます|たべます}。",
     en: "I eat eggs every morning." },
   "ふく|服": {
@@ -2172,7 +2172,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "あたらしい[服|ふく]をかいました。",
     en: "I bought new clothes." },
   "もの|物": {
-    why: "「もの」 is a native Japanese noun, so it doesn't split into pieces. Its one core idea is a thing, any physical object. It's easiest to hold onto through words built from it: 「食べ物|たべもの」, things to eat, 「飲み物|のみもの」, things to drink, and 「買い物|かいもの」, buying things. So 「もの」 means thing.",
+    why: "「もの」 is a native Japanese noun that doesn't split into pieces, and its core idea is a thing, any physical object. Words built from it: 「食べ物|たべもの」, food, is 「たべる」 plus 「もの」, 「飲み物|のみもの」, a drink, is 「のむ」 plus 「もの」, and 「買い物|かいもの」, shopping, is 「かう」 plus 「もの」. So 「もの」 means thing.",
     ja: "{日本|にほん}でいろいろな[物|もの]をかいました。",
     en: "I bought various things in Japan." },
   "きっぷ|切符": {
@@ -2208,7 +2208,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[彼女|かのじょ]はやさしいです。",
     en: "She is kind." },
   "かれ|彼": {
-    why: "「かれ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is that person over there, a man you're talking about. It's easier to hold onto through a word built from it, 「彼氏|かれし」, boyfriend. So 「かれ」 means he, and often boyfriend.",
+    why: "「かれ」 is a native Japanese word that doesn't split into pieces, and its core idea is that person, a man you're talking about. Words built from it: 「彼氏|かれし」, a boyfriend, is 「かれ」 plus 「し」, a polite word for a person. Its partner word for a woman is 「彼女|かのじょ」, she, which also means girlfriend. So 「かれ」 is he, and with a little added it becomes your boyfriend.",
     ja: "[彼|かれ]は{大学生|だいがくせい}です。",
     en: "He is a college student." },
   "かれし|彼氏": {
@@ -2220,35 +2220,35 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "このことばの[意味|いみ]はなんですか。",
     en: "What is the meaning of this word?" },
   "せまい|狭い": {
-    why: "「せまい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is not having much room to move: a cramped room, a narrow street. It's about space, not about how big a thing is. So 「せまい」 means narrow or cramped.",
+    why: "「せまい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is not having much room. It works for a cramped room, a narrow street, and even a small circle of friends. So 「せまい」 is any space or range that feels tight and squeezed.",
     ja: "わたしのへやは[狭い|せまい]です。",
     en: "My room is small." },
   "ひろい|広い": {
-    why: "「ひろい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is lots of open space spreading out: a roomy room, a wide street, a big park. It's about space, the opposite of 「せまい」. So 「ひろい」 means wide or spacious.",
+    why: "「ひろい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is lots of open space spreading out. Words built from it: 「広場|ひろば」, an open square, is 「ひろい」 plus 「ば」, place, like the 「ば」 in 「場所|ばしょ」. Its partner verb is 「広げる|ひろげる」, to spread something out. So 「ひろい」 is space that spreads wide open.",
     ja: "このこうえんは[広い|ひろい]です。",
     en: "This park is spacious." },
   "わるい|悪い": {
-    why: "「わるい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is not good, in any way: bad weather, a bad person, being in the wrong. Among friends, 「わるいね」 means it's bad of me, sorry. So 「わるい」 means bad.",
+    why: "「わるい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is not good, in any way. Words built from it: 「悪口|わるぐち」, saying bad things about someone, is 「わるい」 plus 「くち」, mouth. It also shows up in 「気分が悪い|きぶんがわるい」, feeling sick. So 「わるい」 covers anything that isn't good, from bad weather to unkind words.",
     ja: "{天気|てんき}が[悪い|わるい]です。",
     en: "The weather is bad." },
   "いたい|痛い": {
-    why: "「いたい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is pain. The part that hurts comes with 「が」, as in 「あたまがいたい」, my head hurts, and on its own 「いたい」 is ouch. So 「いたい」 means painful, it hurts.",
+    why: "「いたい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is pain. Its noun form is 「痛み|いたみ」, pain itself. The classic textbook example is 「のどがいたいです」, my throat hurts, with the sore part marked by 「が」. So 「いたい」 is that feeling of something hurting.",
     ja: "{頭|あたま}が[痛い|いたい]です。",
     en: "I have a headache." },
   "あまい|甘い": {
-    why: "「あまい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is soft and pleasant, with nothing sharp about it. For food, that's sweet. For a person, it's too soft, too easy on someone. So 「あまい」 means sweet, and also lenient.",
+    why: "「あまい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is soft and pleasant, with nothing sharp about it. Words built from it: 「甘口|あまくち」, a mild sweet flavor, is 「あまい」 plus 「くち」, mouth. Its partner verb is 「甘える|あまえる」, to lean on someone's kindness like a child. So 「あまい」 is sweet on the tongue and soft in attitude.",
     ja: "このケーキは[甘い|あまい]です。",
     en: "This cake is sweet." },
   "おおい|多い": {
-    why: "「おおい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is a large number or amount of something. It usually comes at the end, as in 「ひとがおおい」, there are a lot of people. So 「おおい」 means many or a lot.",
+    why: "「おおい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is a large number or amount. Its noun form is 「多く|おおく」, many, as in 「多くの|おおくの」 people, many people. So 「おおい」 means there's a lot of something.",
     ja: "{東京|とうきょう}は{人|ひと}が[多い|おおい]です。",
     en: "There are many people in Tokyo." },
   "すてき|素敵": {
-    why: "「すてき」 is a native Japanese adjective, so it doesn't split into pieces in a useful way. Its one core idea is something lovely that catches your heart: a lovely dress, a wonderful person, a charming café. So 「すてき」 means lovely or wonderful.",
+    why: "「すてき」 is a Japanese adjective that doesn't split into useful pieces, and its core idea is something lovely that catches your heart. A nice dress, a charming person and a beautiful evening can all be 「すてき」. So 「すてき」 is the word for something wonderful that you really like.",
     ja: "[素敵|すてき]な{服|ふく}ですね。",
     en: "What nice clothes!" },
   "あるく|歩く": {
-    why: "「あるく」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is moving along on your own feet, step by step. It's easier to hold onto through its te-form, 「あるいて」, on foot. So 「あるく」 means to walk.",
+    why: "「あるく」 is a native Japanese verb that doesn't split into pieces, and its core idea is moving along on your own feet. Words built from it: 「歩いて|あるいて」, on foot, as in walking to school, and 「食べ歩き|たべあるき」, eating your way around town, which is 「たべる」 plus 「あるく」. So 「あるく」 is getting somewhere step by step.",
     ja: "{駅|えき}まで[歩きます|あるきます|あるく]。",
     en: "I walk to the station." },
   "ねつがある|熱がある": {
@@ -2260,7 +2260,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[喉が渇きました|のどがかわきました|のどがかわく]。みずをください。",
     en: "I am thirsty. Water, please." },
   "はらう|払う": {
-    why: "「はらう」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is clearing something away from you, like sweeping off dust. When you pay, you clear away what you owe. The thing you pay comes with 「を」. So 「はらう」 means to pay.",
+    why: "「はらう」 is a native Japanese verb that doesn't split into pieces, and its core idea is clearing something away from you, like brushing off dust. Words built from it: 「前払い|まえばらい」, paying in advance, is 「まえ」, before, plus 「はらう」. So paying is clearing away what you owe by handing over the money.",
     ja: "カードで[払います|はらいます|はらう]。",
     en: "I will pay by card." },
   "なくす|": {
@@ -2276,7 +2276,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "かぜで[せきが出ます|せきがでます|せきがでる]。",
     en: "I am coughing because of a cold." },
   "わかれる|別れる": {
-    why: "「わかれる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is splitting apart into separate ways. Friends part at the station, and couples break up. The person you part from comes with 「と」. So 「わかれる」 means to separate or break up.",
+    why: "「わかれる」 is a native Japanese verb that doesn't split into pieces, and its core idea is splitting apart into separate ways. Its twin, 「分かれる|わかれる」, with the same sound, is a road or a group splitting into parts. Its partner is 「分ける|わける」, to divide something, and its noun form is 「別れ|わかれ」, a farewell. So 「わかれる」 is people splitting off and going separate ways.",
     ja: "{彼氏|かれし}と[別れました|わかれました|わかれる]。",
     en: "I broke up with my boyfriend." },
   "きんちょうする|緊張する": {
@@ -2308,7 +2308,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[もうすぐ]{夏休み|なつやすみ}です。",
     en: "Summer vacation is coming soon." },
   "はじめて|初めて": {
-    why: "「はじめて」 is a native Japanese word built on 「はじめ」, the beginning (the same idea as 「はじめる」, to begin). It marks something at its very beginning for you, never done before. So 「はじめて」 means for the first time.",
+    why: "「はじめて」 is built on 「はじめ」, the beginning, plus 「て」, which turns it into a word describing how something happens. 「はじめ」 is the same root as in 「始める|はじめる」, to begin, and in 「はじめまして」, the first greeting you learned. So 「はじめて」 means doing something at its very beginning: for the first time.",
     ja: "[初めて|はじめて]{日本|にほん}にいきました。",
     en: "I went to Japan for the first time." },
   "にさんにち|二三日": {
@@ -2320,11 +2320,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "このみせはやすいです。[それに]、おいしいです。",
     en: "This shop is cheap. Moreover, it is tasty." },
   "おなじ|同じ": {
-    why: "「おなじ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is two things being one and the same: the same class, the same age. It goes straight before a noun, as in 「おなじクラス」. So 「おなじ」 means same.",
+    why: "「おなじ」 is a native Japanese word that doesn't split into pieces, and its core idea is two things being one and the same. The same class, the same age and the same idea are all 「おなじ」. So 「おなじ」 means there's no difference between them at all.",
     ja: "わたしと{兄|あに}は[同じ|おなじ]{大学|だいがく}です。",
     en: "My older brother and I go to the same college." },
   "おとな|大人": {
-    why: "「おとな」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a person who has grown up, the opposite of a child. It can also describe someone acting mature. So 「おとな」 means an adult.",
+    why: "「おとな」 is a native Japanese word that doesn't split into pieces, and its core idea is a person who has grown up. Words built from it: 「大人しい|おとなしい」, quiet and well behaved, is 「おとな」 plus the describing ending 「しい」, so it literally says acting grown up. So 「おとな」 is a grown-up, and 「おとなしい」 is behaving like one.",
     ja: "[大人|おとな]は{千円|せんえん}です。",
     en: "Adults are one thousand yen." },
   "べんごし|弁護士": {
@@ -2332,7 +2332,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{母|はは}は[弁護士|べんごし]です。",
     en: "My mother is a lawyer." },
   "わたくし|私": {
-    why: "「わたくし」 is a native Japanese word, so it doesn't split into pieces. It's the full form of 「わたし」, the everyday word for I, and 「わたし」 is the shortened version of it. The longer form sounds more careful and proper. So 「わたくし」 is the most formal way to say I.",
+    why: "「わたくし」 is a native Japanese word that doesn't split into pieces, and its core idea is I, said in the most careful and formal way. Its shorter form is 「わたし」, the everyday I you learned in the very first lesson. So 「わたくし」 is the full, formal version of 「わたし」, for interviews and polite speech.",
     ja: "[私|わたくし]は{田中|たなか}ともうします。",
     en: "My name is Tanaka." },
   "カレー|": {
@@ -2368,11 +2368,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[バイク]で{大学|だいがく}に{行きます|いきます}。",
     en: "I go to college by motorcycle." },
   "ぞう|象": {
-    why: "「ぞう」 is a single borrowed Chinese piece, so it doesn't split any further. Its one meaning is the elephant, the huge gray animal with the long trunk and big ears. So 「ぞう」 is simply elephant, the biggest animal at the zoo.",
+    why: "「ぞう」 is a single borrowed Chinese piece that stands as a whole word, so it doesn't split any further. Its one meaning is the elephant, the huge gray animal with the long trunk and big ears. So 「ぞう」 is simply an elephant.",
     ja: "[象|ぞう]はとても{大きい|おおきい}です。",
     en: "Elephants are very big." },
   "からだ|体": {
-    why: "「からだ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is your whole physical self, from head to toe, and how it's doing. That's why 「体にいい|からだにいい」 means good for your body, or healthy. So 「からだ」 is the body as a whole.",
+    why: "「からだ」 is a native Japanese word that doesn't split into pieces, and its core idea is your whole physical self, from head to toe. It's the word for your body and also for your health, how your body is doing. So 「からだ」 is the body you live in and how well it's holding up.",
     ja: "やさいは[体|からだ]にいいです。",
     en: "Vegetables are good for your body." },
   "がいこくご|外国語": {
@@ -2380,7 +2380,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "なにか[外国語|がいこくご]を{話します|はなします}か。",
     en: "Do you speak any foreign language?" },
   "ことば|言葉": {
-    why: "「ことば」 is a native Japanese word. Its first part, 「こと」, is an old word for speech, something said out loud. Its core idea is anything people say or write: a single word, a phrase, or a whole language. So 「ことば」 means words, the things we use to say what we mean.",
+    why: "「ことば」 is two native Japanese pieces. 「こと」 means something said, and 「ば」 comes from 「は」, a leaf. Put together, words are leaves of speech, the many little things that grow out of what people say. So 「ことば」 means words, and language as a whole.",
     ja: "この[言葉|ことば]は{英語|えいご}で{何|なん}ですか。",
     en: "What is this word in English?" },
   "ぶんぽう|文法": {
@@ -2404,7 +2404,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[空港|くうこう]まで{車|くるま}で{行きます|いきます}。",
     en: "I go to the airport by car." },
   "みせ|店": {
-    why: "「みせ」 is a native Japanese word, so it doesn't split into pieces. It's linked to 「見せる|みせる」, to show, since a shop is a place that puts its goods on show. So 「みせ」 is a store or shop, any place that sells things.",
+    why: "「みせ」 is a native Japanese word that comes from 「見せる|みせる」, to show, which is built on 「見る|みる」, to see. A shop is a place that puts its goods out on show. So 「みせ」 is a store: the place that shows you what it sells.",
     ja: "この[店|みせ]はやすいです。",
     en: "This store is cheap." },
   "ぶっか|物価": {
@@ -2424,15 +2424,15 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{友だち|ともだち}と[約束|やくそく]があります。",
     en: "I have an appointment with a friend." },
   "うれしい|": {
-    why: "「うれしい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is the bright, happy feeling when something good happens to you: getting a gift, hearing good news, seeing a friend. So 「うれしい」 means glad or happy about something that just happened.",
+    why: "「うれしい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is the bright, happy feeling when something good happens to you. Getting a present, passing a test, or seeing a friend again all make you 「うれしい」. So 「うれしい」 is being glad about what just happened.",
     ja: "プレゼントをもらって、[うれしい]です。",
     en: "I got a present, so I'm glad." },
   "かなしい|悲しい": {
-    why: "「かなしい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is a heavy feeling of sorrow or loss, the feeling that makes you want to cry. It covers sad news, sad movies and your own sad mood. So 「かなしい」 means sad.",
+    why: "「かなしい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is a heavy feeling of sorrow or loss. Its noun form is 「悲しみ|かなしみ」, sadness itself. So 「かなしい」 is the feeling that makes you want to cry.",
     ja: "{友だち|ともだち}が{帰って|かえって}、[悲しい|かなしい]です。",
     en: "My friend went home, so I'm sad." },
   "きびしい|厳しい": {
-    why: "「きびしい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is not letting things slide. It describes strict people and rules, and also harsh conditions like bitter cold. So 「きびしい」 means strict or severe, whatever doesn't go easy on you.",
+    why: "「きびしい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is not letting things slide. It describes strict teachers and parents, and also harsh things like bitter cold or a tough schedule. So 「きびしい」 is anything that's hard on you and allows no slack.",
     ja: "{父|ちち}はとても[厳しい|きびしい]です。",
     en: "My father is very strict." },
   "きぶんがわるい|気分が悪い": {
@@ -2440,15 +2440,15 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{今日|きょう}は[気分が悪い|きぶんがわるい]です。",
     en: "I feel sick today." },
   "からい|辛い": {
-    why: "「からい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is a sharp, stinging taste that bites your mouth. It's what you say about chili peppers and hot curry, and it can also mean too salty. So 「からい」 means spicy hot.",
+    why: "「からい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is a sharp, stinging taste that bites your mouth. Words built from it: 「辛口|からくち」, a spicy or dry flavor, is 「からい」 plus 「くち」, mouth. So 「からい」 is the hot, biting taste of chili or curry.",
     ja: "このカレーは[辛い|からい]です。",
     en: "This curry is spicy." },
   "すごい|": {
-    why: "「すごい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is something so strong it overwhelms you. Today it's mostly praise: amazing, incredible, awesome. So 「すごい」 is the all-purpose wow word.",
+    why: "「すごい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is something so strong it overwhelms you. Its adverb form is 「すごく」, very. Words built from it: 「ものすごく」, tremendously, is 「もの」, thing, plus 「すごく」. So 「すごい」 is amazing, anything that blows you away.",
     ja: "{山田|やまだ}さんの{日本語|にほんご}は[すごい]です。",
     en: "Mr. Yamada's Japanese is amazing." },
   "ちかい|近い": {
-    why: "「ちかい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is a short distance between two things, in space or in time. 「近く|ちかく」, made from it, means the nearby area. So 「ちかい」 means close by, not far.",
+    why: "「ちかい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is a short distance between two things, in space or in time. Its noun form is 「近く|ちかく」, the nearby area. Words built from it: 「近道|ちかみち」, a shortcut, is 「ちかい」 plus 「みち」, road. So 「ちかい」 means close by.",
     ja: "{駅|えき}は[近い|ちかい]です。",
     en: "The station is close." },
   "いろいろ|": {
@@ -2456,31 +2456,31 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[いろいろ]な{所|ところ}に{行きました|いきました}。",
     en: "I went to various places." },
   "しあわせ|幸せ": {
-    why: "「しあわせ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is deep, lasting happiness with your life as a whole, more than a quick moment of joy. So 「しあわせ」 means happy, or happiness, the life is good kind.",
+    why: "「しあわせ」 is two native Japanese pieces. 「し」 comes from 「する」, to do, and 「あわせ」 comes from 「あわせる」, to fit things together, the same root as 「合う|あう」 in 「似合う|にあう」, to suit you. So happiness is how things come together: when your life fits together well for you.",
     ja: "{私|わたし}は{今|いま}とても[幸せ|しあわせ]です。",
     en: "I am very happy now." },
   "だめ|": {
-    why: "「だめ」 is a Japanese word that doesn't split into pieces. Its one core idea is no good, useless, not working out. It covers a broken plan, a failed try, and something that's not allowed. So 「だめ」 means no good, or not allowed.",
+    why: "「だめ」 is a Japanese word that doesn't split into pieces, and its core idea is no good, not working out. It covers a broken plan, a failed try, and something you're not allowed to do. So 「だめ」 means no good, and often simply, no, you can't.",
     ja: "ここでしゃしんをとっては[だめ]です。",
     en: "You can't take pictures here." },
   "あむ|編む": {
-    why: "「あむ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is weaving strands together into one piece: knitting a sweater, braiding hair, even putting a book together from many writings. So 「あむ」 means to knit, to weave threads into something whole.",
+    why: "「あむ」 is a native Japanese verb that doesn't split into pieces, and its core idea is weaving strands together into one piece. Words built from it: 「編み物|あみもの」, knitting, is 「あむ」 plus 「もの」, thing. So 「あむ」 is knitting or braiding: turning many strands into one thing.",
     ja: "{母|はは}はマフラーを[編みました|あみました|あむ]。",
     en: "My mother knitted a scarf." },
   "がんばる|頑張る": {
-    why: "「がんばる」 is a Japanese verb that doesn't split into clear pieces. Its one core idea is holding on and not giving up: pushing hard, sticking it out, putting in real effort. So 「がんばる」 means to do your best and keep going.",
+    why: "「がんばる」 is a Japanese verb that doesn't split into clear pieces, and its core idea is holding on and not giving up. The classic textbook example is 「がんばってください」, please do your best, said to someone facing a test or a hard job. So 「がんばる」 is pushing hard and sticking it out.",
     ja: "{明日|あした}のしけん、[頑張ります|がんばります|がんばる]。",
     en: "I'll do my best on tomorrow's exam." },
   "なく|泣く": {
-    why: "「なく」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is letting out tears and crying sounds: a baby crying, someone crying at a sad movie. 「泣き虫|なきむし」, a crybaby, is built from it with 「むし」, bug. So 「なく」 means to cry.",
+    why: "「なく」 is a native Japanese verb that doesn't split into pieces, and its core idea is letting out tears. Its twin, 「鳴く|なく」, with the same sound, is an animal or bird making its call, like a cat meowing. Words built from it: 「泣き虫|なきむし」, a crybaby, is 「なく」 plus 「むし」, bug. So 「なく」 is letting out tears, and its twin is letting out a call.",
     ja: "{赤ちゃん|あかちゃん}が[泣いています|ないています|なく]。",
     en: "The baby is crying." },
   "みがく|磨く": {
-    why: "「みがく」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is rubbing something until it's clean and shining. That covers brushing your teeth, polishing shoes, and even polishing a skill. So 「みがく」 means to brush or polish, making something better by rubbing it.",
+    why: "「みがく」 is a native Japanese verb that doesn't split into pieces, and its core idea is rubbing something until it's clean and shining. The classic example is 「はをみがく」, to brush your teeth. Words built from it: 「歯磨き|はみがき」, toothbrushing or toothpaste, is 「は」, tooth, plus 「みがく」. So 「みがく」 is polishing, whether teeth, shoes or your skills.",
     ja: "{毎晩|まいばん}{歯|は}を[磨きます|みがきます|みがく]。",
     en: "I brush my teeth every night." },
   "やくそくをまもる|約束を守る": {
-    why: "「やくそくをまもる」 is built from words you know: 「やくそく」, a promise, 「を」, and 「まもる」, to protect or guard. It literally says \"guard a promise\": keep it safe so it doesn't break. So it means to keep a promise.",
+    why: "「やくそくをまもる」 is built from words you know: 「約束|やくそく」, a promise, 「を」, and 「守る|まもる」, to protect or guard. It literally says guard a promise, keeping it safe so it doesn't get broken. So it means to keep your promise.",
     ja: "{田中|たなか}さんはいつも[約束を守ります|やくそくをまもります|やくそくをまもる]。",
     en: "Mr. Tanaka always keeps his promises." },
   "かんどうする|感動する": {
@@ -2548,7 +2548,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[十日|とおか]{日本|にほん}にいます。",
     en: "I will be in Japan for ten days." },
   "おくさん|奥さん": {
-    why: "「おくさん」 is a native Japanese word plus 「さん」. 「おく」 means the inner part, deep inside a house, and 「さん」 is the polite name ending you already know. So 「おくさん」 is \"the honored person of the inner house\": a polite way to say someone's wife.",
+    why: "「おくさん」 is a native Japanese word plus a name ending. 「おく」 means the inner part, deep inside (like the 「おく」 in 「奥様|おくさま」, the very polite form), and 「さん」 is the polite name ending you already know. So 「おくさん」 is the polite way to say the person of the inner home: someone's wife.",
     ja: "{山田|やまだ}さんの[奥さん|おくさん]は{先生|せんせい}です。",
     en: "Mr. Yamada's wife is a teacher." },
   "ごしゅじん|ご主人": {
@@ -2648,7 +2648,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[ホワイトデー]は{三月|さんがつ}{十四日|じゅうよっか}です。",
     en: "White Day is March fourteenth." },
   "ほしい|欲しい": {
-    why: "「ほしい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is the wish to have something for yourself. Because it's an adjective, it describes the thing, a bit like saying it's wanted by me. So 「ほしい」 means to want something.",
+    why: "「ほしい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is the wish to have something for yourself. The classic textbook example is 「くるまがほしいです」, I want a car, with the wanted thing marked by 「が」. So 「ほしい」 is wanting to have something.",
     ja: "{新しい|あたらしい}{車|くるま}が[欲しい|ほしい]です。",
     en: "I want a new car." },
   "おしゃれ|": {
@@ -2656,11 +2656,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{山田|やまだ}さんはいつも[おしゃれ]です。",
     en: "Ms. Yamada is always stylish." },
   "けち|": {
-    why: "「けち」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is holding on tight to money and not wanting to share or spend. So 「けち」 means stingy or cheap, a person who hates to part with anything.",
+    why: "「けち」 is a native Japanese word that doesn't split into pieces, and its core idea is holding on tight to money and not wanting to share or spend it. It describes a person who won't pay for anything. So 「けち」 means stingy, a tightwad.",
     ja: "{兄|あに}は[けち]です。",
     en: "My older brother is stingy." },
   "おくる|送る": {
-    why: "「おくる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is sending something or someone off to another place: mailing a letter, sending a message, taking a friend to the station. So 「おくる」 means to send something on its way.",
+    why: "「おくる」 is a native Japanese verb that doesn't split into pieces, and its core idea is sending something or someone off to another place. Its twin, 「贈る|おくる」, with the same sound, is sending a gift to someone. Words built from it: 「見送る|みおくる」, to see someone off, is 「みる」, to see, plus 「おくる」. So 「おくる」 is sending things and people on their way.",
     ja: "{母|はは}に{手紙|てがみ}を[送りました|おくりました|おくる]。",
     en: "I sent a letter to my mother." },
   "にあう|似合う": {
@@ -2668,19 +2668,19 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "そのセーター、よく[似合います|にあいます|にあう]ね。",
     en: "That sweater looks good on you." },
   "あきらめる|": {
-    why: "「あきらめる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is letting go of something you were hoping for, once you see it won't happen. So 「あきらめる」 means to give up.",
+    why: "「あきらめる」 is a native Japanese verb that doesn't split into pieces, and its core idea is letting go of something you were hoping for, once you see it won't happen. Giving up a dream, a plan or a search are all 「あきらめる」. So 「あきらめる」 means to give up and let it go.",
     ja: "[あきらめないで|あきらめないで|あきらめる]ください。",
     en: "Please don't give up." },
   "あげる|": {
-    why: "「あげる」 is a native Japanese verb whose core idea is raising something up. The same verb means to lift. When you give, you hand something up and over to someone else. So 「あげる」 means to give, going outward from you to others.",
+    why: "「あげる」 is a native Japanese verb that doesn't split into pieces, and its core idea is raising something up. Its twin, 「上げる|あげる」, with the same sound, is lifting something, like raising your hand. Its partner is 「上がる|あがる」, to go up. The classic textbook example is 「〜てあげる」, doing something for someone. So giving is handing something up and over to another person.",
     ja: "{友だち|ともだち}にプレゼントを[あげました|あげました|あげる]。",
     en: "I gave a present to my friend." },
   "くれる|": {
-    why: "「くれる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is someone giving something toward you, or toward someone on your side. The giving always comes in your direction. So 「くれる」 means to give to me.",
+    why: "「くれる」 is a native Japanese verb that doesn't split into pieces, and its core idea is someone giving something toward you. Its polite partner is 「下さる|くださる」, and 「ください」, please give me, comes from it. The classic textbook example is 「〜てくれる」, someone doing something for you. So 「くれる」 is giving that comes your way.",
     ja: "{友だち|ともだち}が{本|ほん}を[くれました|くれました|くれる]。",
     en: "My friend gave me a book." },
   "できる|": {
-    why: "「できる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is something coming into being or becoming ready: a new store opens, a meal is made, a skill takes shape in you. So 「できる」 means to come into existence, and from there, to be able to.",
+    why: "「できる」 is two native Japanese verbs joined together. 「で」 comes from 「出る|でる」, to come out, and 「きる」 comes from 「来る|くる」, to come. Something comes out and arrives: it comes into being, gets made, or is ready. Words built from it: 「できるだけ」, as much as possible, is 「できる」 plus 「だけ」, only. So 「できる」 is something coming into existence, and also being able to do it.",
     ja: "{駅|えき}のそばに{新しい|あたらしい}{店|みせ}が[できました|できました|できる]。",
     en: "A new store opened near the station." },
   "そうだんする|相談する": {
@@ -2716,11 +2716,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[急に|きゅうに]{雨|あめ}がふりました。",
     en: "It suddenly rained." },
   "ちょうど|": {
-    why: "「ちょうど」 is a Japanese word that doesn't split into clear pieces. Its one core idea is hitting the mark with nothing over and nothing short: exactly at noon, exactly a thousand yen, just the right size. So 「ちょうど」 means exactly, right on the mark.",
+    why: "「ちょうど」 is a Japanese word that doesn't split into clear pieces, and its core idea is hitting the mark with nothing over and nothing short. Exactly at three o'clock, exactly a thousand yen, and just the right size are all 「ちょうど」. So 「ちょうど」 means exactly, just right.",
     ja: "{今|いま}[ちょうど]{三時|さんじ}です。",
     en: "It's exactly three o'clock now." },
   "さあ|": {
-    why: "「さあ」 is a short sound word, so it doesn't split into pieces. It's the noise you make when you're thinking and can't quite answer, often with a tilt of the head, letting your voice trail off. So 「さあ」 means I'm not sure, or who knows.",
+    why: "「さあ」 is a short sound word that doesn't split into pieces. It's the noise you make when you're thinking and can't quite give an answer, the Japanese version of a shrug. So 「さあ」 means I'm not sure, I don't really know.",
     ja: "[さあ]、わかりません。",
     en: "Hmm, I don't know." },
   "どうしたらいい|": {
@@ -2752,11 +2752,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[外国人|がいこくじん]の{友だち|ともだち}がいます。",
     en: "I have a friend who is a foreigner." },
   "そば|": {
-    why: "「そば」 is a native Japanese word for buckwheat, the grain, and the noodles made from it took the same name. Its core idea is that grain and the thin gray noodles it becomes. So 「そば」 means buckwheat noodles.",
+    why: "「そば」 is a native Japanese word that doesn't split into pieces, and its core idea is buckwheat, the grain, and the thin gray noodles made from it. Words built from it: 「焼きそば|やきそば」, fried noodles, is 「やく」, to grill or fry, plus 「そば」. So 「そば」 is buckwheat noodles.",
     ja: "{昼ごはん|ひるごはん}に[そば]を{食べました|たべました}。",
     en: "I ate soba for lunch." },
   "え|絵": {
-    why: "「え」 is a single borrowed Chinese piece that stands as a whole word. Its one core idea is a picture made by hand: a painting, a drawing, a sketch. So 「え」 is any picture someone drew or painted.",
+    why: "「え」 is a single borrowed Chinese piece that stands as a whole word, and its core idea is a picture made by hand. Words built from it: 「絵本|えほん」, a picture book, is 「え」 plus 「ほん」, book, and 「えもじ」, emoji, is 「え」 plus 「もじ」, letters. So 「え」 is any painting, drawing or picture.",
     ja: "{兄|あに}は[絵|え]がじょうずです。",
     en: "My older brother is good at drawing pictures." },
   "ちず|地図": {
@@ -2824,7 +2824,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{京都|きょうと}の[旅館|りょかん]に{泊まりました|とまりました}。",
     en: "I stayed at a Japanese inn in Kyoto." },
   "にわ|庭": {
-    why: "「にわ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the open ground around a house, where plants grow and people can step outside. So 「にわ」 is a garden or yard.",
+    why: "「にわ」 is a native Japanese word that doesn't split into pieces, and its core idea is the open ground around a house, where plants grow and people can step outside. So 「にわ」 is a garden or yard, the outdoor space that belongs to a home.",
     ja: "うちの[庭|にわ]にねこがいます。",
     en: "There is a cat in our garden." },
   "ボランティア|": {
@@ -2860,27 +2860,27 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{来月|らいげつ}{姉|あね}の[結婚式|けっこんしき]があります。",
     en: "My older sister's wedding is next month." },
   "うる|売る": {
-    why: "「うる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is handing something over in exchange for money. A shop sells goods, and you can sell your old bike. So 「うる」 means to sell.",
+    why: "「うる」 is a native Japanese verb that doesn't split into pieces, and its core idea is handing something over in exchange for money. Words built from it: 「売り場|うりば」, a sales counter, is 「うる」 plus 「ば」, place. Its partner is 「売れる|うれる」, to sell well. So 「うる」 is to sell.",
     ja: "あのみせはくつを[売っています|うっています|うる]。",
     en: "That store sells shoes." },
   "おろす|下ろす": {
-    why: "「おろす」 is a native Japanese verb whose one core idea is bringing something down from a higher place: lowering a bag from a shelf, letting someone off. Taking money out of the bank is bringing it down out of your account. So 「おろす」 means to withdraw money.",
+    why: "「おろす」 is a native Japanese verb that doesn't split into pieces, and its core idea is bringing something down from a higher place. Its partner is 「降りる|おりる」, to get off or come down yourself. 「おろす」 is bringing something else down, like lowering a bag. So withdrawing money is bringing it down out of the bank and into your hand.",
     ja: "ぎんこうでお{金|かね}を[下ろしました|おろしました|おろす]。",
     en: "I withdrew money at the bank." },
   "かく|描く": {
-    why: "「かく」 is a native Japanese verb whose one core idea is making lines on a surface. It's the same 「かく」 as 「書く|かく」, to write, which also makes lines. So this 「かく」 means to draw or paint, making lines into a picture.",
+    why: "「かく」 is a native Japanese verb that doesn't split into pieces, and its core idea is making lines on a surface. Its twin, 「書く|かく」, with the same sound, is to write, which also makes lines. So 「かく」 is making lines on paper, and when the lines make a picture, it's drawing.",
     ja: "{子ども|こども}が{絵|え}を[描いています|かいています|かく]。",
     en: "The child is drawing a picture." },
   "さがす|探す": {
-    why: "「さがす」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is looking around for something you want or have lost: your keys, a job, an apartment. So 「さがす」 means to look for.",
+    why: "「さがす」 is a native Japanese verb that doesn't split into pieces, and its core idea is looking around for something you want or have lost. Words built from it: 「宝探し|たからさがし」, a treasure hunt, is 「たから」, treasure, like in 「宝くじ|たからくじ」, plus 「さがす」. So 「さがす」 is hunting for something until you find it.",
     ja: "アパートを[探しています|さがしています|さがす]。",
     en: "I'm looking for an apartment." },
   "さそう|誘う": {
-    why: "「さそう」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is drawing someone in to join you: asking a friend to dinner, to a movie, or to come along. So 「さそう」 means to invite.",
+    why: "「さそう」 is a native Japanese verb that doesn't split into pieces, and its core idea is drawing someone in to join you. Its noun form is 「誘い|さそい」, an invitation. Asking a friend to dinner or to a movie is 「さそう」. So 「さそう」 is inviting someone to come along.",
     ja: "{友だち|ともだち}を{映画|えいが}に[誘いました|さそいました|さそう]。",
     en: "I invited my friend to a movie." },
   "しゃべる|": {
-    why: "「しゃべる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is talking freely and casually, the easy back and forth between friends. So 「しゃべる」 means to chat, to talk away.",
+    why: "「しゃべる」 is a native Japanese verb that doesn't split into pieces, and its core idea is talking freely and casually. Words built from it: 「おしゃべり」, chatting or a chatterbox, is the polite 「お」 plus 「しゃべる」. So 「しゃべる」 is the easy back and forth of chatting with friends.",
     ja: "{友だち|ともだち}と{一時間|いちじかん}[しゃべりました|しゃべりました|しゃべる]。",
     en: "I chatted with a friend for an hour." },
   "つきあう|付き合う": {
@@ -2888,7 +2888,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{二人|ふたり}は{去年|きょねん}から[付き合っています|つきあっています|つきあう]。",
     en: "The two of them have been dating since last year." },
   "つく|着く": {
-    why: "「つく」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is reaching a place and touching down there: a train pulling in, a letter arriving, you getting home. So 「つく」 means to arrive.",
+    why: "「つく」 is a native Japanese verb that doesn't split into pieces, and its core idea is touching down and staying there. Its twin, 「付く|つく」, with the same sound, is something sticking to something. Words built from it: 「落ち着く|おちつく」, to calm down, is 「おちる」, to fall, plus 「つく」, settling into place. So arriving is reaching a place and touching down there.",
     ja: "{駅|えき}に[着きました|つきました|つく]。",
     en: "I arrived at the station." },
   "ほけんにはいる|保険に入る": {
@@ -2900,7 +2900,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{車|くるま}に[気をつけて|きをつけて|きをつける]ください。",
     en: "Please watch out for cars." },
   "しらべる|調べる": {
-    why: "「しらべる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is checking into something closely to find out what's true: looking up a word, researching a topic, inspecting a bag. So 「しらべる」 means to look into.",
+    why: "「しらべる」 is a native Japanese verb that doesn't split into pieces, and its core idea is checking into something closely to find out what's true. Looking up a word in a dictionary, searching online, and checking train times are all 「しらべる」. So 「しらべる」 is looking into something to get the facts.",
     ja: "{電車|でんしゃ}の{時間|じかん}を[調べます|しらべます|しらべる]。",
     en: "I'll look up the train times." },
   "みえる|見える": {
@@ -2960,7 +2960,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[駅員|えきいん]に{道|みち}を{聞きました|ききました}。",
     en: "I asked the station attendant for directions." },
   "おや|親": {
-    why: "「おや」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the one who raises and looks after a child. It's the same 「おや」 inside 「大家さん|おおやさん」, a landlord, the person who looks after the house you live in. So 「おや」 is a parent, the one who takes care of you.",
+    why: "「おや」 is a native Japanese word that doesn't split into pieces, and its core idea is the one who raises a child. Words built from it: 「親子|おやこ」, parent and child, is 「おや」 plus 「こ」, child, and 「親指|おやゆび」, the thumb, is 「おや」 plus 「ゆび」, finger, like in 「指輪|ゆびわ」. So 「おや」 is a parent, and the thumb is the parent finger.",
     ja: "[親|おや]に{電話|でんわ}をかけました。",
     en: "I called my parents." },
   "しんせき|親せき": {
@@ -2968,7 +2968,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "お{正月|しょうがつ}に[親せき|しんせき]が{来ます|きます}。",
     en: "Relatives come over at New Year's." },
   "ごみ|": {
-    why: "「ごみ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is unwanted bits that are left over: trash, litter, even dust on the floor. It's in 「ごみばこ」, a trash can, which is 「ごみ」 plus 「はこ」, a box. So 「ごみ」 is anything you would throw away.",
+    why: "「ごみ」 is a native Japanese word that doesn't split into pieces, and its core idea is unwanted bits that are left over. Words built from it: 「ごみ箱|ごみばこ」, a trash can, is 「ごみ」 plus 「はこ」, box. So 「ごみ」 is garbage, anything you throw away.",
     ja: "{朝|あさ}[ごみ]を{捨てます|すてます}。",
     en: "I take out the garbage in the morning." },
   "さとう|砂糖": {
@@ -2984,7 +2984,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[大きさ|おおきさ]はどのぐらいですか。",
     en: "About how big is it?" },
   "みち|道": {
-    why: "「みち」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a path that takes you somewhere. That covers a road, the way to a place, and directions. It's in 「道に迷う|みちにまよう」, to get lost. So 「みち」 is the route between where you are and where you're going.",
+    why: "「みち」 is a native Japanese word that doesn't split into pieces, and its core idea is a path that takes you somewhere. Words built from it: 「近道|ちかみち」, a shortcut, is 「ちかい」, near, plus 「みち」. The classic phrase 「道に迷う|みちにまよう」 means to get lost. So 「みち」 is a road, a way, or directions to somewhere.",
     ja: "[道|みち]がわかりません。",
     en: "I don't know the way." },
   "きまつしけん|期末試験": {
@@ -3020,23 +3020,23 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "メールの[返事|へんじ]を{書きました|かきました}。",
     en: "I wrote a reply to the email." },
   "ひ|日": {
-    why: "「ひ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the sun, and the stretch of time the sun gives us. That's why it can mean both the sun and a day, as in 「休みの日|やすみのひ」, a day off. So 「ひ」 is a day, measured by the sun.",
+    why: "「ひ」 is a native Japanese word that doesn't split into pieces, and its core idea is the sun, and the stretch of time the sun gives us. Words built from it: 「日の出|ひので」, sunrise, is 「ひ」 plus 「でる」, to come out. So 「ひ」 is the sun and one day of its light.",
     ja: "{雨|あめ}の[日|ひ]は{家|いえ}にいます。",
     en: "On rainy days I stay home." },
   "きたない|汚い": {
-    why: "「きたない」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is not clean. That covers a dirty room, messy handwriting, and even someone playing unfairly. So 「きたない」 is anything that isn't clean, whether it's dirt you can see or behavior that isn't fair.",
+    why: "「きたない」 is a native Japanese adjective that doesn't split into pieces, and its core idea is not clean. It covers a dirty room, messy handwriting, and even an unfair, dirty trick. So 「きたない」 is anything dirty, in things or in the way people act.",
     ja: "へやが[汚い|きたない]です。",
     en: "The room is dirty." },
   "おこす|起こす": {
-    why: "「おこす」 is a native Japanese verb, so it doesn't split into pieces. It's the partner of 「起きる|おきる」, to get up. 「おきる」 is something you do yourself, and 「おこす」 is making it happen to someone or something else. So 「おこす」 means waking someone up, or more broadly, making something rise or happen.",
+    why: "「おこす」 is a native Japanese verb that doesn't split into pieces, and its core idea is making something stand up or start. Its partner is 「起きる|おきる」, to get up. 「おきる」 is you getting up, and 「おこす」 is making someone else get up. So 「おこす」 means to wake someone up.",
     ja: "あした{七時|しちじ}に[起こして|おこして|おこす]ください。",
     en: "Please wake me up at seven tomorrow." },
   "おごる|": {
-    why: "「おごる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is paying for someone else, usually for food or drinks. It's often heard as 「おごってもらう」, being treated by someone. So 「おごる」 is when you pick up the bill for another person.",
+    why: "「おごる」 is a native Japanese verb that doesn't split into pieces, and its core idea is paying for someone else, usually for food or drinks. When a friend says it's on them tonight, they're doing 「おごる」. So 「おごる」 is treating someone to a meal.",
     ja: "{友だち|ともだち}に{昼ごはん|ひるごはん}を[おごりました|おごりました|おごる]。",
     en: "I treated my friend to lunch." },
   "わらう|笑う": {
-    why: "「わらう」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is your face breaking open with happiness. That covers a quiet smile, a giggle and a big laugh. So 「わらう」 means both to smile and to laugh, anything from a grin to laughing out loud.",
+    why: "「わらう」 is a native Japanese verb that doesn't split into pieces, and its core idea is your face breaking open with happiness. Its noun form is 「笑い|わらい」, laughter. It covers a quiet smile and a big laugh. So 「わらう」 is to laugh or smile.",
     ja: "みんなが[笑いました|わらいました|わらう]。",
     en: "Everyone laughed." },
   "おちこむ|落ち込む": {
@@ -3044,19 +3044,19 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{試験|しけん}がだめで、[落ち込みました|おちこみました|おちこむ]。",
     en: "The exam went badly, so I got depressed." },
   "こまる|困る": {
-    why: "「こまる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is being stuck with no good way out. That covers being in trouble, being at a loss, and being put out by something. So 「こまる」 is any moment when you're stuck and don't know what to do.",
+    why: "「こまる」 is a native Japanese verb that doesn't split into pieces, and its core idea is being stuck with no good way out. Being in trouble, being at a loss, and not knowing what to do are all 「こまる」. So 「こまる」 means to have a hard time with something.",
     ja: "お{金|かね}がなくて、[困っています|こまっています|こまる]。",
     en: "I have no money, so I'm in trouble." },
   "だす|出す": {
-    why: "「だす」 is a native Japanese verb, so it doesn't split into pieces. It's the partner of 「出る|でる」, to come out. Its core idea is moving something from inside to outside: taking something out, handing in homework, sending a letter. So 「だす」 always means putting something out where others can see it or have it.",
+    why: "「だす」 is a native Japanese verb that doesn't split into pieces, and its core idea is moving something from inside to outside. Its partner is 「出る|でる」, to come out yourself. Words built from it: 「思い出す|おもいだす」, to remember, is 「おもう」, to think, plus 「だす」, and 「引き出し|ひきだし」, a drawer, is 「ひく」, to pull, plus 「だす」. So 「だす」 is taking something out, or handing it in.",
     ja: "{宿題|しゅくだい}を[出しました|だしました|だす]。",
     en: "I handed in my homework." },
   "なおす|直す": {
-    why: "「なおす」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is making something straight and right again. That covers fixing a broken thing and correcting a mistake. So 「なおす」 is putting something back the way it should be.",
+    why: "「なおす」 is a native Japanese verb that doesn't split into pieces, and its core idea is making something right again. Its twin, 「治す|なおす」, with the same sound, is curing an illness. Its partner is 「直る|なおる」, to get fixed. Words built from it: 「やりなおす」, to redo, is 「やる」 plus 「なおす」. So 「なおす」 is to fix or correct.",
     ja: "{先生|せんせい}が{私|わたし}の{日本語|にほんご}を[直しました|なおしました|なおす]。",
     en: "The teacher corrected my Japanese." },
   "みつかる|見つかる": {
-    why: "「みつかる」 is a native Japanese verb. It's the partner of 「見つける|みつける」, to find. 「みつける」 is you finding something, and 「みつかる」 is the thing itself being found, turning up. So 「みつかる」 is when something that was missing finally shows up.",
+    why: "「みつかる」 is a native Japanese verb that doesn't split into pieces, and its core idea is something turning up. Its partner is 「見つける|みつける」, to find. 「みつける」 is you finding something, and 「みつかる」 is the thing itself being found. So 「みつかる」 means to be found.",
     ja: "さいふが[見つかりました|みつかりました|みつかる]。",
     en: "My wallet was found." },
   "やくす|訳す": {
@@ -3064,7 +3064,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{英語|えいご}に[訳して|やくして|やくす]ください。",
     en: "Please translate it into English." },
   "かす|貸す": {
-    why: "「かす」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is letting someone use what's yours for a while. It's the other side of 「借りる|かりる」, to borrow. So 「かす」 is handing something over and expecting it back.",
+    why: "「かす」 is a native Japanese verb that doesn't split into pieces, and its core idea is letting someone use what's yours for a while. Its partner is 「借りる|かりる」, to borrow. 「かす」 is the owner's side, and 「かりる」 is the other person's side. So 「かす」 means to lend.",
     ja: "{友だち|ともだち}にかさを[貸しました|かしました|かす]。",
     en: "I lent my umbrella to a friend." },
   "つれていく|連れていく": {
@@ -3080,15 +3080,15 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{駅|えき}に{母|はは}を[迎えに行きます|むかえにいきます|むかえにいく]。",
     en: "I'll go to the station to pick up my mother." },
   "あつめる|集める": {
-    why: "「あつめる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is bringing scattered things into one place. That covers collecting stamps, gathering people and gathering information. So 「あつめる」 is pulling many things together.",
+    why: "「あつめる」 is a native Japanese verb that doesn't split into pieces, and its core idea is bringing scattered things into one place. Its partner is 「集まる|あつまる」, to gather on their own, like people meeting up. So 「あつめる」 is collecting things together.",
     ja: "{古い|ふるい}{本|ほん}を[集めています|あつめています|あつめる]。",
     en: "I collect old books." },
   "いれる|入れる": {
-    why: "「いれる」 is a native Japanese verb, so it doesn't split into pieces. It's the partner of 「入る|はいる」, to go in. 「はいる」 is going in yourself, and 「いれる」 is making something else go in. So 「いれる」 is putting something inside: sugar in coffee, books in a bag.",
+    why: "「いれる」 is a native Japanese verb that doesn't split into pieces, and its core idea is making something go inside. Its partner is 「入る|はいる」, to go in yourself. Its twin, with the same sound, is 「いれる」 for making tea or coffee. Words built from it: 「入れ物|いれもの」, a container, is 「いれる」 plus 「もの」, thing. So 「いれる」 is putting something in.",
     ja: "コーヒーにミルクを[入れます|いれます|いれる]。",
     en: "I put milk in my coffee." },
   "みせる|見せる": {
-    why: "「みせる」 is a native Japanese verb. It's built on 「見る|みる」, to see. 「みる」 is you looking, and 「みせる」 is making someone else see. So to show is \"to let someone see\": holding something out so another person can look at it.",
+    why: "「みせる」 is a native Japanese verb that doesn't split into pieces, and its core idea is making someone else see. Its partner is 「見る|みる」, to see. Words built from it: 「店|みせ」, a shop, is a place that shows its goods. The classic textbook example is 「みせてください」, please show me. So 「みせる」 is to show.",
     ja: "{写真|しゃしん}を[見せて|みせて|みせる]ください。",
     en: "Please show me the photos." },
   "のりおくれる|乗り遅れる": {
@@ -3144,7 +3144,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[他の|ほかの]{人|ひと}はどこですか。",
     en: "Where are the other people?" },
   "ええと|": {
-    why: "「ええと」 is a native Japanese filler sound, so it doesn't split into pieces. It holds your place while you think, telling the listener you're still looking for the words. So 「ええと」 is a spoken pause: well, let me see.",
+    why: "「ええと」 is a native Japanese filler sound that doesn't split into pieces. It holds your place while you think, telling the listener you're still looking for the words. So 「ええと」 means well, let me see.",
     ja: "[ええと]、ちょっとわかりません。",
     en: "Let me see, I'm not quite sure." },
   "じつは|実は": {
@@ -3196,7 +3196,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "わたしは[コンタクト]をしています。",
     en: "I wear contact lenses." },
   "ひげ|": {
-    why: "「ひげ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is hair growing on the face. That covers a beard, a mustache, and even a cat's whiskers. It's in 「ひげをそる」, to shave. So 「ひげ」 is any facial hair.",
+    why: "「ひげ」 is a native Japanese word that doesn't split into pieces, and its core idea is hair growing on the face. It covers a beard, a mustache, and even a cat's whiskers. The classic phrase is 「ひげをそる」, to shave. So 「ひげ」 is facial hair.",
     ja: "{父|ちち}は[ひげ]があります。",
     en: "My father has a beard." },
   "ブーツ|": {
@@ -3204,7 +3204,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{冬|ふゆ}は[ブーツ]をはきます。",
     en: "I wear boots in winter." },
   "かぎ|鍵": {
-    why: "「かぎ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the thing that keeps something shut, so it means both a lock and a key. It's in 「鍵をかける|かぎをかける」, to lock. So 「かぎ」 is whatever opens or closes a lock.",
+    why: "「かぎ」 is a native Japanese word that doesn't split into pieces, and its core idea is the thing that keeps something shut. So it means both a lock and a key. The classic phrase is 「鍵をかける|かぎをかける」, to lock a door. So 「かぎ」 is whatever locks and unlocks.",
     ja: "[鍵|かぎ]をなくしました。",
     en: "I lost my key." },
   "たからくじ|宝くじ": {
@@ -3212,7 +3212,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[宝くじ|たからくじ]を{買いました|かいました}。",
     en: "I bought a lottery ticket." },
   "かみ|紙": {
-    why: "「かみ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a thin, flat sheet for writing, wrapping or folding. It's in 「かみひこうき」, a paper airplane, which is 「かみ」 plus 「飛行機|ひこうき」, airplane. So 「かみ」 is any sheet of paper.",
+    why: "「かみ」 is a native Japanese word that doesn't split into pieces, and its core idea is a thin, flat sheet for writing, wrapping or folding. Words built from it: 「手紙|てがみ」, a letter, is 「て」, hand, plus 「かみ」, and 「折り紙|おりがみ」 is folding paper. So 「かみ」 is paper.",
     ja: "[紙|かみ]に{名前|なまえ}を{書いて|かいて}ください。",
     en: "Please write your name on the paper." },
   "スプーン|": {
@@ -3268,15 +3268,15 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[自分|じぶん]の{部屋|へや}をそうじします。",
     en: "I clean my own room." },
   "あぶない|危ない": {
-    why: "「あぶない」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is that something could go wrong and hurt you. Shouted on its own, it means watch out. So 「あぶない」 describes anything close to harm: dangerous or risky.",
+    why: "「あぶない」 is a native Japanese adjective that doesn't split into pieces, and its core idea is that something could go wrong and hurt you. Shouted on its own, it means look out. So 「あぶない」 means dangerous.",
     ja: "この{道|みち}は[危ない|あぶない]です。",
     en: "This road is dangerous." },
   "うらやましい|": {
-    why: "「うらやましい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is wishing you had what someone else has. It comes from the verb 「うらやむ」, to envy. So 「うらやましい」 is that feeling of I wish that were me.",
+    why: "「うらやましい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is wishing you had what someone else has. Its partner verb is 「うらやむ」, to envy. So 「うらやましい」 is feeling envious.",
     ja: "{友だち|ともだち}が[うらやましい]です。",
     en: "I envy my friend." },
   "すくない|少ない": {
-    why: "「すくない」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is small in number or amount. It's the opposite of 「多い|おおい」, many. So 「すくない」 says there isn't much or there aren't many.",
+    why: "「すくない」 is a native Japanese adjective that doesn't split into pieces, and its core idea is small in number or amount. Few people, little money, and not much time are all 「すくない」. So 「すくない」 means there isn't much of something.",
     ja: "この{町|まち}は{人|ひと}が[少ない|すくない]です。",
     en: "There are few people in this town." },
   "つごうがわるい|都合が悪い": {
@@ -3284,7 +3284,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{明日|あした}は[都合が悪い|つごうがわるい]です。",
     en: "Tomorrow is not convenient for me." },
   "つよい|強い": {
-    why: "「つよい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is power that holds up. That covers a strong body, a strong wind, and being good at a game or a sport. So 「つよい」 is any power that doesn't give way.",
+    why: "「つよい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is power that holds up. It covers a strong body, a strong wind, a strong team, and being good at something. So 「つよい」 means strong.",
     ja: "{今日|きょう}は{風|かぜ}が[強い|つよい]です。",
     en: "The wind is strong today." },
   "さいあく|最悪": {
@@ -3292,7 +3292,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{雨|あめ}で{試合|しあい}がなくなりました。[最悪|さいあく]です。",
     en: "The game was canceled because of rain. It's the worst." },
   "えらぶ|選ぶ": {
-    why: "「えらぶ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is picking the one you want out of several. That covers choosing a dish, a class, or a person. So 「えらぶ」 is narrowing many things down to the one you pick.",
+    why: "「えらぶ」 is a native Japanese verb that doesn't split into pieces, and its core idea is picking the one you want out of several. Choosing a present, a class, or a seat are all 「えらぶ」. So 「えらぶ」 means to choose.",
     ja: "{友だち|ともだち}のプレゼントを[選びました|えらびました|えらぶ]。",
     en: "I chose a present for my friend." },
   "おゆをわかす|お湯を沸かす": {
@@ -3308,11 +3308,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{父|ちち}は{毎朝|まいあさ}[ひげをそります||ひげをそる]。",
     en: "My father shaves every morning." },
   "ぬぐ|脱ぐ": {
-    why: "「ぬぐ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is taking off something you're wearing. That covers clothes, shoes, a hat and socks. So 「ぬぐ」 is the reverse of putting something on.",
+    why: "「ぬぐ」 is a native Japanese verb that doesn't split into pieces, and its core idea is taking off something you're wearing. The classic example is 「くつをぬぐ」, to take off your shoes. So 「ぬぐ」 is removing clothes, shoes or a hat.",
     ja: "{家|いえ}で{靴|くつ}を[脱ぎます|ぬぎます|ぬぐ]。",
     en: "I take off my shoes at home." },
   "こむ|混む": {
-    why: "「こむ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is lots of things packed into one space. You'll hear it as 「こんでいる」, it's crowded. So 「こむ」 is when a place fills up with people.",
+    why: "「こむ」 is a native Japanese verb that doesn't split into pieces, and its core idea is lots of things packed into one space. Its twin, 「込む|こむ」, with the same sound, is going deep into something. Words built from it: 「人込み|ひとごみ」, a crowd, is 「ひと」 plus 「こむ」, and 「落ち込む|おちこむ」, to feel down, is 「おちる」 plus 「こむ」. So 「こむ」 is getting crowded.",
     ja: "{朝|あさ}の{電車|でんしゃ}は[混んでいます|こんでいます|こむ]。",
     en: "The morning trains are crowded." },
   "たからくじにあたる|宝くじに当たる": {
@@ -3324,7 +3324,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "コーヒーを[いれましょうか||いれる]。",
     en: "Shall I make some coffee?" },
   "うまれる|生まれる": {
-    why: "「うまれる」 is a native Japanese verb. It's the partner of 「うむ」, to give birth. 「うむ」 is the mother giving birth, and 「うまれる」 is the baby being born. So 「うまれる」 is coming into the world, or something new coming into being.",
+    why: "「うまれる」 is a native Japanese verb that doesn't split into pieces, and its core idea is coming into the world. Its partner is 「うむ」, to give birth. 「うむ」 is the mother, and 「うまれる」 is the baby. Its noun form is 「生まれ|うまれ」, where you were born. So 「うまれる」 means to be born.",
     ja: "わたしは{東京|とうきょう}で[生まれました|うまれました|うまれる]。",
     en: "I was born in Tokyo." },
   "かぎをかける|鍵をかける": {
@@ -3332,11 +3332,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "ドアに[鍵をかけました|かぎをかけました|かぎをかける]。",
     en: "I locked the door." },
   "たりる|足りる": {
-    why: "「たりる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is reaching the amount you need. You'll hear it most as 「たりない」, not enough. So 「たりる」 says what you have is enough.",
+    why: "「たりる」 is a native Japanese verb that doesn't split into pieces, and its core idea is reaching the amount you need. Its partner is 「足す|たす」, to add. You hear it most as 「たりない」, not enough. So 「たりる」 means to be enough.",
     ja: "{お金|おかね}が[足りません|たりません|たりる]。",
     en: "I don't have enough money." },
   "なれる|慣れる": {
-    why: "「なれる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is becoming familiar with something by doing it again and again, until it feels normal. So 「なれる」 is when something new stops feeling new.",
+    why: "「なれる」 is a native Japanese verb that doesn't split into pieces, and its core idea is becoming familiar with something by doing it again and again. The classic textbook example is 「日本の生活になれる|にほんのせいかつになれる」, getting used to life in Japan. So 「なれる」 means to get used to something.",
     ja: "{日本|にほん}の{生活|せいかつ}に[慣れました|なれました|なれる]。",
     en: "I've gotten used to life in Japan." },
   "おいのりする|お祈りする": {
@@ -3356,7 +3356,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "ふたりは[離婚しました|りこんしました|りこんする]。",
     en: "The two of them got divorced." },
   "ずいぶん|": {
-    why: "「ずいぶん」 works as a single word, so it's easiest to hold it as a whole. Its one core idea is more than you'd expect: quite a lot, considerably. 「ずいぶんさむい」 is surprisingly cold. So 「ずいぶん」 adds a note of surprise at how much.",
+    why: "「ずいぶん」 is a Japanese word that works as a single whole, and its core idea is more than you'd expect. 「ずいぶんさむい」 is quite cold, and 「ずいぶんじょうず」 is really good. So 「ずいぶん」 means very, considerably.",
     ja: "{今日|きょう}は[ずいぶん]{寒い|さむい}ですね。",
     en: "It's quite cold today, isn't it?" },
   "たとえば|例えば": {
@@ -3372,11 +3372,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{天気予報|てんきよほう}[によると]、{明日|あした}は{雨|あめ}だそうです。",
     en: "According to the weather forecast, it will rain tomorrow." },
   "まえ|前": {
-    why: "「まえ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is what comes first, in front. That works for space, in front of a building, and for time, before an event. So 「まえ」 is whatever comes ahead.",
+    why: "「まえ」 is a native Japanese word that doesn't split into pieces, and its core idea is what comes first, in front. Words built from it: 「このまえ」, the other day, is 「この」 plus 「まえ」. The classic textbook example is 「ねるまえに」, before going to bed. So 「まえ」 is in front in space, and before in time.",
     ja: "{寝る|ねる}[前|まえ]に{歯|は}をみがきます。",
     en: "I brush my teeth before I go to bed." },
   "やっぱり|": {
-    why: "「やっぱり」 is a native Japanese word that works as a whole. Its one core idea is things turning out the way you thought. It can also mean changing your mind back to your first choice. So 「やっぱり」 says as expected, or after all.",
+    why: "「やっぱり」 is a native Japanese word that works as a whole, and its core idea is things turning out the way you thought. Its plainer form is 「やはり」. It can also mean changing your mind back. So 「やっぱり」 means after all, just as expected.",
     ja: "[やっぱり]すしがいちばんおいしいです。",
     en: "Sushi really is the tastiest, after all." },
   "〜かな|": {
@@ -3444,11 +3444,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[携帯|けいたい]を{家|いえ}にわすれました。",
     en: "I left my cell phone at home." },
   "さくら|桜": {
-    why: "「さくら」 is a native Japanese word, so it doesn't split into pieces. It names both the cherry tree and its pale pink blossoms. So 「さくら」 is the cherry tree and its flowers, which bloom for a short time each spring.",
+    why: "「さくら」 is a native Japanese word that doesn't split into pieces, and its core idea is the cherry tree and its pale pink blossoms. Words built from it: 「さくらんぼ」, cherries, the fruit. So 「さくら」 is the cherry tree in bloom.",
     ja: "{四月|しがつ}に[桜|さくら]がさきます。",
     en: "The cherry blossoms bloom in April." },
   "むし|虫": {
-    why: "「むし」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a small creeping or flying creature. That covers insects, bugs and worms. It's in 「なきむし」, a crybaby, a \"crying bug\". So 「むし」 is any little bug.",
+    why: "「むし」 is a native Japanese word that doesn't split into pieces, and its core idea is a small creeping or flying creature. Words built from it: 「虫歯|むしば」, a cavity, is 「むし」 plus 「は」, tooth, and 「泣き虫|なきむし」, a crybaby, is 「なく」, to cry, plus 「むし」. So 「むし」 is a bug or insect.",
     ja: "{部屋|へや}に[虫|むし]がいます！",
     en: "There's a bug in the room!" },
   "やちん|家賃": {
@@ -3456,7 +3456,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{毎月|まいつき}[家賃|やちん]をはらいます。",
     en: "I pay rent every month." },
   "そと|外": {
-    why: "「そと」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the side beyond a boundary. It's the opposite of 「中|なか」, inside. So 「そと」 is anywhere past the wall or the door: outside, outdoors.",
+    why: "「そと」 is a native Japanese word that doesn't split into pieces, and its core idea is the side beyond a boundary. Outside the house, outside the window, and outside the group are all 「そと」. So 「そと」 means outside.",
     ja: "{子供|こども}たちは[外|そと]であそんでいます。",
     en: "The children are playing outside." },
   "ゆうがた|夕方": {
@@ -3464,15 +3464,15 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[夕方|ゆうがた]{雨|あめ}がふりました。",
     en: "It rained in the evening." },
   "あかるい|明るい": {
-    why: "「あかるい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is being full of light. That covers a bright room and also a cheerful, sunny person. So 「あかるい」 is filled with light, whether a place or a personality.",
+    why: "「あかるい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is being full of light. Its noun form is 「明かり|あかり」, a light or lamp. It covers a bright room and also a cheerful person. So 「あかるい」 means bright.",
     ja: "この{部屋|へや}は[明るい|あかるい]です。",
     en: "This room is bright." },
   "くらい|暗い": {
-    why: "「くらい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is lacking light. That covers a dark room and also a gloomy mood or person. So 「くらい」 is when light is missing, in a place or in someone's spirits.",
+    why: "「くらい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is lacking light. It covers a dark room and also a gloomy mood or person. So 「くらい」 means dark.",
     ja: "{外|そと}はもう[暗い|くらい]です。",
     en: "It's already dark outside." },
   "はずかしい|恥ずかしい": {
-    why: "「はずかしい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is feeling exposed in front of others. That covers embarrassment, shyness and shame. So 「はずかしい」 is that hot faced feeling when you wish nobody were watching.",
+    why: "「はずかしい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is feeling exposed in front of others. Words built from it: 「恥ずかしがり屋|はずかしがりや」, a shy person, is 「はずかしい」 plus 「がる」, to show a feeling, plus 「や」, a person who does it. So 「はずかしい」 is embarrassed, or embarrassing.",
     ja: "{人|ひと}のまえでうたうのは[恥ずかしい|はずかしい]です。",
     en: "Singing in front of people is embarrassing." },
   "たいせつ|大切": {
@@ -3488,23 +3488,23 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{一日|いちにち}でぜんぶよむのは[無理|むり]です。",
     en: "It's impossible to read it all in one day." },
   "あく|開く": {
-    why: "「あく」 is a native Japanese verb, so it doesn't split into pieces. It's the partner of 「開ける|あける」, to open something. 「あける」 is someone opening it, and 「あく」 is the thing opening by itself. So 「あく」 is when a door, a window or a store opens.",
+    why: "「あく」 is a native Japanese verb that doesn't split into pieces, and its core idea is a space opening up. Its twin, 「空く|あく」, with the same sound, is a seat or room becoming free. Its partner is 「開ける|あける」, to open something. 「あける」 is someone opening it, and 「あく」 is it opening. So 「あく」 means something opens.",
     ja: "みせは{十時|じゅうじ}に[開きます|あきます|あく]。",
     en: "The store opens at ten o'clock." },
   "しまる|閉まる": {
-    why: "「しまる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is something becoming shut on its own: a door closes, a shop closes for the night. It pairs with 「しめる」, to close something yourself. So 「しまる」 is the closing that just happens, with no one named as doing it.",
+    why: "「しまる」 is a native Japanese verb that doesn't split into pieces, and its core idea is something becoming shut. Its partner is 「閉める|しめる」, to close something. 「しめる」 is someone closing it, and 「しまる」 is it closing, like a shop at night. So 「しまる」 means something closes.",
     ja: "ぎんこうは{三時|さんじ}に[閉まります|しまります|しまる]。",
     en: "The bank closes at three." },
   "あやまる|謝る": {
-    why: "「あやまる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is owning up to something you did wrong and asking to be forgiven, whether it's a small slip or a big mistake. So 「あやまる」 is the act of saying sorry, the action behind 「すみません」 and 「ごめんなさい」.",
+    why: "「あやまる」 is a native Japanese verb that doesn't split into pieces, and its core idea is owning up to something you did wrong and asking to be forgiven. Saying 「ごめんなさい」 is the simplest way to 「あやまる」. So 「あやまる」 means to apologize.",
     ja: "{母|はは}に[謝りました|あやまりました|あやまる]。",
     en: "I apologized to my mother." },
   "おす|押す": {
-    why: "「おす」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is putting pressure on something to move it away from you: pushing a door open, pressing a button. It's the opposite of 「ひく」, to pull. So 「おす」 is any push or press, from a doorbell to a heavy cart.",
+    why: "「おす」 is a native Japanese verb that doesn't split into pieces, and its core idea is putting pressure on something to move it away from you. Words built from it: 「押し入れ|おしいれ」, a closet, is 「おす」 plus 「いれる」, to put in, a place you push things into. So 「おす」 is pushing or pressing, like a button.",
     ja: "このボタンを[押して|おして|おす]ください。",
     en: "Please press this button." },
   "おとす|落とす": {
-    why: "「おとす」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is making something fall: dropping your wallet, letting a cup slip out of your hands. It pairs with 「おちる」, which is when something falls on its own. So 「おとす」 is the version where you cause the fall, often by accident.",
+    why: "「おとす」 is a native Japanese verb that doesn't split into pieces, and its core idea is making something fall. Its partner is 「落ちる|おちる」, to fall by itself. Words built from it: 「落とし物|おとしもの」, a lost item, is 「おとす」 plus 「もの」, thing. So 「おとす」 is dropping something, or losing it.",
     ja: "さいふを[落としました|おとしました|おとす]。",
     en: "I dropped my wallet." },
   "おゆがわく|お湯が沸く": {
@@ -3512,35 +3512,35 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[お湯が沸きました|おゆがわきました|おゆがわく]よ。",
     en: "The water has boiled." },
   "ころぶ|転ぶ": {
-    why: "「ころぶ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is losing your footing and tumbling over: tripping on a step, slipping on ice. It's about a person or animal going down, not an object dropping. So 「ころぶ」 is what happens when you trip and end up on the ground.",
+    why: "「ころぶ」 is a native Japanese verb that doesn't split into pieces, and its core idea is a person or animal losing their footing and tumbling to the ground, like tripping on a step or slipping on ice. It's about you going down, not an object dropping. So 「ころぶ」 is tripping and ending up on the ground.",
     ja: "{雪|ゆき}の{日|ひ}に[転びました|ころびました|ころぶ]。",
     en: "I fell down on a snowy day." },
   "こわす|壊す": {
-    why: "「こわす」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is breaking something so it no longer works: a toy, a computer, even your health, as in 「おなかをこわす」, to upset your stomach. It pairs with 「こわれる」, to break on its own. So 「こわす」 is the version where you do the breaking.",
+    why: "「こわす」 is a native Japanese verb that doesn't split into pieces, and its core idea is breaking something so it stops working, like a toy or a computer. Its partner is 「壊れる|こわれる」, when something breaks by itself. It even reaches your body, as in 「おなかをこわす」, to upset your stomach. So 「こわす」 is the breaking you do to something.",
     ja: "おとうとがカメラを[壊しました|こわしました|こわす]。",
     en: "My little brother broke the camera." },
   "さく|咲く": {
-    why: "「さく」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is a flower opening up: buds unfolding into full blossoms. The flower itself is the one doing it, as in 「はながさく」, the flowers bloom. So 「さく」 is the moment a flower opens.",
+    why: "「さく」 is a native Japanese verb that doesn't split into pieces, and its core idea is a flower opening up from a bud. The flower does it by itself, as in 「花が咲く|はながさく」, the flowers bloom. So 「さく」 is the moment a flower opens into full blossom.",
     ja: "にわに{花|はな}が[咲いています|さいています|さく]。",
     en: "Flowers are blooming in the garden." },
   "たすかる|助かる": {
-    why: "「たすかる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is getting out of a tough spot thanks to someone or something. It pairs with 「たすける」, to help or rescue someone. People also say 「たすかります」 when help makes things easier. So 「たすかる」 is being helped, from being saved from danger to a simple thank you.",
+    why: "「たすかる」 is a native Japanese verb that doesn't split into pieces, and its core idea is being rescued or helped out of a tough spot. Its partner is 「助ける|たすける」, to help or rescue someone. That's why people say 「たすかります」 when someone's help makes things easier. So 「たすかる」 is being on the receiving end of help, from being saved to a simple thank you.",
     ja: "てつだってくれて、[助かりました|たすかりました|たすかる]。",
     en: "Thanks for helping me, it was a big help." },
   "たのむ|頼む": {
-    why: "「たのむ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is relying on someone and asking them to do something for you: a favor from a friend, or food from a waiter. So 「たのむ」 is putting your request in someone else's hands.",
+    why: "「たのむ」 is a native Japanese verb that doesn't split into pieces, and its core idea is relying on someone and asking them to do something for you, like a favor from a friend or food from a waiter. Its noun form, 「頼み|たのみ」, is a request or a favor. So 「たのむ」 is putting your request in someone else's hands.",
     ja: "{母|はは}にりょうりを[頼みました|たのみました|たのむ]。",
     en: "I asked my mother to cook." },
   "つく|": {
-    why: "「つく」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea here is something coming on: a light, a TV or an air conditioner switching on. It pairs with 「つける」, to turn something on yourself. So 「でんきがつく」 means the light comes on, and 「つく」 is the turning on that just happens.",
+    why: "「つく」 is a native Japanese verb that doesn't split into pieces, and its core idea is something coming on, like a light or a TV. It's really the same word as 「付く|つく」, to get attached, as in 「火がつく|ひがつく」, a fire catches. Its partner is 「つける」, to turn something on yourself. So 「でんきがつく」 means the light comes on, and 「つく」 is the turning on that just happens.",
     ja: "{電気|でんき}が[つきました|つきました|つく]。",
     en: "The light came on." },
   "よごす|汚す": {
-    why: "「よごす」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is making something dirty: spilling food on your shirt, tracking mud across the floor. It pairs with 「よごれる」, to get dirty. So 「よごす」 is the version where you're the one who makes the mess.",
+    why: "「よごす」 is a native Japanese verb that doesn't split into pieces, and its core idea is making something dirty, like spilling food on your shirt or tracking mud across the floor. Its partner is 「汚れる|よごれる」, to get dirty. So 「よごす」 is the version where you're the one who makes the mess.",
     ja: "シャツを[汚しました|よごしました|よごす]。",
     en: "I got my shirt dirty." },
   "おちる|落ちる": {
-    why: "「おちる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is falling down from a higher place: a cup falling off a table, leaves falling from a tree. It also covers failing, as in 「しけんにおちる」, to fail an exam. So 「おちる」 is something dropping on its own, or dropping out of a test.",
+    why: "「おちる」 is a native Japanese verb that doesn't split into pieces, and its core idea is dropping down from a higher place, like a cup falling off a table or leaves falling from a tree. Its partner is 「落とす|おとす」, to drop something yourself. It also covers failing, as in 「試験に落ちる|しけんにおちる」, to fail an exam. So 「おちる」 is something dropping on its own, or dropping out of a test.",
     ja: "{木|き}からりんごが[落ちました|おちました|おちる]。",
     en: "An apple fell from the tree." },
   "かたづける|片付ける": {
@@ -3548,19 +3548,19 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{部屋|へや}を[片付けて|かたづけて|かたづける]ください。",
     en: "Please tidy up your room." },
   "かんがえる|考える": {
-    why: "「かんがえる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is turning something over in your mind: thinking about a problem, considering a plan. Its noun 「かんがえ」 means an idea or an opinion. So 「かんがえる」 is thinking that takes some effort, not just a passing thought.",
+    why: "「かんがえる」 is a native Japanese verb that doesn't split into pieces, and its core idea is turning something over in your mind, like thinking through a problem or considering a plan. 「考え方|かんがえかた」 is built from it, 「かんがえる」 plus 「かた」, way, so a way of thinking. Its noun form, 「考え|かんがえ」, is an idea or opinion. So 「かんがえる」 is thinking that takes some effort.",
     ja: "{明日|あした}のことを[考えています|かんがえています|かんがえる]。",
     en: "I'm thinking about tomorrow." },
   "きえる|消える": {
-    why: "「きえる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is going out or disappearing: a light going off, a fire dying, a person vanishing from sight. It pairs with 「けす」, to turn off or erase. So 「きえる」 is when something goes off or disappears by itself.",
+    why: "「きえる」 is a native Japanese verb that doesn't split into pieces, and its core idea is going out or disappearing, like a light going off or a fire dying. Its partner is 「消す|けす」, to turn off or erase, which you know from 「けしゴム」, an eraser, 「けす」 plus rubber. So 「きえる」 is when something goes off or vanishes by itself.",
     ja: "{電気|でんき}が[消えました|きえました|きえる]。",
     en: "The light went off." },
   "こわれる|壊れる": {
-    why: "「こわれる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is something breaking so it stops working: a phone, a chair, a washing machine. It pairs with 「こわす」, to break something. So 「こわれる」 is the version where the thing just breaks, with no one named as breaking it.",
+    why: "「こわれる」 is a native Japanese verb that doesn't split into pieces, and its core idea is something breaking so it stops working, like a phone, a chair or a washing machine. Its partner is 「壊す|こわす」, to break something yourself. So 「こわれる」 is the thing just breaking, with no one named as breaking it.",
     ja: "パソコンが[壊れました|こわれました|こわれる]。",
     en: "My computer broke." },
   "よごれる|汚れる": {
-    why: "「よごれる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is something getting dirty: clothes, a room, even the air or a river. It pairs with 「よごす」, to make something dirty. So 「よごれる」 is the dirt that just happens, without saying who caused it.",
+    why: "「よごれる」 is a native Japanese verb that doesn't split into pieces, and its core idea is something getting dirty, like clothes, a room, or even a river. Its partner is 「汚す|よごす」, to make something dirty. So 「よごれる」 is the dirt that just happens, without saying who caused it.",
     ja: "{手|て}が[汚れました|よごれました|よごれる]。",
     en: "My hands got dirty." },
   "ちゅうもんする|注文する": {
@@ -3580,7 +3580,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[本当に|ほんとうに]ありがとうございました。",
     en: "Thank you very much, really." },
   "まず|": {
-    why: "「まず」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the very first step, before anything else. It opens a sequence that often continues with 「それから」, after that. So 「まず」 starts the line: first of all.",
+    why: "「まず」 is a native Japanese word that doesn't split into pieces, and its core idea is the very first step, before anything else. It opens a sequence that often goes on with 「それから」, after that, as in first wash your hands, then eat. So 「まず」 starts the line: first of all.",
     ja: "[まず]{手|て}をあらってください。",
     en: "First of all, please wash your hands." },
   "おかげで|": {
@@ -3640,11 +3640,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "この{店|みせ}にはケーキが{三|さん}[種類|しゅるい]あります。",
     en: "This shop has three kinds of cake." },
   "はなし|話": {
-    why: "「はなし」 is a native Japanese noun, the noun form of 「はなす」, to talk, a word you already know. Turning the verb into 「はなし」 makes it the thing that's said: a talk, a conversation, a story. So 「はなし」 is whatever gets talked about, from a chat to a tale.",
+    why: "「はなし」 is a native Japanese noun, the noun form of 「話す|はなす」, to talk, a word you already know. It's the thing that gets said: a talk, a conversation, a story. 「昔話|むかしばなし」 is built from it, 「むかし」, the old days, plus 「はなし」, so a folk tale. So 「はなし」 is whatever gets talked about, from a chat to a tale.",
     ja: "おじいさんの[話|はなし]はおもしろいです。",
     en: "My grandfather's stories are interesting." },
   "なやみ|悩み": {
-    why: "「なやみ」 is a native Japanese noun, the noun form of the verb 「なやむ」, to be troubled, to agonize over something. Its one core idea is a problem that stays on your mind and won't let you rest. So 「なやみ」 is a worry, the thing that keeps bothering you.",
+    why: "「なやみ」 is a native Japanese noun, the noun form of the verb 「悩む|なやむ」, to be troubled or to agonize over something. Its core idea is a problem that stays on your mind and won't let you rest. So 「なやみ」 is a worry, the thing that keeps bothering you.",
     ja: "なにか[悩み|なやみ]がありますか。",
     en: "Do you have something worrying you?" },
   "まちがい|間違い": {
@@ -3668,11 +3668,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{兄|あに}と{私|わたし}は[仲がいい|なかがいい]です。",
     en: "My older brother and I get along well." },
   "まじめ|": {
-    why: "「まじめ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is being earnest: taking things seriously and doing them properly, like a student who studies hard or a person who keeps their word. So 「まじめ」 describes someone who doesn't fool around.",
+    why: "「まじめ」 is a native Japanese word that doesn't split into pieces, and its core idea is being earnest: taking things seriously and doing them properly, like a student who studies hard or a person who keeps their word. So 「まじめ」 describes someone who doesn't fool around.",
     ja: "{田中|たなか}さんはとても[まじめ]です。",
     en: "Mr. Tanaka is very diligent." },
   "いらっしゃる|": {
-    why: "「いらっしゃる」 is a native Japanese verb, an honorific that covers going, coming and being. Its one core idea is a respected person's presence, without spelling out which way they're moving. The shop greeting 「いらっしゃいませ」 comes from this verb. So 「いらっしゃる」 is how you talk about a respected person going, coming or being somewhere.",
+    why: "「いらっしゃる」 is a native Japanese verb, an honorific that covers going, coming and being, said about someone you respect. Words built from it: the shop greeting 「いらっしゃいませ」, welcome, and the friendly 「いらっしゃい」, come on in. So 「いらっしゃる」 is how you talk about a respected person going, coming or being somewhere.",
     ja: "{先生|せんせい}は{明日|あした}{大学|だいがく}に[いらっしゃいます|いらっしゃいます|いらっしゃる]。",
     en: "The professor will come to the university tomorrow." },
   "めしあがる|召し上がる": {
@@ -3680,11 +3680,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{先生|せんせい}はなにを[召し上がりますか|めしあがりますか|めしあがる]。",
     en: "What will you have, Professor?" },
   "くださる|下さる": {
-    why: "「くださる」 is a native Japanese verb, the honorific version of 「くれる」. Its core idea is something being handed down to you from someone above you. The word 「ください」, please give me, comes from this verb. So 「くださる」 means a respected person gives something to you.",
+    why: "「くださる」 is a native Japanese verb, the honorific partner of 「くれる」, to give to me. Its core idea is something being handed down to you from someone above you. 「ください」, please give me, comes from it, and so does the classic 「〜てくださる」, a respected person kindly doing something for you. So 「くださる」 means a respected person gives something to you.",
     ja: "{先生|せんせい}が{本|ほん}を[くださいました|くださいました|くださる]。",
     en: "My teacher gave me a book." },
   "なさる|": {
-    why: "「なさる」 is a native Japanese verb, the honorific version of 「する」. Its one core idea is simply doing, said about someone you respect. The 「なさい」 in 「ごめんなさい」 comes from this verb. So 「なさる」 is the respectful way to say a person does something.",
+    why: "「なさる」 is a native Japanese verb, the honorific partner of 「する」, to do. Its core idea is simply doing, said about someone you respect. The 「なさい」 in 「ごめんなさい」 comes from it, and so does the classic command 「〜なさい」, as in 「食べなさい|たべなさい」, eat up. So 「なさる」 is the respectful way to say a person does something.",
     ja: "{部長|ぶちょう}はゴルフを[なさいます|なさいます|なさる]。",
     en: "The department manager plays golf." },
   "おやすみになる|お休みになる": {
@@ -3696,7 +3696,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "この{写真|しゃしん}を[ご覧になりましたか|ごらんになりましたか|ごらんになる]。",
     en: "Have you seen this photo?" },
   "おっしゃる|": {
-    why: "「おっしゃる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is a respected person speaking. It covers anything they say, from a remark to their own name. So 「おっしゃる」 is how you say that a teacher, a customer or a boss says something.",
+    why: "「おっしゃる」 is a native Japanese verb, the honorific partner of 「いう」, to say, and it doesn't split into pieces. Its core idea is a respected person speaking, from a remark to their own name, as in 「何とおっしゃいますか|なんとおっしゃいますか」, what is your name. So 「おっしゃる」 is how you say that a teacher, a customer or a boss says something.",
     ja: "{先生|せんせい}がそう[おっしゃいました|おっしゃいました|おっしゃる]。",
     en: "That's what the professor said." },
   "〜ていらっしゃる|": {
@@ -3704,11 +3704,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{先生|せんせい}は{本|ほん}を[読んでいらっしゃいます|よんでいらっしゃいます|〜ていらっしゃる]。",
     en: "The professor is reading a book." },
   "おこる|怒る": {
-    why: "「おこる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is anger rising up and showing: getting mad, and also scolding someone. So 「おこる」 is anger that comes out, not anger kept quietly inside.",
+    why: "「おこる」 is a native Japanese verb that doesn't split into pieces, and its core idea is anger rising up and showing: getting mad, and also scolding someone. So 「おこる」 is anger that comes out, not anger kept quietly inside.",
     ja: "{母|はは}は[怒って|おこって|おこる]います。",
     en: "My mother is angry." },
   "きまる|決まる": {
-    why: "「きまる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is something becoming settled and fixed: a date, a plan, a rule. It pairs with 「きめる」, to decide something yourself. So 「きまる」 is when a decision gets made, without saying who made it.",
+    why: "「きまる」 is a native Japanese verb that doesn't split into pieces, and its core idea is something becoming settled and fixed, like a date, a plan or a rule. Its partner is 「決める|きめる」, to decide something yourself, and its noun form, 「決まり|きまり」, is a rule, something settled. So 「きまる」 is a decision getting made, without saying who made it.",
     ja: "{旅行|りょこう}の{日|ひ}が[決まりました|きまりました|きまる]。",
     en: "The date of the trip has been decided." },
   "しりあう|知り合う": {
@@ -3716,7 +3716,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{友|とも}だちとは{大学|だいがく}で[知り合いました|しりあいました|しりあう]。",
     en: "I got to know my friend at college." },
   "よぶ|呼ぶ": {
-    why: "「よぶ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is calling out so someone comes to you: calling a name, calling a taxi, inviting a friend. It's easier to hold onto through words built from it. 「呼び出す|よびだす」 is 「よぶ」 plus 「だす」, to put out: to call someone out, or summon them. So 「よぶ」 always means getting someone to come to you.",
+    why: "「よぶ」 is a native Japanese verb that doesn't split into pieces, and its core idea is calling out so someone comes to you: calling a name, calling a taxi, inviting a friend. 「呼び出す|よびだす」 is built from it, 「よぶ」 plus 「だす」, to put out, so to call someone out or summon them. So 「よぶ」 always means getting someone to come to you.",
     ja: "パーティーに{友|とも}だちを[呼びました|よびました|よぶ]。",
     en: "I invited my friends to the party." },
   "ひっこす|引っ越す": {
@@ -3724,23 +3724,23 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{来月|らいげつ}{東京|とうきょう}に[引っ越します|ひっこします|ひっこす]。",
     en: "I'm moving to Tokyo next month." },
   "よる|寄る": {
-    why: "「よる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is drawing close to something, moving toward it. Stopping by is coming close to a place on your way somewhere else, like a shop on the way home. So 「よる」 means dropping in along the way.",
+    why: "「よる」 is a native Japanese verb that doesn't split into pieces, and its core idea is drawing close to something. Stopping by is coming close to a place on your way somewhere else. 「寄り道|よりみち」 is built from it, 「よる」 plus 「みち」, road, so a stop or a detour on the way. So 「よる」 means dropping in along the way.",
     ja: "{帰|かえ}りに{本屋|ほんや}に[寄りました|よりました|よる]。",
     en: "I stopped by a bookstore on the way home." },
   "おくれる|遅れる": {
-    why: "「おくれる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is falling behind time: being late for class, a train running behind schedule. So 「おくれる」 is arriving after the time you should have.",
+    why: "「おくれる」 is a native Japanese verb that doesn't split into pieces, and its core idea is falling behind time, like being late for class or a train running behind schedule. So 「おくれる」 is arriving after the time you should have.",
     ja: "{電車|でんしゃ}が[遅れました|おくれました|おくれる]。",
     en: "The train was late." },
   "かける|": {
-    why: "「かける」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is putting something onto something else so it rests there: hanging a coat, putting on glasses, making a phone call. Sitting down is resting your body on a chair. So 「いすにかける」 means to sit down, setting yourself on the seat.",
+    why: "「かける」 is a native Japanese verb that doesn't split into pieces, and its core idea is putting something onto something else so it rests there, like hanging a coat or putting on glasses. Sitting down is resting yourself on a seat, as in 「いすにかける」. 「出かける|でかける」, to go out, is built from it, 「でる」 plus 「かける」. So 「かける」 here is setting yourself down on a chair.",
     ja: "どうぞ、いすに[かけて|かけて|かける]ください。",
     en: "Please have a seat on the chair." },
   "もてる|": {
-    why: "「もてる」 is a native Japanese verb related to 「もつ」, to hold. Its one core idea is being well received, holding other people's attention. Mostly it's about romance: someone who 「もてる」 has lots of admirers. So 「もてる」 means being popular, especially in love.",
+    why: "「もてる」 is a native Japanese verb that comes from 「もつ」, to hold. It's the can-hold form of 「もつ」, and its core idea is being able to hold other people's attention. Mostly it's about romance: someone who 「もてる」 has lots of admirers. So 「もてる」 means being popular, especially in love.",
     ja: "{兄|あに}は{女|おんな}の{人|ひと}に[もてます|もてます|もてる]。",
     en: "My older brother is popular with women." },
   "はれる|晴れる": {
-    why: "「はれる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is clearing up: the clouds go away and the sky opens. Its noun 「はれ」 is sunny weather, a word you know. So 「はれる」 is the sky clearing into sunshine.",
+    why: "「はれる」 is a native Japanese verb that doesn't split into pieces, and its core idea is clearing up: the clouds go away and the sky opens. Its noun form, 「晴れ|はれ」, is sunny weather, a word you already know. So 「はれる」 is the sky clearing into sunshine.",
     ja: "{明日|あした}は[晴れる|はれる]でしょう。",
     en: "It will probably be sunny tomorrow." },
   "ごちそうする|": {
@@ -3760,7 +3760,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{先生|せんせい}と{将来|しょうらい}の[話をしました|はなしをしました|はなしをする]。",
     en: "I had a talk with my teacher about my future." },
   "おととい|": {
-    why: "「おととい」 is a native Japanese word. The 「おと」 at the front means one step further back, so it's the day one step past 「きのう」, yesterday. So 「おととい」 is two days back: the day before yesterday.",
+    why: "「おととい」 is a native Japanese word, and its core idea is the day one step further back than 「きのう」, yesterday. The same front part shows up in 「おととし」, the year before last, one step further back than last year. So 「おととい」 is two days back: the day before yesterday.",
     ja: "[おととい]{友|とも}だちと{映画|えいが}をみました。",
     en: "I saw a movie with a friend the day before yesterday." },
   "まいあさ|毎朝": {
@@ -3772,7 +3772,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{朝|あさ}ねぼうしました。[それで]{学校|がっこう}に{遅|おく}れました。",
     en: "I overslept. So I was late for school." },
   "なぜ|": {
-    why: "「なぜ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is asking for the reason behind something. Its answer usually comes with 「から」, because. So 「なぜ」 is the question word for why.",
+    why: "「なぜ」 is a native Japanese word that doesn't split into pieces, and its core idea is asking for the reason behind something. Its answer usually comes back with 「から」, because. So 「なぜ」 is the question word for why.",
     ja: "[なぜ]{日本語|にほんご}をべんきょうしていますか。",
     en: "Why are you studying Japanese?" },
   "ほんとうは|本当は": {
@@ -3808,7 +3808,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "わたしの[趣味|しゅみ]は{写真|しゃしん}をとることです。",
     en: "My hobby is taking photos." },
   "つき|月": {
-    why: "「つき」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the moon, and from there the span of time the moon takes to go round, a month, as in 「ひとつき」, one month. So 「つき」 means the moon in the sky, and the month it measures.",
+    why: "「つき」 is a native Japanese word that doesn't split into pieces, and its core idea is the moon. From there it also means the time the moon takes to go round, a month. 「ひとつき」 is built from it, 「ひと」, one, plus 「つき」, so one month. So 「つき」 means the moon in the sky, and the month it measures.",
     ja: "こんやは[月|つき]がとてもきれいですね。",
     en: "The moon is really beautiful tonight, isn't it?" },
   "うちゅうじん|宇宙人": {
@@ -3864,23 +3864,23 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{次|つぎ}の[信号|しんごう]を{右|みぎ}に{曲がって|まがって}ください。",
     en: "Please turn right at the next traffic light." },
   "かど|角": {
-    why: "「かど」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the point where two edges or two roads meet: the corner of a table, the corner of a street. So 「かど」 is the corner, the spot where you 「まがる」, turn.",
+    why: "「かど」 is a native Japanese word that doesn't split into pieces, and its core idea is the point where two edges or two roads meet, like the corner of a table or of a street. 「曲がり角|まがりかど」 is built from it, 「まがる」, to turn, plus 「かど」, so a corner where you turn. So 「かど」 is the corner, the spot where you turn.",
     ja: "その[角|かど]を{左|ひだり}に{曲がって|まがって}ください。",
     en: "Please turn left at that corner." },
   "じ|字": {
-    why: "「じ」 is a borrowed Chinese piece, so it's just one piece. Its one core idea is a written mark that stands for sound or meaning: a letter or a character. It also means handwriting, as in 「じがきれい」, having nice handwriting. So 「じ」 is any written character.",
+    why: "「じ」 is one borrowed Chinese piece, so it doesn't split further, and its core idea is a written mark, a letter or a character. 「ローマ字|ローマじ」 is built from it, Rome plus 「じ」, so the Roman alphabet. It also means handwriting, as in 「字がきれい|じがきれい」, having nice handwriting. So 「じ」 is any written character.",
     ja: "{先生|せんせい}は[字|じ]がきれいですね。",
     en: "Our teacher has beautiful handwriting, doesn't she?" },
   "おと|音": {
-    why: "「おと」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is sound made by things: a bell ringing, rain on the roof, a car going by. So 「おと」 is any sound you hear that comes from things around you.",
+    why: "「おと」 is a native Japanese word that doesn't split into pieces, and its core idea is sound made by things, like a bell ringing or rain on the roof. 「足音|あしおと」 is built from it, 「あし」, foot, plus 「おと」, so footsteps. So 「おと」 is any sound that comes from the things around you.",
     ja: "{隣|となり}の{部屋|へや}から{変|へん}な[音|おと]がします。",
     en: "There's a strange sound coming from the room next door." },
   "おもい|重い": {
-    why: "「おもい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is weight pressing down: a heavy bag, a serious illness, a heavy mood. So 「おもい」 is anything that weighs you down.",
+    why: "「おもい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is weight pressing down: a heavy bag, a serious illness, a heavy mood. Its noun form, 「重さ|おもさ」, is weight. So 「おもい」 is anything that weighs you down.",
     ja: "このかばんはとても[重い|おもい]です。",
     en: "This bag is very heavy." },
   "かるい|軽い": {
-    why: "「かるい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is having little weight or burden: a light bag, a light meal, a mild cold. So 「かるい」 is anything easy to carry.",
+    why: "「かるい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is having little weight or burden: a light bag, a light meal, a mild cold. So 「かるい」 is anything that's easy to carry.",
     ja: "このパソコンは[軽くて|かるくて|かるい]{便利|べんり}です。",
     en: "This computer is light and convenient." },
   "ふしぎ|不思議": {
@@ -3888,27 +3888,27 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "きのう[不思議|ふしぎ]な{夢|ゆめ}を{見ました|みました}。",
     en: "I had a strange dream yesterday." },
   "おる|": {
-    why: "「おる」 is a native Japanese verb, the extra modest version of 「いる」. Its one core idea is simply being there, said humbly about yourself or your own side. You hear it often as 「おります」. So 「おる」 lowers yourself as you say \"I am here\".",
+    why: "「おる」 is a native Japanese verb, the extra modest partner of 「いる」, to be. Its core idea is simply being there, said humbly about yourself or your own side. You hear it as 「おります」, and in the classic 「〜ております」, a humble 「〜ている」, as in 「待っております|まっております」, I am waiting. So 「おる」 lowers yourself as you say I am here.",
     ja: "あしたは{一日|いちにち}{家|いえ}に[おります|おります|おる]。",
     en: "I will be at home all day tomorrow." },
   "まいる|参る": {
-    why: "「まいる」 is a native Japanese verb, the extra modest version of 「いく」 and 「くる」. Its one core idea is going toward a place or person of higher rank, lowering yourself as you approach. So 「まいる」 is the modest way to say I go or I come.",
+    why: "「まいる」 is a native Japanese verb, the extra modest partner of 「いく」 and 「くる」, and it doesn't split into pieces. Its core idea is going toward a place or person of higher rank, lowering yourself as you approach. You hear it as 「まいります」. So 「まいる」 is the modest way to say I go or I come.",
     ja: "あしたの{午後|ごご}、そちらに[参ります|まいります|まいる]。",
     en: "I will come to your place tomorrow afternoon." },
   "もうす|申す": {
-    why: "「もうす」 is a native Japanese verb, the extra modest version of 「いう」. Its one core idea is saying something humbly, upward to someone above you. You hear it in 「もうしわけありません」 and in introducing yourself with 「ともうします」. So 「もうす」 is the modest way to say I say, or I am called.",
+    why: "「もうす」 is a native Japanese verb, the extra modest partner of 「いう」, to say. Its core idea is saying something humbly, upward to someone above you. It's inside 「申し訳ありません|もうしわけありません」, I'm very sorry, and in the classic self-introduction 「〜と申します|〜ともうします」, I am called. So 「もうす」 is the modest way to say I say, or I am called.",
     ja: "はじめまして。スミスと[申します|もうします|もうす]。",
     en: "Nice to meet you. My name is Smith." },
   "いたす|致す": {
-    why: "「いたす」 is a native Japanese verb, the extra modest version of 「する」. Its one core idea is carrying something through for the other person, with yourself lowered. You hear it in 「よろしくおねがいいたします」. So 「いたす」 is the humble way to say I do.",
+    why: "「いたす」 is a native Japanese verb, the extra modest partner of 「する」, to do. Its core idea is carrying something out for the other person, with yourself lowered. You hear it in 「よろしくおねがいいたします」, and in the classic 「お持ちいたします|おもちいたします」, let me carry that for you. So 「いたす」 is the humble way to say I do.",
     ja: "あとでお{電話|でんわ}[いたします|いたします|いたす]。",
     en: "I will call you later." },
   "いただく|頂く": {
-    why: "「いただく」 is a native Japanese verb. Its core idea is receiving something by raising it above your head, as you would with a gift from someone above you. 「いただきます」 before a meal comes from this verb. So 「いただく」 is the humble way to say you receive something, or that you eat or drink.",
+    why: "「いただく」 is a native Japanese verb, and its core idea is receiving something by raising it above your head, as you would a gift from someone above you. Its noun twin, 「頂|いただき」, means the top, like the peak of a mountain. 「いただきます」 before a meal comes from this verb. So 「いただく」 is the humble way to say you receive something, or that you eat or drink.",
     ja: "{先生|せんせい}に{本|ほん}を[いただきました|いただきました|いただく]。",
     en: "I received a book from my teacher." },
   "ござる|": {
-    why: "「ござる」 is a native Japanese verb, the extra modest version of 「ある」. You know it from 「ありがとうございます」, where 「ございます」 is its polite form. Its one core idea is simply existing, said with deep courtesy. So 「ござる」 is the most polite way to say something is there.",
+    why: "「ござる」 is a native Japanese verb, the extra modest partner of 「ある」, to exist. Its core idea is simply being there, said with deep courtesy. You know it from 「ございます」, its polite form, as in 「ありがとうございます」 and 「おはようございます」. So 「ござる」 is the most polite way to say something is there.",
     ja: "トイレは{二階|にかい}に[ございます|ございます|ござる]。",
     en: "The restroom is on the second floor." },
   "〜ておる|": {
@@ -3920,15 +3920,15 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "こちらが{新しい|あたらしい}{商品|しょうひん}[でございます|でございます|〜でござる]。",
     en: "This is our new product." },
   "うかがう|伺う": {
-    why: "「うかがう」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is carefully checking in with someone above you: going to see them at their home, or asking them about something. So 「うかがう」 covers both humbly visiting and humbly asking.",
+    why: "「うかがう」 is a native Japanese verb that doesn't split into pieces, and its core idea is carefully checking in with someone above you: going to see them at their home, or asking them about something. So 「うかがう」 covers both humbly visiting and humbly asking.",
     ja: "{明日|あした}、{先生|せんせい}の{研究室|けんきゅうしつ}に[伺います|うかがいます|うかがう]。",
     en: "I will come to your office tomorrow, professor." },
   "まがる|曲がる": {
-    why: "「まがる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is bending, changing direction: a road curving, a line bending, and turning at a corner, as in 「みぎにまがる」, to turn right. So 「まがる」 is any bend or turn.",
+    why: "「まがる」 is a native Japanese verb that doesn't split into pieces, and its core idea is bending and changing direction, like a road curving, or turning at a corner, as in 「右に曲がる|みぎにまがる」, to turn right. 「曲がり角|まがりかど」 is built from it, 「まがる」 plus 「かど」, corner. Its partner, 「曲げる|まげる」, is to bend something yourself. So 「まがる」 is any bend or turn.",
     ja: "つぎの{角|かど}を{右|みぎ}に[曲がって|まがって|まがる]ください。",
     en: "Please turn right at the next corner." },
   "もどる|戻る": {
-    why: "「もどる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is going back to where you were before: back home, back to your seat, back to normal. So 「もどる」 is returning to your starting point.",
+    why: "「もどる」 is a native Japanese verb that doesn't split into pieces, and its core idea is going back to where you were before: back home, back to your seat, back to normal. Its partner, 「戻す|もどす」, is putting something back yourself. So 「もどる」 is returning to your starting point.",
     ja: "{山田|やまだ}は{三時|さんじ}に[戻ります|もどります|もどる]。",
     en: "Yamada will be back at three." },
   "さしあげる|差し上げる": {
@@ -3936,11 +3936,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{先生|せんせい}に{花|はな}を[差し上げました|さしあげました|さしあげる]。",
     en: "I gave my teacher some flowers." },
   "きこえる|聞こえる": {
-    why: "「きこえる」 is a native Japanese verb related to 「きく」, to listen. Where 「きく」 is listening on purpose, 「きこえる」 is sound reaching your ears on its own. So 「きこえる」 means something can be heard.",
+    why: "「きこえる」 is a native Japanese verb that's partner to 「きく」, to listen. Where 「きく」 is listening on purpose, 「きこえる」 is sound reaching your ears on its own, just as 「みえる」 is something coming into view, next to 「みる」, to look. So 「きこえる」 means something can be heard.",
     ja: "{電車|でんしゃ}の{音|おと}が[聞こえます|きこえます|きこえる]。",
     en: "I can hear the sound of the train." },
   "つたえる|伝える": {
-    why: "「つたえる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is passing something along from one person to another: a message, a feeling, news. You saw it in 「よろしくおつたえください」. So 「つたえる」 is carrying words across to someone else.",
+    why: "「つたえる」 is a native Japanese verb that doesn't split into pieces, and its core idea is passing something along from one person to another: a message, a feeling, news. Its partner, 「伝わる|つたわる」, is when something gets passed along by itself. You saw it in 「よろしくお伝えください|よろしくおつたえください」, please give them my regards. So 「つたえる」 is carrying words across to someone else.",
     ja: "{田中|たなか}さんに、{電話|でんわ}があったと[伝えて|つたえて|つたえる]ください。",
     en: "Please tell Mr. Tanaka that there was a phone call." },
   "またせる|待たせる": {
@@ -3948,7 +3948,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{友だち|ともだち}を{三十分|さんじゅっぷん}も[待たせて|またせて|またせる]しまいました。",
     en: "I kept my friend waiting for thirty whole minutes." },
   "つづける|続ける": {
-    why: "「つづける」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is keeping something going without stopping: studying, working, walking. It pairs with 「つづく」, when something continues on its own. So 「つづける」 is keeping something going yourself.",
+    why: "「つづける」 is a native Japanese verb that doesn't split into pieces, and its core idea is keeping something going without stopping: studying, working, walking. Its partner, 「続く|つづく」, is when something goes on by itself, like rain that keeps falling. So 「つづける」 is keeping something going yourself.",
     ja: "{日本語|にほんご}の{勉強|べんきょう}を[続けたい|つづけたい|つづける]です。",
     en: "I want to keep studying Japanese." },
   "こうかんする|交換する": {
@@ -3976,7 +3976,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "ねこ[みたいな|みたいな|〜みたいな]{犬|いぬ}をかっています。",
     en: "I have a dog that is like a cat." },
   "また|": {
-    why: "「また」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is the same thing happening one more time. It's the 「また」 in 「またね」, see you again. So 「また」 means again.",
+    why: "「また」 is a native Japanese word that doesn't split into pieces, and its core idea is the same thing happening one more time. Phrases built from it: 「またね」, see you again, and 「また来週|またらいしゅう」, see you next week. So 「また」 means again.",
     ja: "{来週|らいしゅう}[また]{来ます|きます}。",
     en: "I'll come again next week." },
   "では|": {
@@ -4012,7 +4012,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{電車|でんしゃ}の{中|なか}で[ちかん]にあいました。",
     en: "I ran into a groper on the train." },
   "どろぼう|泥棒": {
-    why: "「どろぼう」 is a word whose origin isn't clear, so it's best taken whole. Its one core idea is someone who steals: breaking into a house, taking a bike. So 「どろぼう」 is a thief or burglar.",
+    why: "「どろぼう」 is a Japanese word whose origin isn't clear, so it's best taken whole. Its core idea is someone who steals: breaking into a house, taking a bike. You meet it in sentences like 「どろぼうにさいふをとられました」, a thief took my wallet. So 「どろぼう」 is a thief or burglar.",
     ja: "{昨日|きのう}、[泥棒|どろぼう]に{財布|さいふ}を{盗まれました|ぬすまれました}。",
     en: "Yesterday my wallet was stolen by a thief." },
   "はんにん|犯人": {
@@ -4032,7 +4032,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{結婚式|けっこんしき}で[スピーチ]をしました。",
     en: "I gave a speech at the wedding." },
   "か|蚊": {
-    why: "「か」 is a native Japanese word, just one sound, so it can't split at all. Its one core idea is the mosquito, the small biting insect that buzzes around on summer nights. So 「か」 is a mosquito, and 「かにさされる」 means to get bitten by one.",
+    why: "「か」 is a native Japanese word, just one sound, so it can't split at all. Its core idea is the mosquito, the small biting insect that buzzes around on summer nights. So 「か」 is a mosquito, and 「蚊に刺される|かにさされる」 means to get bitten by one.",
     ja: "[蚊|か]に{刺されて|さされて}、かゆいです。",
     en: "I got bitten by a mosquito and it itches." },
   "ガソリン|": {
@@ -4076,19 +4076,19 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[終電|しゅうでん]に{間に合いませんでした|まにあいませんでした}。",
     en: "I didn't make the last train." },
   "こと|事": {
-    why: "「こと」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a matter or happening, something that goes on or that you think and talk about, rather than an object you can hold. It's also inside 「仕事|しごと」, work, which is doing plus matters. So 「こと」 means the things that happen and the things on your mind.",
+    why: "「こと」 is a native Japanese word that doesn't split into pieces, and its core idea is a matter or happening, something you think and talk about rather than an object you can hold. 「仕事|しごと」, work, is built from it, doing plus matters. It's also in the classic 「〜ことがある」, having done something before, and 「〜ことができる」, being able to do it. So 「こと」 means the things that happen and the things on your mind.",
     ja: "{日本|にほん}の[事|こと]をもっと{知りたい|しりたい}です。",
     en: "I want to know more about Japan." },
   "むかし|昔": {
-    why: "「むかし」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is time that lies far behind you: the old days, years ago, back when things were different. So 「むかし」 means the past, especially the distant past you look back on.",
+    why: "「むかし」 is a native Japanese word that doesn't split into pieces, and its core idea is time that lies far behind you, the old days. 「昔話|むかしばなし」 is built from it, 「むかし」 plus 「はなし」, story, so a folk tale. So 「むかし」 means the past, especially the distant past you look back on.",
     ja: "[昔|むかし]、この{町|まち}に{大きい|おおきい}お{寺|てら}がありました。",
     en: "Long ago, there was a big temple in this town." },
   "とおい|遠い": {
-    why: "「とおい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is a big gap between you and something. That gap can be distance, like a far town, or time, like the far future. 「遠く|とおく」 is built from it and means a faraway place. So 「とおい」 always means a long way off.",
+    why: "「とおい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is a big gap between you and something. That gap can be distance, like a far town, or time, like the far future. 「遠く|とおく」 is built from it and means a faraway place. So 「とおい」 always means a long way off.",
     ja: "{家|いえ}から{駅|えき}まで[遠い|とおい]です。",
     en: "It's far from my house to the station." },
   "ひどい|": {
-    why: "「ひどい」 is a native Japanese adjective. It grew out of 「ひどう」, which means straying off the proper path. Its one core idea is something so bad it goes past what's fair or reasonable: cruel treatment, terrible weather, an awful score. So 「ひどい」 means awful, beyond the line of what should be.",
+    why: "「ひどい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is something so bad it goes past what's fair or reasonable: cruel treatment, terrible weather, an awful score. So 「ひどい」 means awful, beyond the line of what should be.",
     ja: "[ひどい]{雨|あめ}で{電車|でんしゃ}が{止まりました|とまりました}。",
     en: "The trains stopped because of the terrible rain." },
   "あんぜん|安全": {
@@ -4096,7 +4096,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{日本|にほん}は[安全|あんぜん]な{国|くに}です。",
     en: "Japan is a safe country." },
   "めちゃくちゃ|": {
-    why: "「めちゃくちゃ」 is a native Japanese expression, so it doesn't split into pieces. Its one core idea is everything thrown out of order: a messy room, a ruined plan, nonsense talk. The short form 「めちゃ」 is built from it and means wildly, extremely. So 「めちゃくちゃ」 means things have lost all order.",
+    why: "「めちゃくちゃ」 is a native Japanese expression that doesn't split into pieces, and its core idea is everything thrown out of order: a messy room, a ruined plan, nonsense talk. The short form 「めちゃ」 is built from it and means wildly or extremely. So 「めちゃくちゃ」 means things have lost all order.",
     ja: "{弟|おとうと}に{部屋|へや}を[めちゃくちゃ]にされました。",
     en: "My little brother made a total mess of my room." },
   "へん|変": {
@@ -4104,47 +4104,47 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{夜|よる}、[変|へん]な{音|おと}が{聞こえました|きこえました}。",
     en: "I heard a strange noise at night." },
   "おく|置く": {
-    why: "「おく」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is setting something down and leaving it there. That's why 「〜ておく」 means doing something and leaving it done, ready for later, as in 「ほうっておく」, to leave alone. So 「おく」 means putting something in a place and letting it stay.",
+    why: "「おく」 is a native Japanese verb that doesn't split into pieces, and its core idea is setting something down and leaving it there. That's the idea behind the classic 「〜ておく」, doing something ahead and leaving it done, as in 「買っておく|かっておく」, to buy it in advance. So 「おく」 means putting something in a place and letting it stay.",
     ja: "{机|つくえ}の{上|うえ}にかばんを[置きました|おきました|おく]。",
     en: "I put my bag on the desk." },
   "つつむ|包む": {
-    why: "「つつむ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is covering something all the way around: wrapping a present, wrapping food, fog covering a town. 「包み|つつみ」 is built from it and means a package. So 「つつむ」 means surrounding something on all sides.",
+    why: "「つつむ」 is a native Japanese verb that doesn't split into pieces, and its core idea is covering something all the way around: wrapping a present, wrapping food, fog covering a town. 「包み|つつみ」 is built from it and means a package. So 「つつむ」 means surrounding something on all sides.",
     ja: "プレゼントをきれいな{紙|かみ}で[包みました|つつみました|つつむ]。",
     en: "I wrapped the present in pretty paper." },
   "はる|貼る": {
-    why: "「はる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is making something flat cling to a surface: a stamp on an envelope, a poster on a wall, a bandage on skin. So 「はる」 means sticking or posting something flat onto something else.",
+    why: "「はる」 is a native Japanese verb that doesn't split into pieces, and its core idea is making something flat cling to a surface: a stamp on an envelope, a poster on a wall, a bandage on skin. So 「はる」 means sticking or posting something flat onto something else.",
     ja: "{封筒|ふうとう}に{切手|きって}を[貼って|はって|はる]ください。",
     en: "Please put a stamp on the envelope." },
   "やく|焼く": {
-    why: "「やく」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is putting something into fire or strong heat: grilling fish, baking bread, burning trash, even getting a suntan. 「焼き鳥|やきとり」 is built from it, grilled plus bird, so grilled chicken. So 「やく」 means letting heat or fire work on something.",
+    why: "「やく」 is a native Japanese verb that doesn't split into pieces, and its core idea is putting something into fire or strong heat: grilling fish, baking bread, burning trash. 「焼き鳥|やきとり」 is built from it, 「やく」 plus 「とり」, bird, so grilled chicken. Its partner, 「焼ける|やける」, is something getting grilled or burned. So 「やく」 means letting heat or fire work on something.",
     ja: "{母|はは}がケーキを[焼いて|やいて|やく]くれました。",
     en: "My mother baked a cake for me." },
   "ける|": {
-    why: "「ける」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is striking something with your foot: kicking a ball, kicking a door, kicking off the covers. So 「ける」 means a hit that comes from the foot.",
+    why: "「ける」 is a native Japanese verb that doesn't split into pieces, and its core idea is striking something with your foot: kicking a ball, kicking a door, kicking off the covers. So 「ける」 means a hit that comes from the foot.",
     ja: "{弟|おとうと}に{足|あし}を[けられ|けられ|ける]ました。",
     en: "My little brother kicked me in the leg." },
   "なぐる|殴る": {
-    why: "「なぐる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is hitting someone hard, usually with a fist. 「殴り合い|なぐりあい」 is built from it, 「なぐる」 plus 「あう」, to do to each other, so a fistfight. So 「なぐる」 means a hard, deliberate blow.",
+    why: "「なぐる」 is a native Japanese verb that doesn't split into pieces, and its core idea is hitting someone hard, usually with a fist. 「殴り合い|なぐりあい」 is built from it, 「なぐる」 plus 「あう」, to do to each other, so a fistfight. So 「なぐる」 means a hard, deliberate blow.",
     ja: "{知らない|しらない}{人|ひと}に[殴られ|なぐられ|なぐる]ました。",
     en: "I got punched by a stranger." },
   "ふむ|踏む": {
-    why: "「ふむ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is putting your foot down onto something and pressing: stepping on someone's toe, stepping on the brake, stepping on a bug. So 「ふむ」 means bringing your weight down through your foot.",
+    why: "「ふむ」 is a native Japanese verb that doesn't split into pieces, and its core idea is putting your foot down onto something and pressing: stepping on someone's toe, stepping on the brake, stepping on a bug. So 「ふむ」 means bringing your weight down through your foot.",
     ja: "{電車|でんしゃ}で{足|あし}を[踏まれ|ふまれ|ふむ]ました。",
     en: "Someone stepped on my foot on the train." },
   "さす|刺す": {
-    why: "「さす」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is pushing something sharp into something: stabbing with a knife, pinning with a needle, an insect biting or stinging. So when a mosquito 「さす」 you, it's pushing its sharp point into your skin.",
+    why: "「さす」 is a native Japanese verb that doesn't split into pieces, and its core idea is pushing something sharp into something: stabbing with a knife, sticking with a needle, an insect biting or stinging. So when a mosquito 「さす」 you, it's pushing its sharp point into your skin.",
     ja: "{蚊|か}にたくさん[刺され|さされ|さす]ました。",
     en: "I got bitten by a lot of mosquitoes." },
   "ぬすむ|盗む": {
-    why: "「ぬすむ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is taking something secretly, without being seen. 「盗み聞き|ぬすみぎき」 is built from it, 「ぬすむ」 plus 「きく」, to listen, so eavesdropping, stealing a listen. So 「ぬすむ」 means taking what isn't yours on the sly.",
+    why: "「ぬすむ」 is a native Japanese verb that doesn't split into pieces, and its core idea is taking something secretly, without being seen. 「盗み聞き|ぬすみぎき」 is built from it, 「ぬすむ」 plus 「きく」, to listen, so eavesdropping, stealing a listen. So 「ぬすむ」 means taking what isn't yours on the sly.",
     ja: "{電車|でんしゃ}で{財布|さいふ}を[盗まれ|ぬすまれ|ぬすむ]ました。",
     en: "I had my wallet stolen on the train." },
   "さわる|触る": {
-    why: "「さわる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is making contact, usually with your hand: touching a painting, touching a hot pan, touching someone's arm. So 「さわる」 means putting your hand on something.",
+    why: "「さわる」 is a native Japanese verb that doesn't split into pieces, and its core idea is making contact, usually with your hand: touching a painting, touching a hot pan, touching someone's arm. So 「さわる」 means putting your hand on something.",
     ja: "この{絵|え}に[触らないで|さわらないで|さわる]ください。",
     en: "Please don't touch this painting." },
   "つかまる|捕まる": {
-    why: "「つかまる」 is a native Japanese verb, the partner of 「捕まえる|つかまえる」, to catch. Both share the core idea of grabbing hold. 「つかまる」 is what happens to the one who gets grabbed, like a thief caught by the police. So 「つかまる」 means ending up caught and held.",
+    why: "「つかまる」 is a native Japanese verb that doesn't split into pieces, and its core idea is getting grabbed and held. Its partner is 「捕まえる|つかまえる」, to catch someone. 「つかまる」 is what happens to the one who gets grabbed, like a thief caught by the police. So 「つかまる」 means ending up caught.",
     ja: "きのう、どろぼうが[捕まりました|つかまりました|つかまる]。",
     en: "The thief was caught yesterday." },
   "きがつく|気が付く": {
@@ -4152,7 +4152,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{財布|さいふ}がないことに[気が付きました|きがつきました|きがつく]。",
     en: "I noticed that my wallet was gone." },
   "ふる|": {
-    why: "「ふる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is swinging or waving, like 「手を振る|てをふる」, to wave your hand. Turning someone down is waving them away, shaking them off. So when someone 「ふる」 a person, they send that person away.",
+    why: "「ふる」 is a native Japanese verb that doesn't split into pieces, and its core idea is swinging or waving. It's the same verb as in 「手を振る|てをふる」, to wave your hand. Turning someone down is waving them away. So when someone 「ふる」 a person, they shake that person off.",
     ja: "{友だち|ともだち}は{彼女|かのじょ}に[ふられて|ふられて|ふる]、{元気|げんき}がありません。",
     en: "My friend got dumped by his girlfriend and is feeling down." },
   "もんくをいう|文句を言う": {
@@ -4160,11 +4160,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "となりの{人|ひと}に[文句を言われ|もんくをいわれ|もんくをいう]ました。",
     en: "My neighbor complained to me." },
   "いじめる|": {
-    why: "「いじめる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is making someone weaker suffer on purpose, again and again. 「いじめ」 is built from it and means bullying. So 「いじめる」 means picking on someone who can't easily fight back.",
+    why: "「いじめる」 is a native Japanese verb that doesn't split into pieces, and its core idea is making someone weaker suffer on purpose, again and again. Its noun form, 「いじめ」, means bullying. So 「いじめる」 means picking on someone who can't easily fight back.",
     ja: "{子供|こども}のころ、よく{兄|あに}に[いじめられ|いじめられ|いじめる]ました。",
     en: "When I was a kid, my older brother often picked on me." },
   "ほめる|": {
-    why: "「ほめる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is saying good things about someone to lift them up: praising a child, complimenting a cook, admiring someone's work. 「ほめ言葉|ほめことば」 is built from it, praise plus words, so a compliment. So 「ほめる」 means speaking well of someone.",
+    why: "「ほめる」 is a native Japanese verb that doesn't split into pieces, and its core idea is saying good things about someone to lift them up: praising a child, complimenting a cook. 「ほめ言葉|ほめことば」 is built from it, 「ほめる」 plus 「ことば」, words, so a compliment. So 「ほめる」 means speaking well of someone.",
     ja: "{先生|せんせい}に{作文|さくぶん}を[ほめられ|ほめられ|ほめる]ました。",
     en: "My teacher praised my essay." },
   "きがえる|着替える": {
@@ -4176,7 +4176,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "わたしはあなたを[信じて|しんじて|しんじる]います。",
     en: "I believe in you." },
   "ためる|": {
-    why: "「ためる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is letting something pile up and keeping it instead of using it: saving money, collecting points, storing water, even holding in stress. So 「ためる」 means building up a store of something.",
+    why: "「ためる」 is a native Japanese verb that doesn't split into pieces, and its core idea is letting something pile up and keeping it instead of using it: saving money, collecting points, storing water. Its partner, 「たまる」, is when something piles up by itself, like dust or stress. So 「ためる」 means building up a store of something.",
     ja: "{旅行|りょこう}のために、お{金|かね}を[ためて|ためて|ためる]います。",
     en: "I'm saving money for a trip." },
   "まちがえる|間違える": {
@@ -4188,7 +4188,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{公園|こうえん}で{小さい|ちいさい}ねこを[見つけました|みつけました|みつける]。",
     en: "I found a little cat in the park." },
   "くらべる|比べる": {
-    why: "「くらべる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is putting things side by side to see how they differ: prices, sizes, this year and last year. So 「くらべる」 means holding two things up against each other.",
+    why: "「くらべる」 is a native Japanese verb that doesn't split into pieces, and its core idea is putting things side by side to see how they differ: prices, sizes, this year and last year. So 「くらべる」 means holding two things up against each other.",
     ja: "{東京|とうきょう}と{大阪|おおさか}を[比べて|くらべて|くらべる]みましょう。",
     en: "Let's compare Tokyo and Osaka." },
   "ばかにする|": {
@@ -4212,11 +4212,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[午前中|ごぜんちゅう]は{家|うち}にいます。",
     en: "I'll be at home in the morning." },
   "〜ころ|": {
-    why: "「ころ」 is a native Japanese word that attaches to a time. It means roughly that point, not exactly. 「三時ころ|さんじころ」 is around three o'clock, and 「子供のころ|こどものころ」 is back when you were a child. So 「ころ」 turns a time into \"around then\".",
+    why: "「ころ」 is a native Japanese word that attaches to a time, and it doesn't split into pieces. It means roughly that point, not exactly. 「三時ころ|さんじころ」 is around three o'clock, and 「子供のころ|こどものころ」 is back when you were a child. So 「ころ」 turns a time into around then.",
     ja: "{子供|こども}の[ころ|ころ|〜ころ]、{犬|いぬ}を{飼って|かって}いました。",
     en: "When I was a kid, we had a dog." },
   "すこし|少し": {
-    why: "「すこし」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a small amount, of anything: a little money, a little time, a little better. 「もう少し|もうすこし」 is built from it, more plus a little. So 「すこし」 means just a bit.",
+    why: "「すこし」 is a native Japanese word that doesn't split into pieces, and its core idea is a small amount, of anything: a little money, a little time, a little better. 「もう少し|もうすこし」 is built from it, more plus a little. So 「すこし」 means just a bit.",
     ja: "[少し|すこし]{待って|まって}ください。",
     en: "Please wait a moment." },
   "とにかく|": {
@@ -4224,11 +4224,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[とにかく]、やってみましょう。",
     en: "Anyway, let's give it a try." },
   "かぜ|風": {
-    why: "「かぜ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is air moving: a cool breeze, a strong wind before a storm. 「かぜがふく」 means the wind blows. So 「かぜ」 is any air you can feel moving past you.",
+    why: "「かぜ」 is a native Japanese word that doesn't split into pieces, and its core idea is air moving: a cool breeze, a strong wind before a storm, as in 「風が吹く|かぜがふく」, the wind blows. Its twin, 「風邪|かぜ」, with the same sound, is the same word used for a cold, the illness. So 「かぜ」 is moving air, and its twin is the cold you catch.",
     ja: "{今日|きょう}は[風|かぜ]がつよいですね。",
     en: "The wind is strong today, isn't it?" },
   "き|木": {
-    why: "「き」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a tree and the wood that comes from it: a tree in the park, a wooden table. So 「き」 means a tree, and also the material it gives.",
+    why: "「き」 is a native Japanese word that doesn't split into pieces, and its core idea is a tree and the wood that comes from it: a tree in the park, a wooden table. So 「き」 means a tree, and also the material it gives.",
     ja: "{公園|こうえん}に{大きい|おおきい}[木|き]があります。",
     en: "There is a big tree in the park." },
   "ボール|": {
@@ -4236,7 +4236,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{子ども|こども}たちが[ボール]をなげています。",
     en: "The children are throwing a ball." },
   "さる|猿": {
-    why: "「さる」 is a native Japanese word, so it doesn't split into pieces. It names the monkey, the clever, tree-climbing animal you see in zoos and in the mountains. So 「さる」 simply means monkey.",
+    why: "「さる」 is a native Japanese word that doesn't split into pieces, and its core idea is simply the monkey, the clever, tree-climbing animal you see in zoos and in the mountains. So 「さる」 means monkey.",
     ja: "[猿|さる]も{木|き}から{落ちる|おちる}。",
     en: "Even monkeys fall from trees." },
   "めんきょ|免許": {
@@ -4268,7 +4268,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[お嬢さん|おじょうさん]はおいくつですか。",
     en: "How old is your daughter?" },
   "かみさま|神様": {
-    why: "「かみさま」 is two parts. 「かみ」 is a native Japanese word for a god or spirit, and 「さま」 is the very respectful form of 「さん」 (like the 「さま」 in 「お客様|おきゃくさま」, customer). So 「かみさま」 means \"the honored god\".",
+    why: "「かみさま」 is two parts. 「かみ」 is a native Japanese word for a god or spirit, and 「さま」 is the very respectful form of 「さん」 (like the 「さま」 in 「お客様|おきゃくさま」, customer). So 「かみさま」 means the honored god.",
     ja: "[神様|かみさま]、{助けて|たすけて}ください。",
     en: "God, please help me." },
   "せんぱい|先輩": {
@@ -4316,7 +4316,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "また[無駄遣い|むだづかい]をしてしまいました。",
     en: "I wasted money again." },
   "うるさい|": {
-    why: "「うるさい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is something bothering you so much you can't ignore it: loud noise, a nagging parent, someone fussy about details. So 「うるさい」 means annoyingly hard to tune out.",
+    why: "「うるさい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is something bothering you so much you can't ignore it: loud noise, a nagging parent, someone fussy about details. So 「うるさい」 means annoyingly hard to tune out.",
     ja: "となりの{部屋|へや}が[うるさくて|うるさくて|うるさい]、{寝られません|ねられません}。",
     en: "The next room is so noisy that I can't sleep." },
   "しんぱい|心配": {
@@ -4344,11 +4344,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{会議|かいぎ}の{前|まえ}に[コピーを取って|コピーをとって|コピーをとる]おいてください。",
     en: "Please make copies before the meeting." },
   "はこぶ|運ぶ": {
-    why: "「はこぶ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is moving something from one place to another: carrying boxes, bringing dishes to the table, a truck carrying goods. So 「はこぶ」 means taking something from here to there.",
+    why: "「はこぶ」 is a native Japanese verb that doesn't split into pieces, and its core idea is moving something from one place to another: carrying boxes, bringing dishes to the table, a truck carrying goods. So 「はこぶ」 means taking something from here to there.",
     ja: "{重い|おもい}{荷物|にもつ}を[運んで|はこんで|はこぶ]もらいました。",
     en: "I had someone carry my heavy luggage." },
   "ひろう|拾う": {
-    why: "「ひろう」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is picking up something that's lying there for the taking: a coin on the street, trash in the park, even a taxi on the road. So 「ひろう」 means picking up what you come across.",
+    why: "「ひろう」 is a native Japanese verb that doesn't split into pieces, and its core idea is picking up something that's lying there for the taking: a coin on the street, trash in the park, even a taxi on the road. So 「ひろう」 means picking up what you come across.",
     ja: "{道|みち}で{財布|さいふ}を[拾いました|ひろいました|ひろう]。",
     en: "I picked up a wallet on the street." },
   "ほうっておく|放っておく": {
@@ -4360,11 +4360,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{走ったら|はしったら}{電車|でんしゃ}に[間に合いました|まにあいました|まにあう]。",
     en: "I ran, and I made it in time for the train." },
   "かつ|勝つ": {
-    why: "「かつ」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is coming out on top over someone: winning a game, beating a rival, winning an argument. So 「かつ」 means ending up the stronger side.",
+    why: "「かつ」 is a native Japanese verb that doesn't split into pieces, and its core idea is coming out on top over someone: winning a game, beating a rival, winning an argument. So 「かつ」 means ending up the stronger side.",
     ja: "きのうの{試合|しあい}に[勝ちました|かちました|かつ]。",
     en: "We won yesterday's game." },
   "うける|受ける": {
-    why: "「うける」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is receiving what comes to you: taking a test, taking a class, getting a call. 「受付|うけつけ」, a reception desk, is built from it. So taking an exam is \"receiving\" the exam.",
+    why: "「うける」 is a native Japanese verb that doesn't split into pieces, and its core idea is receiving what comes to you: taking a test, taking a class, getting a call. 「受付|うけつけ」, a reception desk, is built from it, the place that receives visitors. So taking an exam is receiving the exam.",
     ja: "{来年|らいねん}、{日本語|にほんご}の{試験|しけん}を[受けます|うけます|うける]。",
     en: "I'll take a Japanese exam next year." },
   "けいかくをたてる|計画を立てる": {
@@ -4372,15 +4372,15 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{夏休み|なつやすみ}の[計画を立てました|けいかくをたてました|けいかくをたてる]。",
     en: "I made plans for summer vacation." },
   "そだてる|育てる": {
-    why: "「そだてる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is helping something grow up: raising children, growing plants, training a team. Its partner 「育つ|そだつ」 means to grow up. So 「そだてる」 means making something grow.",
+    why: "「そだてる」 is a native Japanese verb that doesn't split into pieces, and its core idea is helping something grow up: raising children, growing plants, training a team. Its partner, 「育つ|そだつ」, means to grow up by itself. So 「そだてる」 means making something grow.",
     ja: "{母|はは}は{一人|ひとり}でわたしを[育てて|そだてて|そだてる]くれました。",
     en: "My mother raised me on her own." },
   "たすける|助ける": {
-    why: "「たすける」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is giving a hand to someone in trouble. 「助かる|たすかる」 is built from it and means to be saved, to be a big help. So 「たすける」 means helping someone out of a tight spot.",
+    why: "「たすける」 is a native Japanese verb that doesn't split into pieces, and its core idea is giving a hand to someone in trouble. Its partner, 「助かる|たすかる」, means to be saved or to be helped. So 「たすける」 means helping someone out of a tight spot.",
     ja: "{川|かわ}に{落ちた|おちた}{犬|いぬ}を[助けました|たすけました|たすける]。",
     en: "I rescued a dog that fell into the river." },
   "まける|負ける": {
-    why: "「まける」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is giving way to something stronger: losing a game, losing to temptation, and even a shop giving way on the price. So 「まける」 means ending up the side that gives in.",
+    why: "「まける」 is a native Japanese verb that doesn't split into pieces, and its core idea is giving way to something stronger: losing a game, losing to temptation, and even a shop giving way on the price. So 「まける」 means ending up the side that gives in.",
     ja: "{昨日|きのう}、{弟|おとうと}にテニスで[負けました|まけました|まける]。",
     en: "I lost to my little brother at tennis yesterday." },
   "おねがいする|お願いする": {
@@ -4416,7 +4416,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{子ども|こども}たちを[自由に|じゆうに|じゆうに]{遊ばせました|あそばせました}。",
     en: "I let the children play freely." },
   "ずっと|": {
-    why: "「ずっと」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is going straight on without a break: waiting for a long time, being friends all along, and even one thing being by far better. So 「ずっと」 means a long unbroken stretch.",
+    why: "「ずっと」 is a native Japanese word that doesn't split into pieces, and its core idea is going straight on without a break: waiting for a long time, being friends all along, and even one thing being by far better. So 「ずっと」 means a long, unbroken stretch.",
     ja: "{朝|あさ}から[ずっと]{雨|あめ}が{降って|ふって}います。",
     en: "It's been raining nonstop since morning." },
   "ぜったいに|絶対に": {
@@ -4452,11 +4452,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{寒い|さむい}ので、あつい[靴下|くつした]をはいています。",
     en: "It's cold, so I'm wearing thick socks." },
   "ふくろ|袋": {
-    why: "「ふくろ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is a soft container closed on the sides with an opening at the top. 「手袋|てぶくろ」 is built from it, hand plus bag, so gloves. So 「ふくろ」 means a bag or sack.",
+    why: "「ふくろ」 is a native Japanese word that doesn't split into pieces, and its core idea is a soft container closed on the sides, with an opening at the top. 「手袋|てぶくろ」 is built from it, 「て」, hand, plus 「ふくろ」, so gloves. So 「ふくろ」 means a bag or sack.",
     ja: "すみません、[袋|ふくろ]を{一つ|ひとつ}ください。",
     en: "Excuse me, one bag, please." },
   "ただ|": {
-    why: "「ただ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is plain, with nothing added. That's why it can mean just or only, and also free, with no money added on. So when something is 「ただ」, it costs nothing.",
+    why: "「ただ」 is a native Japanese word that doesn't split into pieces, and its core idea is plain, with nothing added. That's why it can mean just or only, and also free, with no money added on. So when something is 「ただ」, it costs nothing.",
     ja: "{今日|きょう}はコーヒーが[ただ]です。",
     en: "Coffee is free today." },
   "ゆうしょく|夕食": {
@@ -4524,7 +4524,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{学生|がくせい}に{留学|りゅうがく}についての[調査|ちょうさ]をしました。",
     en: "We did a survey of students about studying abroad." },
   "まずい|": {
-    why: "「まずい」 is a native Japanese adjective, so it doesn't split into pieces. Its one core idea is bad and unpleasant: food that tastes terrible, or a situation that's going wrong. So 「まずい」 means something you'd rather not have in your mouth or your life.",
+    why: "「まずい」 is a native Japanese adjective that doesn't split into pieces, and its core idea is bad and unpleasant: food that tastes terrible, or a situation that's going wrong. So 「まずい」 means something you'd rather not have in your mouth or your life.",
     ja: "この{店|みせ}のラーメンは[まずかった|まずかった|まずい]です。",
     en: "The ramen at this shop was terrible." },
   "かわいそう|": {
@@ -4536,7 +4536,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "[雨がやんだら|あめがやんだら|あめがやむ]、{散歩|さんぽ}に{行きましょう|いきましょう}。",
     en: "When the rain stops, let's go for a walk." },
   "ちがう|違う": {
-    why: "「ちがう」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is not matching. Things that don't match each other are different, and an answer that doesn't match the truth is wrong. 「間違える|まちがえる」 is built from it. So 「ちがう」 means not matching.",
+    why: "「ちがう」 is a native Japanese verb that doesn't split into pieces, and its core idea is not matching. Things that don't match each other are different, and an answer that doesn't match the truth is wrong. 「間違える|まちがえる」, to make a mistake, is built on it. So 「ちがう」 means not matching.",
     ja: "わたしの{考え|かんがえ}は{父|ちち}と[違います|ちがいます|ちがう]。",
     en: "My way of thinking is different from my father's." },
   "なくなる|": {
@@ -4564,11 +4564,11 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "{人|ひと}の[悪口を言って|わるぐちをいって|わるぐちをいう]はいけません。",
     en: "You shouldn't speak ill of others." },
   "こたえる|答える": {
-    why: "「こたえる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is responding to what's put to you: answering a question, replying to a letter. 「答え|こたえ」 is built from it and means an answer. So 「こたえる」 means giving a response.",
+    why: "「こたえる」 is a native Japanese verb that doesn't split into pieces, and its core idea is responding to what's put to you: answering a question, replying to a letter. Its noun form, 「答え|こたえ」, is an answer. So 「こたえる」 means giving a response.",
     ja: "{先生|せんせい}の{質問|しつもん}に[答えられませんでした|こたえられませんでした|こたえる]。",
     en: "I couldn't answer the teacher's question." },
   "はなれる|離れる": {
-    why: "「はなれる」 is a native Japanese verb, so it doesn't split into pieces. Its one core idea is a gap opening up: moving away from a place, people parting, living far from home. So 「はなれる」 means coming apart and putting distance between.",
+    why: "「はなれる」 is a native Japanese verb that doesn't split into pieces, and its core idea is a gap opening up: moving away from a place, people parting, living far from home. So 「はなれる」 means coming apart and putting distance between.",
     ja: "{大学|だいがく}に{入って|はいって}、{家族|かぞく}と[離れて|はなれて|はなれる]{住んで|すんで}います。",
     en: "Since starting college, I've been living apart from my family." },
   "がっかりする|": {
@@ -4620,7 +4620,7 @@ Object.assign(window.VOCAB_NOTES, {
     ja: "きのうは[ものすごく]{寒かった|さむかった}です。",
     en: "It was incredibly cold yesterday." },
   "そろそろ|": {
-    why: "「そろそろ」 is a native Japanese word, so it doesn't split into pieces. Its one core idea is something moving slowly and quietly closer. Used about time, it means the moment is gradually arriving. So 「そろそろ」 means it's about time to go, start or stop.",
+    why: "「そろそろ」 is a native Japanese word that doesn't split into pieces, and its core idea is something moving slowly and quietly closer. Used about time, it means the moment is gradually arriving. So 「そろそろ」 means it's about time to go, start or stop.",
     ja: "[そろそろ]{失礼|しつれい}します。",
     en: "I should be going now." },
   "さいごに|最後に": {
